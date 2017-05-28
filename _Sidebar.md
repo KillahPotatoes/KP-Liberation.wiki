@@ -1,10 +1,12 @@
 * English
+    * FAQ
     * For Players
     * For Admins
     * For Developers
         * [Changelog](https://github.com/Wyqer/kp_liberation/wiki/EN:Changelog)
         * [Versioning](https://github.com/Wyqer/kp_liberation/wiki/EN:Versioning)
 * Deutsch
+    * FAQ
     * Für Spieler
     * Für Admins
     * Für Entwickler
