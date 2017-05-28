@@ -1,5 +1,5 @@
 ## Overview
-The area has fallen to the OPFOR, and it is up to you to take it back. Embark with your teammates on a persistent campaign that will span several weeks of real time to liberate all the major cities of the area.
+The area has fallen to the enemy, and it is up to you to take it back. Embark with your teammates on a persistent campaign that will span several weeks of real time to liberate all the major cities of the area.
 * Experience a massive CTI campaign with up to 200 different capturable settlements across the entire area
 * Cooperative gameplay for up to 34 players, with a commander role and recruitable AI troops to fill the gaps
 * Buy troops and vehicles using three different types of resources
