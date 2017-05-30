@@ -5,6 +5,7 @@
     * For Admins
     * For Developers
         * [Changelog](https://github.com/Wyqer/kp_liberation/wiki/EN:Changelog)
+        * [Devkit mission.sqm](https://github.com/Wyqer/kp_liberation/wiki/EN:Devkit)
         * [Versioning](https://github.com/Wyqer/kp_liberation/wiki/EN:Versioning)
 * Deutsch
     * FAQ
