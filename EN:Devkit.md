@@ -2,6 +2,8 @@
 
 The Liberation Devkit mission.sqm contains all needed markers etc. to create a new Liberation map. In this article I'll explain for what each object is needed and what you've to do with them. Basicly, if you've never ported a map before, I would highly recommend to have a look at one of the finished maps in the editor to have a overview how it should look in the end.
 
+To start you should just open the devkit in the editor. Mark everything and copy it. Then you open the map you want to finish for Liberation and paste it in there, then you just have to adjust the things which are descibed below.
+
 ### Content of the Devkit
 ![Liberation Devkit Content](https://www.killahpotatoes.de/images/arma/libdevkitcontent.png)
 
