@@ -74,7 +74,7 @@ The respawn area or "debug zone"
 #### Spawn
 All objects here should always be moved by selecting all of them first. Just to be sure that all linkings will stay and the units are still in the triggers. You can change the playable units, but I would highly recommend to just change the unit type on the unit directly instead of delete the old one and place a new one. So you can be sure you don't break anything. Basicly changing the unittype from vanilla to a rhs classname for example is pointless. The players will choose their loadouts from the arsenal, no matter what they're wearing at the start. Only if you change to OPFOR it would be senseful, sure. But you could change some of the units from normal riflemans to medic or engineer class for example, if you like. All "spawn units", triggers, modules, etc. should be placed (like the ghost_spot) at an mostly flat area and where nothing other could influence the spawning etc. So best a lonely island somewhere far away of the main island or on the edge of the map.
 
-## Making your PBO
+### Making your PBO
 After finishing the creation of the mission.sqm you're nearly done. Next you have to copy all files from the missionframework folder inside the folder where your mission.sqm is located. Then use a program like [PBO Manager](http://www.armaholic.com/page.php?id=16369) to compress the folder to a pbo. That one into the mpmissions folder of your ArmA 3 client or server and you're good to go.
 
 Have Fun and feel free to ask for further help in our [Liberation Discord](https://discord.gg/bpPUU48).
