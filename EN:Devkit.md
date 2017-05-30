@@ -1,6 +1,6 @@
 ## Liberation Devkit
 
-The Liberation Devkit mission.sqm contains all needed markers etc. to create a new Liberation map. In this article I'll explain for what each object is needed and what you've to do with them.
+The Liberation Devkit mission.sqm contains all needed markers etc. to create a new Liberation map. In this article I'll explain for what each object is needed and what you've to do with them. Basicly, if you've never ported a map before, I would highly recommend to have a look at one of the finished maps in the editor to have a overview how it should look in the end.
 
 ### Content of the Devkit
 ![Liberation Devkit Content](https://www.killahpotatoes.de/images/arma/libdevkitcontent.png)
@@ -54,7 +54,27 @@ These are some kind of the "annoying part". With this markers you set positions 
 Sector map markers
 
 #### tower
-With this markers you define where the Radio Towers will spawn. At each marker position there will spawn a Radio Tower inGame, so no need to have a look for towers on the map. I've provided also a area marker in the devkit which shows the range of the radio towers for showing enemy map markers and also provide reinforcement capabilities to sectors within the Radio Tower range. Personally I place the "range help markers" around the map, so they cover all terrain and the ranges of the towers will overlap sometimes. Also keeping some capitals in a overlapping area of 2 - 3 towers, so that players can't cut the capital sector from any reinforcements by only taking one tower. After I've placed the "help markers" I copy the tower marker to the clipboard, delete a help marker and set via paste a tower marker directly on the center of the deleted help marker.
+With this markers you define where the Radio Towers will spawn. At each marker position there will spawn a Radio Tower inGame, so no need to have a look for towers on the map. I've provided also a area marker in the devkit which shows the range of the radio towers for showing enemy map markers and also provide reinforcement capabilities to sectors within the Radio Tower range. Personally I place the "range help markers" around the map, so they cover all terrain and the ranges of the towers will overlap sometimes. Also keeping some capitals in a overlapping area of 2 - 3 towers, so that players can't cut the capital sector from any reinforcements by only taking one tower. After I've placed the "help markers" I copy the tower marker to the clipboard, delete a help marker and set via paste a tower marker directly on the center of the deleted help marker. **You don't need to rename the marker, this will happen automaticly to mission start. So all Radio Towers should have the marker text Radio Tower.**
 
 #### military
-Markers for the military bases which are also lock certain vehicles. Place them on military camps which are preplaced on the map first. You should have at least 20 military sectors on the map to have enough for the locked vehicles. If there aren't enough military sites on the map you could place some basic custom structures via the editor and place the military marker there.
+Markers for the military bases which are also lock certain vehicles. Place them on military camps which are preplaced on the map first. You should have at least 20 military sectors on the map to have enough for the locked vehicles. If there aren't enough military sites on the map you could place some basic custom structures via the editor and place the military marker there. These markers has to be named after placing individually.
+
+#### capture
+You define the position of "capture" sectors or commonly named "Cities/Villages" with these markers. Mostly the map contains enough named cities or villages to place everywhere a marker and just name it like it's already shown on the map itself. You should have at least 30 capture markers scattered around your map. **Keep in mind that you should have at least 600m distance between capture and factory markers on your map.**
+
+#### factory
+Placed on "industry" like areas on the map. They will provide sectors with all production capabilities, so you should have at least 20 of them on the map. Also they shouldn't be too crowded in just one area to give the players enough senseful areas to start their campaign. **Keep in mind that you should have at least 600m distance between capture and factory markers on your map.**
+
+#### bigtown
+These are the main objectives for a Liberation campaign. The players have to liberate each capital sector to win the campaign. So you should have about 6-8 capital sectors on the map. For sure you should pick up the largest cities for them, if they are not too crowded in one area. To keep the game interesting the capitals should be spread over the map, so they don'tneed to only conquer one area of the whole map to win.
+
+### Group 6
+The respawn area or "debug zone"
+
+#### Spawn
+All objects here should always be moved by selecting all of them first. Just to be sure that all linkings will stay and the units are still in the triggers. You can change the playable units, but I would highly recommend to just change the unit type on the unit directly instead of delete the old one and place a new one. So you can be sure you don't break anything. Basicly changing the unittype from vanilla to a rhs classname for example is pointless. The players will choose their loadouts from the arsenal, no matter what they're wearing at the start. Only if you change to OPFOR it would be senseful, sure. But you could change some of the units from normal riflemans to medic or engineer class for example, if you like. All "spawn units", triggers, modules, etc. should be placed (like the ghost_spot) at an mostly flat area and where nothing other could influence the spawning etc. So best a lonely island somewhere far away of the main island or on the edge of the map.
+
+## Making your PBO
+After finishing the creation of the mission.sqm you're nearly done. Next you have to copy all files from the missionframework folder inside the folder where your mission.sqm is located. Then use a program like [PBO Manager](http://www.armaholic.com/page.php?id=16369) to compress the folder to a pbo. That one into the mpmissions folder of your ArmA 3 client or server and you're good to go.
+
+Have Fun and feel free to ask for further help in our [Liberation Discord](https://discord.gg/bpPUU48).
