@@ -51,7 +51,7 @@ At this point are spawning the enemy air vehicles which may come as reinforcemen
 These are some kind of the "annoying part". With this markers you set positions where secondary missions, battlegroups, reinforcements and also "preplaced start FOBs" will be placed. So you will have to place around 100 - 150 of them mostly all across the map. Keep in mind when placing them, that they should be on flat terrain with about 50x50 size as there will be also spawn the enemy FOB templates for FOB hunting. It should be best to have a look at finished maps to get a feeling where and how many you should place around your map.
 
 ### Group 5
-Sector map markers
+Sector map markers which can be copied once and than pasted on the suitable positions.
 
 #### tower
 With this markers you define where the Radio Towers will spawn. At each marker position there will spawn a Radio Tower inGame, so no need to have a look for towers on the map. I've provided also a area marker in the devkit which shows the range of the radio towers for showing enemy map markers and also provide reinforcement capabilities to sectors within the Radio Tower range. Personally I place the "range help markers" around the map, so they cover all terrain and the ranges of the towers will overlap sometimes. Also keeping some capitals in a overlapping area of 2 - 3 towers, so that players can't cut the capital sector from any reinforcements by only taking one tower. After I've placed the "help markers" I copy the tower marker to the clipboard, delete a help marker and set via paste a tower marker directly on the center of the deleted help marker. **You don't need to rename the marker, this will happen automaticly to mission start. So all Radio Towers should have the marker text Radio Tower.**
