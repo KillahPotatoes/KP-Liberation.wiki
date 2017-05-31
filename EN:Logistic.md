@@ -64,6 +64,7 @@ With this button you can assign the mission to your group which you've planned a
 * Same sector for destination A and B selected.
 * Same resource set for transport from A to B and B to A.
 * No resources set for transport.
+* There is already any kind of route established between the selected destinations.
 
 #### 6 - Abort Mission
 If the group is currently assigned to a mission you can use this button to abort the mission. The group will turn around and drive back to the last destination, unload the possible loaded resources and prepares for the next assignment.
