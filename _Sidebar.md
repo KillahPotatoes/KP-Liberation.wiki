@@ -2,6 +2,7 @@
     * FAQ
     * For Players
         * [Overview](https://github.com/Wyqer/kp_liberation/wiki/EN:Overview)
+        * [Logistic](https://github.com/Wyqer/kp_liberation/wiki/EN:Logistic)
     * For Admins
     * For Developers
         * [Changelog](https://github.com/Wyqer/kp_liberation/wiki/EN:Changelog)
