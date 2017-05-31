@@ -29,3 +29,23 @@ Indicates the current status of the logistic group:
 The time which is left until the actual status is done and the next status will be reached. And there are also two special indicators:
 * No resources: If you see this, it means that the logistic group is currently at a destination and can't find enough resources to load up the group. But basicly it's nothing to worry about, as the group is waiting there and will check every minute of there are now enough resources. If you are producing supplies and the group shall transport supplies from this sector, then you can just leave it. As soon as the sector produced enough supplies, they will be loaded up and the convoy will continue.
 * No storagespace: Basicly the same as above. If there is not enough storage space at a destination where something should be unloaded, then the convoy will wait there with this message. Be sure to either build an additional storage area or unload some crates from the actual one. The convoy will check for the storage space every minute.
+
+#### 3 - Next Destination
+Shows A or B to indicate which will be the next destination the convoy arrives.
+* Showing A when: Is at B and loads/unloads there, is traveling to A or aborting to A.
+* Showing B when: Is at A and loads/unloads there, is traveling to B or aborting to B.
+
+### Area 3
+Information about the amount of trucks and currently loaded resources.
+
+#### 1 - Assigned Trucks
+Displays the amount of trucks which are assigned to this logistic group.
+
+#### 2, 3 & 4 - Amounts of currently loaded resources.
+Shows the amount of resources (not crate count) of the resources which are currently loaded on the trucks of the convoy.
+
+#### 5 - Assign Truck
+Assign a truck to the logistic group. This is only possible if the group is in the standby status and you need 100 supplies and 100 fuel in your local storage area to assign one.
+
+#### 6 - Unassign Truck
+This button let you unassign a truck from the logistic group. Also only possible if the group is in the standby status. You will receive 50 supplies and 50 fuel from unassigning a truck.
