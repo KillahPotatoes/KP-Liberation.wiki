@@ -2,6 +2,6 @@
 
 | English | Deutsch |
 | --- | --- |
-| **For Players:**<br />[Overview](https://github.com/Wyqer/kp_liberation/wiki/EN:Overview) | **Für Spieler:**<br />[Übersicht](https://github.com/Wyqer/kp_liberation/wiki/DE:%C3%9Cbersicht) |
+| **For Players:**<br />[Overview](https://github.com/Wyqer/kp_liberation/wiki/EN:Overview)<br />[Logistic](https://github.com/Wyqer/kp_liberation/wiki/EN:Logistic) | **Für Spieler:**<br />[Übersicht](https://github.com/Wyqer/kp_liberation/wiki/DE:%C3%9Cbersicht) |
 | **For Admins:** | **Für Admins:** |
 | **For Developers:**<br />[Changelog](https://github.com/Wyqer/kp_liberation/wiki/EN:Changelog)<br />[Devkit mission.sqm](https://github.com/Wyqer/kp_liberation/wiki/EN:Devkit)<br />[Versioning](https://github.com/Wyqer/kp_liberation/wiki/EN:Versioning) | **Für Entwickler:**<br />[Changelog](https://github.com/Wyqer/kp_liberation/wiki/DE:Changelog)<br />[Versionierung](https://github.com/Wyqer/kp_liberation/wiki/DE:Versionierung) |
