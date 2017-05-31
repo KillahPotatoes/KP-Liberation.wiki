@@ -1,9 +1,8 @@
-## Logistic
 The Logistic System in Liberation provides you a possibility to gather resources from your production sectors without needing to transport them by yourself. So this system is a suitable replacement of the old "passive income" option for smaller groups of players.
 
 To access the dialog, you need to have at least 2 legit destinations for the logistic system (FOBs, cities and factories). Also only the commander can access the dialog and he has to be at a FOB.
 
-### The Logistic Overview Dialog
+## The Logistic Overview Dialog
 ![Liberation Logistic Overview](https://www.killahpotatoes.de/images/arma/liblogieng.png)
 
 ### Area 1
@@ -69,7 +68,7 @@ With this button you can assign the mission to your group which you've planned a
 #### 6 - Abort Mission
 If the group is currently assigned to a mission you can use this button to abort the mission. The group will turn around and drive back to the last destination, unload the possible loaded resources and prepares for the next assignment.
 
-### Creating a "passive income"
+## Creating a "passive income"
 To use the logistic system as a replacement for the passive income, you should do what I'll explain in the following example:
 
 Let's assume you've a FOB and a factory sector where you produce ammo:
