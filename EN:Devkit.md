@@ -1,10 +1,8 @@
-## Liberation Devkit
-
 The Liberation Devkit mission.sqm contains all needed markers etc. to create a new Liberation map. In this article I'll explain what each marker does and what you need to do with them. If you've never ported a map before, I'd highly recommend taking a look at one of the dev-made Liberation missions in the editor to see what a finished map port should look like.
 
 To start you should just open the devkit in the editor. Mark everything and copy it. Then you open the map you want to finish for Liberation and paste it in there, then you just have to adjust the things which are descibed below.
 
-### Content of the Devkit
+## Content of the Devkit
 ![Liberation Devkit Content](https://www.killahpotatoes.de/images/arma/libdevkitcontent.png)
 
 ### Group 1
@@ -76,7 +74,7 @@ The respawn area or "debug zone"
 #### Spawn
 All objects here should always be moved by selecting all of them first. Just to be sure that all linkings will stay and the units are still in the triggers. You can change the playable units, but I would highly recommend to just change the unit type on the unit directly instead of delete the old one and place a new one, so you can be sure you don't break anything. Basically changing the unittype from vanilla to a rhs classname for example is pointless. The players will choose their loadouts from the arsenal, no matter what they're wearing at the start. Only if you change to OPFOR it would be senseful, sure. But you could change some of the units from normal riflemans to medic or engineer class for example, if you like. All "spawn units", triggers, modules, etc. should be placed (like the ghost_spot) at an mostly flat area and where nothing other could influence the spawning etc. So best a lonely island somewhere far away of the main island or on the edge of the map.
 
-### Making your PBO
+## Making your PBO
 After finishing the creation of the mission.sqm you're nearly done. Next you have to copy all files from the missionframework folder inside the folder where your mission.sqm is located. Then use a program like [PBO Manager](http://www.armaholic.com/page.php?id=16369) or [PBO View](http://www.armaholic.com/page.php?id=1434) to compress the folder to a pbo. That one into the mpmissions folder of your ArmA 3 client or server and you're good to go.
 
 Have Fun and feel free to ask for further help in our [Liberation Discord](https://discord.gg/bpPUU48).
