@@ -68,3 +68,23 @@ With this button you can assign the mission to your group which you've planned a
 
 #### 6 - Abort Mission
 If the group is currently assigned to a mission you can use this button to abort the mission. The group will turn around and drive back to the last destination, unload the possible loaded resources and prepares for the next assignment.
+
+### Creating a "passive income"
+To use the logistic system as a replacement for the passive income, you should do what I'll explain in the following example:
+
+Let's assume you've a FOB and a factory sector where you produce ammo:
+* Create a logistic group with one truck.
+* Select the factory sector as destination A.
+* In the field of destination A for ammo enter something like 100000.
+* As destination B you select the FOB.
+* Confirm the mission.
+
+This will result in the following behaviour:
+* The group will start at destination A and waits there until 300 ammo is produced.
+* If the 300 ammo is available at the sector storage it will be loaded on the truck.
+* The group drives to your FOB and unload the 300 ammo there.
+* Afterwards it will drive back to the factory sector and waits again until 300 ammo is available.
+* So the truck will drive back and forth the whole time (as it will take some time to gather 100000 resources).
+* With this setting you'll produce a automatic passive income of 300 ammo every 1,5 hours per sector (with resource multiplier 1)
+
+If you change sometimes the production in a sector, you can also set for this example the resources for destination A to 100000 supplies, 100000 ammo and 100000 fuel. This will result in the behaviour that the truck will carry whatever you produce at the sector and bring it to the FOB you choosed.
