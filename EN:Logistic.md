@@ -1,5 +1,5 @@
 ## Logistic
-The Logistic System in Liberation provides you a possibility to gather resources of your production sectors withour transport them by yourself. So this system is a suitable replacement of the old "passive income" option for smaller groups of players.
+The Logistic System in Liberation provides you a possibility to gather resources from your production sectors without needing to transport them by yourself. So this system is a suitable replacement of the old "passive income" option for smaller groups of players.
 
 To access the dialog, you need to have at least 2 legit destinations for the logistic system (FOBs, cities and factories). Also only the commander can access the dialog and he has to be at a FOB.
 
@@ -56,5 +56,15 @@ Mission planning area.
 #### 1 & 2 - Destination A and B
 With this both dropdown menus you can choose which destination of your FOBs and production sectors should be the missions destination A and B.
 
-#### 3 & 4 - Amount of resources to load at the destinations
+#### 3 & 4 - Total amount of resources to gather from each destination
 The boxes under the dropdowns are for entering the amount of resources. From left to right: Supplies, Ammo, Fuel. This are amounts and not crate counts. The entered amount is for the whole mission, so it can surely exceed the capacity of your trucks in the group (3 crates per truck with a max of 100 per crate).
+
+#### 5 - Confirm Mission
+With this button you can assign the mission to your group which you've planned above. The mission won't be accepted if:
+* Not both destinations are set.
+* Same sector for destination A and B selected.
+* Same resource set for transport from A to B and B to A.
+* No resources set for transport.
+
+#### 6 - Abort Mission
+If the group is currently assigned to a mission you can use this button to abort the mission. The group will turn around and drive back to the last destination, unload the possible loaded resources and prepares for the next assignment.
