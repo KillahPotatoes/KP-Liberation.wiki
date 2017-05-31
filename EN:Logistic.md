@@ -4,10 +4,10 @@ The Logistic System in Liberation provides you a possibility to gather resources
 To access the dialog, you need to have at least 2 legit destinations for the logistic system (FOBs, cities and factories). Also only the commander can access the dialog and he has to be at a FOB.
 
 ### The Logistic Overview Dialog
-![Liberation Logistic Overview](https://www.killahpotatoes.de/images/arma/liblogistic.png)
+![Liberation Logistic Overview](https://www.killahpotatoes.de/images/arma/liblogieng.png)
 
 ### Area 1
-Overview for the Logistic Groups
+Overview for the Logistic Groups. The areas 2, 3 and 4 will only be shown if you've at least one logistic group added.
 
 #### 1 - Add
 Create a new group
@@ -21,9 +21,11 @@ Logistic group status information
 #### 1 - Status
 Indicates the current status of the logistic group:
 * Standby: In this status the group is ready to receive a new mission or get trucks assigned/unassigned.
-
 * Loading: The group has reached one of the destinations and starts loading the resources. It takes 1 minute for each truck to load 3 resource crates plus another minute to get ready for proceeding.
-
 * Travel: The travel status is shown, when the group will drive from one destination to the other one.
-
 * Abort: The current mission is aborted. The group will drive back to the last destination they're coming from, unload possible loaded resources and prepare themself for the next mission.
+
+#### 2 - Time left
+The time which is left until the actual status is done and the next status will be reached. And there are also two special indicators:
+* No resources: If you see this, it means that the logistic group is currently at a destination and can't find enough resources to load up the group. But basicly it's nothing to worry about, as the group is waiting there and will check every minute of there are now enough resources. If you are producing supplies and the group shall transport supplies from this sector, then you can just leave it. As soon as the sector produced enough supplies, they will be loaded up and the convoy will continue.
+* No storagespace: Basicly the same as above. If there is not enough storage space at a destination where something should be unloaded, then the convoy will wait there with this message. Be sure to either build an additional storage area or unload some crates from the actual one. The convoy will check for the storage space every minute.
