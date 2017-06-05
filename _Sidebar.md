@@ -1,5 +1,5 @@
 * English
-    * FAQ
+    * [FAQ](https://github.com/Wyqer/kp_liberation/wiki/EN:FAQ)
     * For Players
         * [Overview](https://github.com/Wyqer/kp_liberation/wiki/EN:Overview)
         * [Logistic](https://github.com/Wyqer/kp_liberation/wiki/EN:Logistic)
