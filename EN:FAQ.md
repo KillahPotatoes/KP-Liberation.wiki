@@ -1,9 +1,9 @@
 This FAQ section will be expanded depending on upcoming frequently asked questions.
 
 ## Overview
-* [How can I enable full zeus?](https://github.com/Wyqer/kp_liberation/wiki/_new#how-can-i-enable-full-zeus)
-* [Why do I spawn on the spawn island with no functions?](https://github.com/Wyqer/kp_liberation/wiki/_new#why-do-i-spawn-on-the-spawn-island-with-no-functions)
-* [Why there are no enemies spawning at the sectors?](https://github.com/Wyqer/kp_liberation/wiki/_new#why-there-are-no-enemies-spawning-at-the-sectors)
+* [How can I enable full zeus?](https://github.com/Wyqer/kp_liberation/wiki/EN:FAQ#how-can-i-enable-full-zeus)
+* [Why do I spawn on the spawn island with no functions?](https://github.com/Wyqer/kp_liberation/wiki/EN:FAQ#why-do-i-spawn-on-the-spawn-island-with-no-functions)
+* [Why there are no enemies spawning at the sectors?](https://github.com/Wyqer/kp_liberation/wiki/EN:FAQ#why-there-are-no-enemies-spawning-at-the-sectors)
 
 ### How can I enable full zeus?
 open the mission.sqm
