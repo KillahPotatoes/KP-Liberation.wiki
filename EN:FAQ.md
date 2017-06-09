@@ -25,6 +25,8 @@ to:
 
 where "X" is the minimum distance from the sector marker.
 
+[Top](https://github.com/Wyqer/kp_liberation/wiki/EN:FAQ#overview)
+
 ### How can I enable full zeus?
 open the mission.sqm
 
@@ -71,6 +73,8 @@ to:
     _zgm  setCuratorCoef ["delete", 0];
     _zgm  setCuratorCoef ["destroy", 0];
 
+[Top](https://github.com/Wyqer/kp_liberation/wiki/EN:FAQ#overview)
+
 ### Parameters set correctly but non-medics can't revive with Medikit?
 
 This is a BI fault, not Liberation - A minor conflict in parameter settings really. If you set the required trait to 0 (none) and the required items to 1 (medikit) you're probably confused as to why non-medic roles still only see the "medikit is required" dialogue when aiming at your downed ally, even with a medikit in your backpack. Annoying huh! The only way around this is to set the required item to 2 (first aid kit / medikit) and then your non-medic roles will be able to revive but only if they have a first aid kit available (and it will be used up also). Note: Medics will still be able to revive with medikits!
@@ -88,6 +92,8 @@ As an example to the smaller communities:
 
 Would be that everyone can revive. Non-medic roles take 8 seconds to revive and need a First Aid Kit (will be removed on use) where medics take only 4 seconds and can use a Medikit (not removed on use). You will bleed out in 180 seconds if incapacitated and left to die and it will take 8 seconds of holding the space key to force a respawn.
 
+[Top](https://github.com/Wyqer/kp_liberation/wiki/EN:FAQ#overview)
+
 ### Why do I spawn on the spawn island with no functions?
 This happens if you've edited a preset or something for example and missed a `,` or placed one too much in one of the arrays.
 
@@ -101,7 +107,11 @@ Something like:
         "classname3"
     ];
 
+[Top](https://github.com/Wyqer/kp_liberation/wiki/EN:FAQ#overview)
+
 ### Why there are no enemies spawning at the sectors?
 No enemy spawn will occur, when you've not loaded the needed mods for the preset or preconfigured mission you've chosen.
 
 So make sure the server and all clients have the needed mods loaded. The needed mods for the preconfigured missions can be seen everywhere, where you can get the missionfiles. And in the presets there is always a comment at the beginning which mods are needed for that preset.
+
+[Top](https://github.com/Wyqer/kp_liberation/wiki/EN:FAQ#overview)
