@@ -3,6 +3,7 @@
     * For Players
         * [Overview](https://github.com/Wyqer/kp_liberation/wiki/EN:Overview)
         * [Logistic](https://github.com/Wyqer/kp_liberation/wiki/EN:Logistic)
+        * [Production](https://github.com/Wyqer/kp_liberation/wiki/EN:Production)
     * For Admins
     * For Developers
         * [Changelog](https://github.com/Wyqer/kp_liberation/wiki/EN:Changelog)
