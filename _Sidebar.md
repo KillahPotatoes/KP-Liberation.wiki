@@ -5,6 +5,7 @@
         * [Logistic](https://github.com/Wyqer/kp_liberation/wiki/EN:Logistic)
         * [Production](https://github.com/Wyqer/kp_liberation/wiki/EN:Production)
     * For Admins
+        * [Important Hints](https://github.com/Wyqer/kp_liberation/wiki/EN:ImportantHints)
     * For Developers
         * [Changelog](https://github.com/Wyqer/kp_liberation/wiki/EN:Changelog)
         * [Devkit mission.sqm](https://github.com/Wyqer/kp_liberation/wiki/EN:Devkit)
