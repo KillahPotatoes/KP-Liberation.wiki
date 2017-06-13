@@ -4,11 +4,11 @@ This FAQ section will be expanded depending on upcoming frequently asked questio
 * [How can I build my FOBs closer to sectors?](https://github.com/Wyqer/kp_liberation/wiki/EN:FAQ#how-can-i-build-my-fobs-closer-to-sectors)
 * [How can I enable full zeus?](https://github.com/Wyqer/kp_liberation/wiki/EN:FAQ#how-can-i-enable-full-zeus)
 * [Parameters set correctly but non-medics can't revive with medikit?](https://github.com/Wyqer/kp_liberation/wiki/EN:FAQ#parameters-set-correctly-but-non-medics-cant-revive-with-medikit)
+* [Why can I don't make changes to the parameters in the lobby?](https://github.com/Wyqer/kp_liberation/wiki/EN%3AFAQ/_edit#why-can-i-dont-make-changes-to-the-parameters-in-the-lobby)
 * [Why do I spawn on the spawn island with no functions?](https://github.com/Wyqer/kp_liberation/wiki/EN:FAQ#why-do-i-spawn-on-the-spawn-island-with-no-functions)
 * [Why there are no enemies spawning at the sectors?](https://github.com/Wyqer/kp_liberation/wiki/EN:FAQ#why-there-are-no-enemies-spawning-at-the-sectors)
 
 ### How can I build my FOBs closer to sectors?
-
 **Warning: There is no promise that this won't cause bugs, because it's not the intended gameplay mechanic.**
 
 Open (with a text editor such as Notepad):
@@ -76,7 +76,6 @@ to:
 [Top](https://github.com/Wyqer/kp_liberation/wiki/EN:FAQ#overview)
 
 ### Parameters set correctly but non-medics can't revive with Medikit?
-
 This is a BI fault, not Liberation - A minor conflict in parameter settings really. If you set the required trait to 0 (none) and the required items to 1 (medikit) you're probably confused as to why non-medic roles still only see the "medikit is required" dialogue when aiming at your downed ally, even with a medikit in your backpack. Annoying huh! The only way around this is to set the required item to 2 (first aid kit / medikit) and then your non-medic roles will be able to revive but only if they have a first aid kit available (and it will be used up also). Note: Medics will still be able to revive with medikits!
 
 As an example to the smaller communities:
@@ -91,6 +90,15 @@ As an example to the smaller communities:
     Force Respawn Duration = 8
 
 Would be that everyone can revive. Non-medic roles take 8 seconds to revive and need a First Aid Kit (will be removed on use) where medics take only 4 seconds and can use a Medikit (not removed on use). You will bleed out in 180 seconds if incapacitated and left to die and it will take 8 seconds of holding the space key to force a respawn.
+
+[Top](https://github.com/Wyqer/kp_liberation/wiki/EN:FAQ#overview)
+
+### Why can I don't make changes to the parameters in the lobby?
+The parameters will be locked if the mission is already started. This is a normal and logic behaviour as the parameters are read as soon as the game starts and can't be edited afterwards, as the game already depend on the settings. You can only edit the parameters inside the MP lobby if nobody passed the lobby already. Also starting a server with the `-autoInit` parameter will cause that the mission directly starts and don't wait for players to pass the lobby.
+
+Also only a logged in admin can change the parameters inside the lobby.
+
+So to edit the parameters make sure you don't start with `-autoInit`, nobody proceed further than the lobby and you're logged in as server admin.
 
 [Top](https://github.com/Wyqer/kp_liberation/wiki/EN:FAQ#overview)
 
