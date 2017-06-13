@@ -4,7 +4,7 @@ This FAQ section will be expanded depending on upcoming frequently asked questio
 * [How can I build my FOBs closer to sectors?](https://github.com/Wyqer/kp_liberation/wiki/EN:FAQ#how-can-i-build-my-fobs-closer-to-sectors)
 * [How can I enable full zeus?](https://github.com/Wyqer/kp_liberation/wiki/EN:FAQ#how-can-i-enable-full-zeus)
 * [Parameters set correctly but non-medics can't revive with medikit?](https://github.com/Wyqer/kp_liberation/wiki/EN:FAQ#parameters-set-correctly-but-non-medics-cant-revive-with-medikit)
-* [Why can I don't make changes to the parameters in the lobby?](https://github.com/Wyqer/kp_liberation/wiki/EN%3AFAQ/_edit#why-can-i-dont-make-changes-to-the-parameters-in-the-lobby)
+* [Why can I don't make changes to the parameters in the lobby?](https://github.com/Wyqer/kp_liberation/wiki/EN:AFAQ#why-can-i-dont-make-changes-to-the-parameters-in-the-lobby)
 * [Why do I spawn on the spawn island with no functions?](https://github.com/Wyqer/kp_liberation/wiki/EN:FAQ#why-do-i-spawn-on-the-spawn-island-with-no-functions)
 * [Why there are no enemies spawning at the sectors?](https://github.com/Wyqer/kp_liberation/wiki/EN:FAQ#why-there-are-no-enemies-spawning-at-the-sectors)
 
