@@ -5,6 +5,7 @@
         * [Introduction](https://github.com/Wyqer/kp_liberation/wiki/EN:Introduction)
         * [Start the Campaign](https://github.com/Wyqer/kp_liberation/wiki/EN:TheStart)
         * [Sector Types](https://github.com/Wyqer/kp_liberation/wiki/EN:Sectors)
+        * [Resources](https://github.com/Wyqer/kp_liberation/wiki/EN:Resources)
         * [Production](https://github.com/Wyqer/kp_liberation/wiki/EN:Production)
         * [Logistic](https://github.com/Wyqer/kp_liberation/wiki/EN:Logistic)
     * For Admins
