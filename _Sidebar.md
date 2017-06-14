@@ -2,8 +2,8 @@
     * [FAQ](https://github.com/Wyqer/kp_liberation/wiki/EN:FAQ)
     * For Players
         * [Overview](https://github.com/Wyqer/kp_liberation/wiki/EN:Overview)
-        * [Logistic](https://github.com/Wyqer/kp_liberation/wiki/EN:Logistic)
         * [Production](https://github.com/Wyqer/kp_liberation/wiki/EN:Production)
+        * [Logistic](https://github.com/Wyqer/kp_liberation/wiki/EN:Logistic)
     * For Admins
         * [Important Hints](https://github.com/Wyqer/kp_liberation/wiki/EN:ImportantHints)
         * [Config Files](https://github.com/Wyqer/kp_liberation/wiki/EN:ConfigFiles)
