@@ -1,6 +1,6 @@
 ### 0.953
 * Hinzugefügt: Mausradaktion, um die Ressourcen im Lager zu sortieren.
-* Update: Italienische Übersetzung. Danke an k4s0
+* Update: Italienische Übersetzung. Danke an [k4s0](https://github.com/k4s0)
 * Update: Deutsche Übersetzung. (ein paar Umlaute)
 * Optimiert: Geschütze können nun auch auf und in Gebäuden platziert werden.
 * Optimiert: Objekte, welche kostenlos gebaut werden können, können nun auch ohne Recycling Gebäude abgerissen werden.
@@ -12,14 +12,14 @@
 
 ### 0.952
 * Hinzugefügt: Mausradaktion zum schieben von Ressourcenkisten.
-* Hinzugefügt: Weitere Transportkonfigurationen für einige Fahrzeuge. Danke an ChiefOwens
+* Hinzugefügt: Weitere Transportkonfigurationen für einige Fahrzeuge. Danke an [ChiefOwens](https://github.com/ChiefOwens)
 * Hinzugefügt: Einige RHS Fahrzeuge zu allen Presets.
-* Hinzugefügt: Mehr baubare Lichtquellen für die FOBs. Danke an @Reckulation
-* Hinzugefügt: Entwicklungs mission.sqm für Leute, die Liberation auf andere Karten portieren wollen.
+* Hinzugefügt: Mehr baubare Lichtquellen für die FOBs. Danke an [Reckulation](https://www.killahpotatoes.de/index.php?user/130-reckulation/)
+* Hinzugefügt: [Entwicklungs mission.sqm](https://github.com/Wyqer/kp_liberation/wiki/EN:Devkit) für Leute, die Liberation auf andere Karten portieren wollen.
 * Entfernt: Ein paar unnützer Krimskrams von den selbstplatzierten Feindbasen. Dies sollte die Performance ein klein wenig verbessern.
 * Optimiert: Startzeiten (Uhrzeit) der Missionen angeglichen.
 * Optimiert: Snychronisationszeiten für Produktion und Logistic.
-* Optimiert: ACE Kompatibilität und Debug Einstellung von kp_liberation_config.sqf zu Missionsparametern verschoben.
+* Optimiert: ACE Kompatibilität und Debug Einstellung von `kp_liberation_config.sqf` zu Missionsparametern verschoben.
 * Fixed: SDV und Schnellboot verursachten Skriptfehler beim recyclen.
 * Fixed: KI Squads wurden nicht gespeichert.
 * Fixed: Startfahrzeuge spawnten mit Gegenständen im Inventar.
