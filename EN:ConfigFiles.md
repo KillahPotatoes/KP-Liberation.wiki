@@ -19,5 +19,26 @@ You can surely also edit the other files in the presets folder if you've chosen 
 
 As always you'll find comments on each area or line with information about what you can edit there.
 
+### ui\mission_params.hpp
+In this file you can set default values for the mission parameters. Very handy if you're running your server with autoInit and automatic restarts. As you then just set the default parameters to your needs and don't have to think about changing them to that values after each restart of the server. But you should maybe have the parameter list open in the client while editing it in the .hpp, as that would be much easier to know what each parameter really is, because inside the .hpp all texts are linked to the stringtable and may not really point you to what the setting will do exactly without read it in the stringtable or the opened parameter list in the client.
+
+Example:
+
+    class Fatigue {
+        title = $STR_PARAMS_FATIGUE;
+        values[] = { 0, 1 };
+        texts[] = { $STR_PARAMS_DISABLED, $STR_PARAMS_ENABLED };
+        default = 1;
+    };
+
+This is set to `default = 1;`, so Fatique is enabled via the parameters. If you want to disable it by default, you've to set `default = 0;`.
+
+    class Fatigue {
+        title = $STR_PARAMS_FATIGUE;
+        values[] = { 0, 1 };
+        texts[] = { $STR_PARAMS_DISABLED, $STR_PARAMS_ENABLED };
+        default = 0;
+    };
+
 ### whitelist.sqf
 There you can enter a clan tag, steamIDs or even names to whitelist people for the commander slot. It's all explained inside via comments. But you've to ensure to enable the whitelist mission parameter.
