@@ -3,6 +3,7 @@
     * For Players
         * [Overview](https://github.com/Wyqer/kp_liberation/wiki/EN:Overview)
         * [Introduction](https://github.com/Wyqer/kp_liberation/wiki/EN:Introduction)
+        * [Start the campaign](https://github.com/Wyqer/kp_liberation/wiki/EN:TheStart)
         * [Production](https://github.com/Wyqer/kp_liberation/wiki/EN:Production)
         * [Logistic](https://github.com/Wyqer/kp_liberation/wiki/EN:Logistic)
     * For Admins
