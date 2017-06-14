@@ -1,9 +1,9 @@
-In this campaign you've to liberate a whole operation area from the enemy occupation.
+During this campaign you will have to liberate the operational area from enemy occupation. 
 
-The basic goal is to liberate all capital sectors in the area. To achieve this goal you've to liberate also other kind of sectors like cities, factories, enemy bases and radio towers.
+The primary goal is to recapture all the regional capitals. To achieve this, you will also need to liberate other sectors types, such as cities, factories, enemy bases and radio towers.
 
-But the enemy won't just let you liberate the area, as he'll also react on your advance and tries to recapture sectors, cut you off from your supplies or other suitable methods to prevent that you'll achieve a victory.
+However, the enemy won't just leave you alone whilst you push them back respectively. They will react harshly; they will move to reinforce, recapture and even cut you off from your supplies as well as other methods that would prevent you from achieving victory.
 
-Yes, supplies or resources in general are something you'll need to increase your firepower and effectiveness of your efforts. Also you've to progress by taking enemy bases, so that your campaign will be seen as a promising operation and therefor you get access to better and heavier assets.
+Indeed, supplies, ammunition and fuel are all resources you'll need to increase your campaigns firepower and effectiveness in your future endeavours. You will also need to strategically capture enemy bases to unlock heavier assets, or else your campaign will not be deemed successful and your assets, limited!
 
-And be always aware of what you're aiming at, as the local population can make a real difference during your campaign.
+Lastly, be ready to check your fire - the local population will make a real difference during your campaign to liberate the region.
