@@ -1,3 +1,25 @@
+### 0.955
+* Added: Some small aesthetic things for the buildlist
+* Added: Exception for TFAR items from the 1.0 Beta (it's TFAR_ and not tf_ in the classnames there)
+* Added: Malden missionfile. Thanks to [Applejakerie](https://github.com/Applejakerie)
+* Updated: German tutorial texts. Thanks to [madpat3](https://github.com/madpat3)
+* Tweaked: Jets removed from battlegroups, so they won't spawn on the ground. But they still appear on high awareness
+* Tweaked: Recycle action code, changed from `distance` to `distance2D` to prevent issues with buildings like the airport lamp
+* Tweaked: Helipads are now added to Zeus, so the commander can delete them, as they can't be recycled normally
+* Fixed: Production and Logistic Overview wasn't usable in normal UI scale
+* Fixed: The RHS "Mk.V SOC" boat got no recycle action due to the mounted static weapons
+
+### 0.954
+* Added: Some small aesthetic things for the buildlist
+* Added: Transport configs for the unarmed Blackfish variants (can hold 5 crates). Thanks to [Applejakerie](https://github.com/Applejakerie)
+* Tweaked: Production dialog list entries are now color coded depending on the actual production
+* Tweaked: Small changes in the save_manager.sqf concerning object placement
+* Tweaked: Raised the default production interval a little bit
+* Tweaked: Updated ACE serverside settings
+* Fixed: UAVs counted to heli / plane count concerning used slots
+* Fixed: SDV was missing in the boats array to be able to place it on water
+* Fixed: H-Barrier classname changed from the protected to the public one
+
 ### 0.953
 * Added: Action to stack and sort resources in storage areas
 * Updated: Italian localization. Thanks to [k4s0](https://github.com/k4s0)
