@@ -1,3 +1,25 @@
+### 0.955
+* Hinzugefügt: Kleinere dekorative Dinge für die Bauliste.
+* Hinzugefügt: Ausnahme für TFAR Items aus der 1.0 Beta. (dort ist es `TFAR_` und nicht `tf_` in den classnames)
+* Hinzugefügt: Malden missionsdatei. Danke an [Applejakerie](https://github.com/Applejakerie).
+* Update: Deutsche Tutorial Texte. Danke an [madpat3](https://github.com/madpat3).
+* Optimiert: Jets aus den Kampfgruppen genommen, damit sie nicht mehr am Boden spawnen. Sie tauchen aber weiterhin fliegend bei hoher Aggressivität auf.
+* Optimiert: Code für die Recycle Aktion. Geändert von `distance` zu `distance2D` um Probleme mit z.B. den Flughafenlichtmasten zu beheben.
+* Optimiert: Helipads werden nun autoamtisch Zeus hinzugefügt. Dadurch kann der Commander sie entfernen, da sie nicht recycled werden können.
+* Fixed: Produktions- und Logistikübersicht war nicht nutzbar in normaler UI Skalierung.
+* Fixed: Das RHS "Mk.V SOC" Boot hatte keine Recycle Aktion aufgrund der angebrachten statischen Waffen.
+
+### 0.954
+* Hinzugefügt: Kleinere dekorative Dinge für die Bauliste.
+* Hinzugefügt: Transportkonfigurationen für die unbewaffneten Blackfish Varianten. Danke an [Applejakerie](https://github.com/Applejakerie).
+* Optimiert: Produktionsübersicht beinhaltet nun einen Farbcode abhängig von der aktuellen Produktion.
+* Optimiert: Kleinere Änderungen in der save_manager.sqf bezüglich Objektplatzierung.
+* Optimiert: Produktionsinterval ein wenig erhöht.
+* Optimiert: ACE Serverconfig aktualisiert.
+* Fixed: UAVs zählten zu Heli/Jet Anzahl bezüglich der freien Plätze.
+* Fixed: SDV fehlte im Boote Array, um es über Wasser platzieren zu können.
+* Fixed: H-Barrieren Classname vom geschützten zum öffentlichen geändert.
+
 ### 0.953
 * Hinzugefügt: Mausradaktion, um die Ressourcen im Lager zu sortieren.
 * Update: Italienische Übersetzung. Danke an [k4s0](https://github.com/k4s0)
