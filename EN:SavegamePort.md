@@ -1,0 +1,45 @@
+With this instructions you'll be able to port a Liberation savegame from one machine to another. It will work from servers to your local machine, from your local machine to servers and also between servers. No need to mess with files, renaming or anything else.
+
+All you need is the ability to log in as admin on your server (not needed at local MP), to access the debug console.
+
+## Debug Console
+![Liberation Savegame Debug Console](https://www.killahpotatoes.de/images/arma/libsaveport.png)
+
+### First Step (Area 1) -> Enter code to receive savegame
+This line is for writing down small codes which will deliver a direct return value. And this is what we'll need now.
+
+First you have to start your Liberation game on your machine or on the server. After you're ingame, you should login as admin on your server and hit escape to open the debug console.
+
+In the line marked with number 1 you've enter:
+
+    profileNamespace getVariable GRLIB_save_key;
+
+### Second Step (Area 2) -> Copy the savegame from the console
+Here you'll then see the return value of your above code. It'll be a very very long multidimensional array (depends on how long you're playing that save).
+
+Click in the line and hit ctrl+a to mark all. then hit ctrl+c to copy it to your clipboard. Maybe you should paste it inside a txt or something, so you won't loose it during the next steps.
+
+That's your savegame and it'll be look like this for example:
+
+    [["capture_2","factory","factory_2","factory_4","factory_1"],[[21373.4,8434.31,0]],[["B_MBT_01_arty_F",[21278.3,8504.31,0.0306664],292.372,true,[]],["Land_LampAirport_F",[21354.3,8427.48,-0.000733376],299.535,false,[0,0,1]],["Land_HelipadCircle_F",[21355.3,8437.57,0],1.38423,false,[0,0,1]],["Land_CarService_F",[21371.5,8409.5,0.0104733],175.809,false,[]],["Land_HelipadCircle_F",[21374.1,8451.62,0],354.256,false,[0,0,1]],["Land_Cargo_HQ_V1_F",[21387.6,8435.53,0.00529766],0,false,[0,0,1]]],9,32,[["ContainmentArea_01_sand_F",[21388.8,8419.94,0.000324249],94.2737,125,400,250,[0,0,1]]],[["Charkia Mine","factory_2",1,[[18417.5,14220.3,0.00133514],44.0183,[0,0,1]],true,true,true,1,27,0,200,0],["Kalochori Powerplant","factory_4",1,[[20703.2,15704.3,2.86102e-005],52.1317,[0,0,1]],true,true,true,2,43,0,0,200],["Panagia","capture_2",0,[[20439.4,8861.28,0.000434875],47.5575,[0,0,1]],false,false,false,3,24,0,0,0],["Panagia Factory","factory",1,[],true,true,true,0,30,0,0,0],["Pyrgos Quarry","factory_1",1,[[17040.7,11307.9,5.14984e-005],239.01,[0,0,1]],true,true,true,0,43,200,0,0]],[["Alpha",0,[0,0,0],[0,0,0],[0,0,0],[0,0,0],[0,0,0],0,-1,0]],[74,0,2,2,3,0,0,0,0,0,0,5,5125,0,0,0,0,266,39,0,0,0,2,0,0,1,0,32],[100,0,0],[["B_MBT_01_TUSK_F","military_11"],["I_Plane_Fighter_04_F","military_9"],["B_MBT_01_arty_F","military_22"],["B_T_UAV_03_dynamicLoadout_F","military_7"],["B_Heli_Attack_01_dynamicLoadout_F","military_10"],["B_Plane_Fighter_01_Stealth_F","military_16"],["B_MBT_01_mlrs_F","military_17"],["B_T_VTOL_01_armed_F","military_8"],["B_UAV_05_F","military_14"],["B_Plane_CAS_01_dynamicLoadout_F","military_6"],["B_UAV_02_dynamicLoadout_F","military_20"],["B_Plane_Fighter_01_F","military_4"]],[["Default",[true,true,true,true,true,true]],["76561198043",[true,true,true,true,true,true]]],[],0,[]]
+
+### Third Step (Area 3)
+Now you can leave your game and start your server or local ArmA LAN MP game. But it's important that you **don't start Liberation**. Start anything else on the machine/server where you want to import your save and which allows you to access the debug console. (some missions have it deactivated, even for the admin)
+
+After you're ingame you've to login again as admin (not needed at a local hosted game) and write the following in the area of the debug console:
+
+    profileNamespace setVariable ["KP_LIBERATION_ALTIS_SAVEGAME", SAVEGAMEDATA]; saveProfileNamespace;
+
+Replace ALTIS with the map your savegame is from. So for example CHERNARUS or TANOA. Basicly you have to enter in upper case the mapname of the Liberation missionfile after the dot. If you play for example `kp_liberation.Takistan.pbo` you've to write TAKISTAN.
+
+The SAVEGAMEDATA is just a placeholder. Now you copy your savegame from your txt again (if you don't have it in your clipboard anymore), remove the placeholder and paste your savegame between the `",` and the `];`
+
+It'll look very messy, but if you followed exactly the instructions it's all fine.
+
+### Fourth Step (Area 4) -> Execute the code on the server
+After you've entered the code in the box above, you'll have to click on this button, to execute the code on the server (not global, not client, really only server).
+
+And that's it. You're done and have ported your savegame from one machine to another.
+You can close the mission and load your Liberation mission again, which will directly load the savegame.
+
+But ensure that you've the same edits in the missionfile (or even better the exact same missionfile) on both machines and also the same mods loaded.
