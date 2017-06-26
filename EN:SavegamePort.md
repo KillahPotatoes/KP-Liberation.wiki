@@ -1,6 +1,4 @@
-With these instructions you will be able to move or copy a Liberation save from one user profile to another. It will work between local and dedicated hosts in any direction and there is no need to mess with files in any way.
-
-All you do need is the ability to log in as an admin on your server (you are automatically an admin on your own local host) so that you can access the debug console.
+With these instructions you will be able to move or copy a Liberation save from one user profile to another. It will work between local and dedicated hosts in any direction and there is no need to mess with files in any way. All you do need is the ability to log in as an admin on your server (you are automatically an admin on your own local host) so that you can access the debug console.
 
 ## Debug Console
 ![Liberation Savegame Debug Console](https://www.killahpotatoes.de/images/arma/libsaveport.png)
