@@ -23,6 +23,7 @@
         * [Einführung](https://github.com/Wyqer/kp_liberation/wiki/DE:Einf%C3%BChrung)
         * [Der Start](https://github.com/Wyqer/kp_liberation/wiki/DE:DerStart)
         * [Sektoren](https://github.com/Wyqer/kp_liberation/wiki/DE:Sektoren)
+        * [Ressourcen](https://github.com/Wyqer/kp_liberation/wiki/DE:Ressourcen)
     * Für Admins
     * Für Entwickler
         * [Changelog](https://github.com/Wyqer/kp_liberation/wiki/DE:Changelog)
