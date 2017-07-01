@@ -1,6 +1,7 @@
 This FAQ section will be expanded depending on upcoming frequently asked questions.
 
 ## Overview
+* [Buildings and their purposes](https://github.com/Wyqer/kp_liberation/wiki/EN:FAQ#buildings-and-their-purposes)
 * [How can I build my FOBs closer to sectors?](https://github.com/Wyqer/kp_liberation/wiki/EN:FAQ#how-can-i-build-my-fobs-closer-to-sectors)
 * [How can I enable full zeus?](https://github.com/Wyqer/kp_liberation/wiki/EN:FAQ#how-can-i-enable-full-zeus)
 * [Parameters set correctly but non-medics can't revive with medikit?](https://github.com/Wyqer/kp_liberation/wiki/EN:FAQ#parameters-set-correctly-but-non-medics-cant-revive-with-medikit)
