@@ -25,6 +25,7 @@
         * [Sektoren](https://github.com/Wyqer/kp_liberation/wiki/DE:Sektoren)
         * [Ressourcen](https://github.com/Wyqer/kp_liberation/wiki/DE:Ressourcen)
         * [Produktion](https://github.com/Wyqer/kp_liberation/wiki/DE:Produktion)
+        * [Logistik](https://github.com/Wyqer/kp_liberation/wiki/DE:Logistik)
     * Für Admins
     * Für Entwickler
         * [Changelog](https://github.com/Wyqer/kp_liberation/wiki/DE:Changelog)
