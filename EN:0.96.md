@@ -2,8 +2,10 @@
 This isn't a finished "planned features" list and may also be expanded in the next weeks.
 Basically it's also no "all which is written here will be in 96 for sure" list. It's more the result of own brainstorming, ideas and thoughts about improving the mission in a way I personally would appreciate it.
 As I'm in general a "one man army" concerning the coding etc. in the development it will also take time to finish the 0.96 version (as I've said it before). Personally I would expect there could be a "finished 0.96" at the end of september.
+
 You can be sure that I'll provide for each "finished functionality" an experimental pbo, so you can hunt bugs, test it, make suggestions and may also be able to contribute something you would like. So the same procedure as before :)
 We (you... and you... also you behind there... and I) will see together how this will behave concerning balance, bugs, stability and performance. And we'll see what we can really finish until september and what will be postponed to another version. Basically I want all of it in Liberation, but we've to see if it's possible, suitable and how much time it would take to implement.
+
 Also with this list you've an idea of my thoughts, so you can build upon that concerning suggestions without suggest something to which I can only say than "I've already planned this". ^^
 
 Well then.... let's get started with that list:
