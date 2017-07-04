@@ -1,1 +1,52 @@
-Planned for 0.96
+## Overview of tentative ideas for KP Liberation 0.96 (Strategic Overhaul Release)
+This isn't a finished "planned features" list and may also be expanded in the next weeks.
+Basically it's also no "all which is written here will be in 96 for sure" list. It's more the result of own brainstorming, ideas and thoughts about improving the mission in a way I personally would appreciate it.
+As I'm in general a "one man army" concerning the coding etc. in the development it will also take time to finish the 0.96 version (as I've said it before). Personally I would expect there could be a "finished 0.96" at the end of september.
+You can be sure that I'll provide for each "finished functionality" an experimental pbo, so you can hunt bugs, test it, make suggestions and may also be able to contribute something you would like. So the same procedure as before :)
+We (you... and you... also you behind there... and I) will see together how this will behave concerning balance, bugs, stability and performance. And we'll see what we can really finish until september and what will be postponed to another version. Basically I want all of it in Liberation, but we've to see if it's possible, suitable and how much time it would take to implement.
+Also with this list you've an idea of my thoughts, so you can build upon that concerning suggestions without suggest something to which I can only say than "I've already planned this". ^^
+
+Well then.... let's get started with that list:
+
+### Intel
+* Generate Intel points via observing of enemy movements or positions
+* Generate Intel points via hiring civilian informants
+* Generate Intel points via interactions with the local population or guerilla forces
+
+### Enemy awareness and strength
+* Split the awareness into two values -> enemy strength and awareness
+* Strength will indicate how much assets and men the enemy could send into battle etc.
+* Awareness will indicate how much the enemy will see a threat in your progress or actions and if he should react on your action
+* Strength should be lowered by taking bases or interrupt enemy supply lines. It should be raised during time via some "the enemy can still reinforce through that way" or similar
+* Awareness should be basically still the "actual awareness" concerning raising and lowering
+* So basically awareness will indicate how often the enemy would do any actions against the players and the strength would indicate how many vehicles and men he would be able to send for that
+
+### Enemy behaviour and capabilities
+* FOBs should be "unknown" for the enemy after they're established
+* The enemy should send some kind of recon teams or may be informed by civilians about blufor FOBs or capabilities (resource count, many air building, etc.)
+* Battlegroups should only spawn at enemy bases and not "somewhere in the open". I think this could bring more strategic gameplay, as you can plan how to cut off enemy reinforcements or battlegroups via ambushes on possible routes etc.
+* If you enter enemy radiotower areas he should "know about your presence" (like the players do with blufor RTs) and may react on these approaches
+* The targets of the enemy should be evaluated on the resource count and the distance to opfor sectors. Concerning FOBs it should be also important how many vehicles and "air buildings" are there to evaluate the value of a target
+* There should be no "endless" source of reinforcements for the enemy. Moreover he should have some caps of men, light vehicles, armed vehicles, helicopters, etc. depending on his strength. And the caps will be reset after every 3 hours for example.
+* Maybe a kind of "high value" enemy installments at airfields or seaports, which influence these cap reset timer, the enemy capability caps or the enemy strength value in some way
+* More roaming or patrolling enemies in enemy territory, depending on his awareness
+* If playing with the logistics system there will be the possibility that the enemy will do an ambush on these convoys, depending on the distance to his territory, which will create a time critic task for the players
+* Possibility of enemy mortar sites. These wouldn't fire via normal ArmA behaviour (that would be too OP I guess), but due to a script for that.
+
+### General gameplay
+* Adding the guerilla faction, which can be able to hold own sectors during the game
+* Really just a thought at the moment and I can't promise in any way at the moment that this will make it in to 96 (but I planning it in general): making that faction also playable.
+
+### Civilian reputation
+* A new value will be implemented: Civilian Reputation
+* This value will indicate if the locals are appreciating your efforts or if they don't want you in their area
+* It's positively affected by taking and holding sectors, doing sidemissions which belong to civilian help, general progression during the campaign, etc.
+* It's negatively affected by killing civilians, destroying civil buildings, destroying or steal civilian vehicles, loosing sectors to the enemy, etc.
+* Range will be from -100 to 100.
+* From -25 to 25 it means a neutral state to the player
+* From -50 to -25 it should be possible that civilians could pick up weapons from the ground and shoot at players, inform the enemy about blufor movements or guerillas may be placing IEDs in blufor territory
+* From 25 to 50 it should be possible to recruit a kind of informant from the civilian sectors. This will create some intel points (which have to be collected from him) and also possible (but rare) time critical tasks like defend or free the informant
+* From -75 to -50 the guerilla forces will start to help the enemy at sector defense or joining his battlegroups with some men and light vehicles
+* From 50 to 75 the guerilla forces will sometimes defend blufor sectors if they are under attack and rarely could join blufor attacks on enemy sectors. Sidemissions to strengthen the guerilla forces will be available
+* From -100 to -75 they will also start attacking on their own, so the player has some kind of two enemies against him. Also they can ambush and attack roaming players everywhere in blufor territory, lay IEDs more frequently, etc.
+* From 75 to 100 they do the opposite. They'll start attacking the enemy on their own, try to intercept enemy reinforcements, may guard logistic convoys (defend them if they're ambushed by the enemy), provide the player with intel about the enemy
