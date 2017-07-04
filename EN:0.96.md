@@ -37,15 +37,15 @@ Well then... let's get started with that list:
 * Really just a thought at the moment and I can't promise in any way at the moment that this will make it in to 96 (but I planning it in general): making that faction also playable.
 
 ### Civilian reputation
-* A new value will be implemented: Civilian Reputation
-* This value will indicate if the locals are appreciating your efforts or if they don't want you in their area
-* It's positively affected by taking and holding sectors, doing sidemissions which belong to civilian help, general progression during the campaign, etc.
-* It's negatively affected by killing civilians, destroying civil buildings, destroying or steal civilian vehicles, loosing sectors to the enemy, etc.
+* A new value will be implemented: Civilian Reputation.
+* This value will indicate if the locals are appreciating your efforts or if they don't want you in the area.
+* It's positively affected by taking and holding sectors, doing side missions which belong to civilian help, general progression during the campaign, etc.
+* It's negatively affected by killing civilians, destroying civil buildings, destroying or stealing civil vehicles, losing sectors to the enemy, etc.
 * Range will be from -100 to 100.
-* From -25 to 25 it means a neutral state to the player
-* From -50 to -25 it should be possible that civilians could pick up weapons from the ground and shoot at players, inform the enemy about blufor movements or guerillas may be placing IEDs in blufor territory
-* From 25 to 50 it should be possible to recruit a kind of informant from the civilian sectors. This will create some intel points (which have to be collected from him) and also possible (but rare) time critical tasks like defend or free the informant
-* From -75 to -50 the guerilla forces will start to help the enemy at sector defense or joining his battlegroups with some men and light vehicles
-* From 50 to 75 the guerilla forces will sometimes defend blufor sectors if they are under attack and rarely could join blufor attacks on enemy sectors. Sidemissions to strengthen the guerilla forces will be available
+* From -25 to 25 it means a neutral state to the player.
+* From -50 to -25 it should be possible that civilians could pick up weapons from the ground and shoot at players, inform the enemy about blufor movements or guerrillas may be placing IEDs in blufor territory.
+* From 25 to 50 it should be possible to recruit a kind of informant from the civilian sectors. This will create some intel points (which have to be collected from him) and also possible (but rare) time critical tasks like defend or free the informant.
+* From -75 to -50 the guerrilla forces will start to help the enemy at sector defense or joining his battlegroups with some men and light vehicles.
+* From 50 to 75 the guerrilla forces will sometimes defend blufor sectors if they are under attack and rarely could join blufor attacks on enemy sectors. Side missions to strengthen the guerrilla forces will be available.
 * From -100 to -75 they will also start attacking on their own, so the player has some kind of two enemies against him. Also they can ambush and attack roaming players everywhere in blufor territory, lay IEDs more frequently, etc.
-* From 75 to 100 they do the opposite. They'll start attacking the enemy on their own, try to intercept enemy reinforcements, may guard logistic convoys (defend them if they're ambushed by the enemy), provide the player with intel about the enemy
+* From 75 to 100 they do the opposite. They'll start attacking the enemy on their own, try to intercept enemy reinforcements, may guard logistic convoys (defend them if they're ambushed by the enemy), provide the player with intel about the enemy.
