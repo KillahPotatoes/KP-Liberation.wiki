@@ -1,42 +1,39 @@
 ## Overview of tentative ideas for KP Liberation 0.96 (Strategic Overhaul Release)
-This isn't a finished "planned features" list and may also be expanded in the next weeks.
-Basically it's also no "all which is written here will be in 96 for sure" list. It's more the result of own brainstorming, ideas and thoughts about improving the mission in a way I personally would appreciate it.
-As I'm in general a "one man army" concerning the coding etc. in the development it will also take time to finish the 0.96 version (as I've said it before). Personally I would expect there could be a "finished 0.96" at the end of september.
+This isn't a finished "planned features" list and may also be expanded in the next few weeks. Basically it's also no "all which is written here will be in 96 for sure" list, it is more the result of my own brainstorming of ideas and thoughts about improving the mission in a way I personally would appreciate. As I'm generally a "one man army" concerning the coding etc. the development will also take time to finish the 0.96 version (as I've said before). Personally I would expect there could maybe be a "finished 0.96" at the end of September.
 
-You can be sure that I'll provide for each "finished functionality" an experimental pbo, so you can hunt bugs, test it, make suggestions and may also be able to contribute something you would like. So the same procedure as before :)
-We (you... and you... also you behind there... and I) will see together how this will behave concerning balance, bugs, stability and performance. And we'll see what we can really finish until september and what will be postponed to another version. Basically I want all of it in Liberation, but we've to see if it's possible, suitable and how much time it would take to implement.
+You can be sure that I'll provide for each "finished functionality" an experimental pbo, so you can hunt bugs, test it, make suggestions and may also be able to contribute something you would like, so the same procedure as before. :) We (you... and you... also you behind there... and I) will see together how this will behave concerning balance, bugs, stability and performance and we'll see what we can really finish until September and what will be postponed to another version. Basically I want all of it in Liberation but we've to see if it's possible, suitable and how much time it would take to implement.
 
-Also with this list you've an idea of my thoughts, so you can build upon that concerning suggestions without suggest something to which I can only say than "I've already planned this". ^^
+Also with this list you will have an idea of my thoughts, so you can build upon that concerning suggestions without suggesting something to which I can only say "I've already planned this" in reply. ^^
 
-Well then.... let's get started with that list:
+Well then... let's get started with that list:
 
 ### Intel
-* Generate Intel points via observing of enemy movements or positions
-* Generate Intel points via hiring civilian informants
-* Generate Intel points via interactions with the local population or guerilla forces
+* Generate intel points via observation of enemy movements or positions.
+* Generate intel points via hiring civilian informants.
+* Generate intel points via interactions with the local population or guerrilla forces.
 
 ### Enemy awareness and strength
-* Split the awareness into two values -> enemy strength and awareness
-* Strength will indicate how much assets and men the enemy could send into battle etc.
-* Awareness will indicate how much the enemy will see a threat in your progress or actions and if he should react on your action
-* Strength should be lowered by taking bases or interrupt enemy supply lines. It should be raised during time via some "the enemy can still reinforce through that way" or similar
-* Awareness should be basically still the "actual awareness" concerning raising and lowering
-* So basically awareness will indicate how often the enemy would do any actions against the players and the strength would indicate how many vehicles and men he would be able to send for that
+* Split the awareness into two values -> enemy strength and awareness.
+* Strength will indicate how many assets and men the enemy could send into battle etc.
+* Awareness will indicate how much the enemy will see a threat in your progress or actions and if he should react to your action.
+* Strength should be lowered by taking bases or interrupting enemy supply lines. It should be raised over time via some kind of "the enemy can still reinforce through that way" or something similar.
+* Awareness should basically still be the "actual awareness" concerning raising and lowering.
+* So basically awareness will indicate how often the enemy would perform any actions against the players and the strength would indicate how many vehicles and men they would be able to send for each action.
 
 ### Enemy behaviour and capabilities
-* FOBs should be "unknown" for the enemy after they're established
-* The enemy should send some kind of recon teams or may be informed by civilians about blufor FOBs or capabilities (resource count, many air building, etc.)
+* FOBs should be "unknown" to the enemy after they're established.
+* The enemy should send some kind of recon team or may be informed by civilians about blufor FOBs and/or capabilities (resource count, amount of air building, etc.).
 * Battlegroups should only spawn at enemy bases and not "somewhere in the open". I think this could bring more strategic gameplay, as you can plan how to cut off enemy reinforcements or battlegroups via ambushes on possible routes etc.
-* If you enter enemy radiotower areas he should "know about your presence" (like the players do with blufor RTs) and may react on these approaches
-* The targets of the enemy should be evaluated on the resource count and the distance to opfor sectors. Concerning FOBs it should be also important how many vehicles and "air buildings" are there to evaluate the value of a target
-* There should be no "endless" source of reinforcements for the enemy. Moreover he should have some caps of men, light vehicles, armed vehicles, helicopters, etc. depending on his strength. And the caps will be reset after every 3 hours for example.
-* Maybe a kind of "high value" enemy installments at airfields or seaports, which influence these cap reset timer, the enemy capability caps or the enemy strength value in some way
-* More roaming or patrolling enemies in enemy territory, depending on his awareness
-* If playing with the logistics system there will be the possibility that the enemy will do an ambush on these convoys, depending on the distance to his territory, which will create a time critic task for the players
-* Possibility of enemy mortar sites. These wouldn't fire via normal ArmA behaviour (that would be too OP I guess), but due to a script for that.
+* If you enter enemy radio tower areas they should "know about your presence" (like the players do with blufor RTs) and may react on these approaches.
+* The targets of the enemy should be evaluated on the resource count and the distance to opfor sectors. Concerning FOBs it should be also important how many vehicles and "air buildings" are there to evaluate the value of a target.
+* There should be no "endless" source of reinforcements for the enemy. Moreover he should have some caps of men, light vehicles, armed vehicles, helicopters, etc. depending on his strength and the caps will be reset after every 3 hours for example.
+* Maybe a kind of "high value" enemy instalment at airfields or seaports, which influence these cap reset timer, the enemy capability caps or the enemy strength value in some way.
+* More roaming or patrolling enemies in enemy territory, depending on their awareness.
+* If playing with the logistics system there will be the possibility that the enemy will perform an ambush on these convoys, depending on the distance to his territory, which will create a time critical task for the players.
+* Possibility of enemy mortar sites. These wouldn't fire via normal ArmA behaviour (that would be too OP I guess), but via a script for that.
 
 ### General gameplay
-* Adding the guerilla faction, which can be able to hold own sectors during the game
+* Adding the guerrilla faction, which can be able to hold own sectors during the game.
 * Really just a thought at the moment and I can't promise in any way at the moment that this will make it in to 96 (but I planning it in general): making that faction also playable.
 
 ### Civilian reputation
