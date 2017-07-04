@@ -32,9 +32,13 @@ Well then... let's get started with that list:
 * If playing with the logistics system there will be the possibility that the enemy will perform an ambush on these convoys, depending on the distance to his territory, which will create a time critical task for the players.
 * Possibility of enemy mortar sites. These wouldn't fire via normal ArmA behaviour (that would be too OP I guess), but via a script for that.
 
-### General gameplay
+### Guerilla faction
 * Adding the guerrilla faction, which can be able to hold own sectors during the game.
-* Really just a thought at the moment and I can't promise in any way at the moment that this will make it in to 96 (but I planning it in general): making that faction also playable.
+* Really just a thought at the moment and I can't promise in any way at the moment that this will make it in to 96 (but I planning it in general): making that faction also playable with 8 player slots.
+* At the start the faction won't be very present and more a roaming nomad behaviour.
+* If the guerilla will turn against the enemy, they will rarely start to capture sectors on their own.
+* You can give the guerilla forces during midgame also sectors, which will increase their strength. But it'll also strengthen a possible enemy if they'll turn against you.
+* If they capture sectors on their own, you can also demand these sectors from them. This action will have a negative effect on your reputation.
 
 ### Civilian reputation
 * A new value will be implemented: Civilian Reputation.
