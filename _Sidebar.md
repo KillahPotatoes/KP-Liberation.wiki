@@ -29,6 +29,7 @@
         * [Produktion](https://github.com/Wyqer/kp_liberation/wiki/DE:Produktion)
         * [Logistik](https://github.com/Wyqer/kp_liberation/wiki/DE:Logistik)
     * Für Admins
+        * [Wichtige Hinweise](https://github.com/Wyqer/kp_liberation/wiki/DE:WichtigeHinweise)
     * Für Entwickler
         * [Changelog](https://github.com/Wyqer/kp_liberation/wiki/DE:Changelog)
         * [Versionierung](https://github.com/Wyqer/kp_liberation/wiki/DE:Versionierung)
