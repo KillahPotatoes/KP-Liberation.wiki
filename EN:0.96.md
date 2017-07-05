@@ -53,3 +53,18 @@ Well then... let's get started with that list:
 * From 50 to 75 the guerrilla forces will sometimes defend blufor sectors if they are under attack and rarely could join blufor attacks on enemy sectors. Side missions to strengthen the guerrilla forces will be available.
 * From -100 to -75 they will also start attacking on their own, so the player has some kind of two enemies against him. Also they can ambush and attack roaming players everywhere in blufor territory, lay IEDs more frequently, etc.
 * From 75 to 100 they do the opposite. They'll start attacking the enemy on their own, try to intercept enemy reinforcements, may guard logistic convoys (defend them if they're ambushed by the enemy), provide the player with intel about the enemy.
+
+### Sidemissions
+* I don't want to implement much "randomness" to the general sidemission types, as this would lower the "planning possibility" for the players.
+* So I think about sidemissions types which have to be started and paid with intel like:
+    * Destroy enemy Installments (FOBs, etc.)
+    * Ambush enemy movements (convoys, etc.)
+    * Support local population (supply deliveries, rescue prisoners, evacuate/defend loyal civilians, etc.)
+    * Support guerilla forces, if you've a high enough reputation (weapon deliveries, vehicle deliveries, help defending a guerilla camp, etc.)
+* Also there should be random time critical sidemissions beside of the "enemy is attacking sector or fob" events like:
+    * `Type` -> `What happen if you don't finish it`
+    * Ambushed convoy -> could loose a logistic convoy and the ressources
+    * Hired informant needs help -> loose the informant and some reputation
+    * Enemy Recon Team spotted -> Enemy could gather information about FOB positions etc.
+    * Guerilla forces need medical assistance -> could lower their strength and you loose reputation
+    * 
