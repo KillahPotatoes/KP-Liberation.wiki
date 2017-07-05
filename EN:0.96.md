@@ -33,6 +33,7 @@ Well then... let's get started with that list:
 * More roaming or patrolling enemies in enemy territory, depending on their awareness.
 * If playing with the logistics system there will be the possibility that the enemy will perform an ambush on these convoys, depending on the distance to his territory, which will create a time critical task for the players.
 * Possibility of enemy mortar sites. These wouldn't fire via normal ArmA behaviour (that would be too OP I guess), but via a script for that.
+* Enemy airspace shouldn't be that save anymore as it is at the moment. Still thinking about a suitable AA mechanic inside enemy airspace which would make it more dangerous but not impossible for "behind enemy lines" approaches.
 
 ### Guerilla faction
 * Adding the guerrilla faction, which can be able to hold own sectors during the game.
