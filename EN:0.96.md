@@ -67,4 +67,6 @@ Well then... let's get started with that list:
     * Hired informant needs help -> loose the informant and some reputation
     * Enemy Recon Team spotted -> Enemy could gather information about FOB positions etc.
     * Guerilla forces need medical assistance -> could lower their strength and you loose reputation
-    * 
+* I guess there could be some more in the end, but basically I don't want to add these "automatic missions" more rarely and for sure depending on reputation, enemy strength and awareness etc.
+* Reason is, that Liberation should keep the focus on planning and a "progress like the players want" and not transform to a "random mission generator" playstyle, where the mission "always" tells the player what he should do now. Hope you all know what I mean.
+* At the moment the Sidemissions are very static beside of the location. As already suggested, I'll add more randomization inside the mission types itself concerning enemy strength and type of assets. Even some "random events" which could happen during a sidemission. SondreBrakken made a good suggestions which equals my thoughts basically: https://github.com/Wyqer/kp_liberation/issues/7#issuecomment-311935640
