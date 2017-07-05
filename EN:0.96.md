@@ -7,6 +7,8 @@ Also with this list you will have an idea of my thoughts, so you can build upon 
 
 Well then... let's get started with that list:
 
+*Last updated: 5th July 2017*
+
 ### Intel
 * Generate intel points via observation of enemy movements or positions.
 * Generate intel points via hiring civilian informants.
