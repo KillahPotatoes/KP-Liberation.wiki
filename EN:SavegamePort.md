@@ -9,9 +9,24 @@ This top line (marked by the red “1”) is for writing down small codes that w
 
 First you have to start your Liberation game on your local (client) or dedicated (server) host. Once you're in-game, you need to login as admin and hit the “ESC” key to see the debug console in the usual “Menu” screen.
 
+Local:
 In the line marked with number 1 you should enter:
 
     profileNamespace getVariable GRLIB_save_key;
+
+Server:
+In the line marked with number 1 you should enter:
+
+    mySavegame
+
+In the box marked with number 3 you should enter:
+
+    mySavegame = profileNamespace getVariable GRLIB_save_key;
+    publicVariable "mySavegame";
+
+And then press execute on server (button marked with 4)
+
+Now you've the data in the line under `mySavegame`, like you would have it if you do it like the way for receiving the local save data.
 
 ### Second Step (Area 2) -> Copy the save data from the console.
 
