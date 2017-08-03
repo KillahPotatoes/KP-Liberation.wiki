@@ -43,8 +43,8 @@ Well then... let's get started with that list:
 * You can give the guerilla forces during midgame also sectors, which will increase their strength. But it'll also strengthen a possible enemy if they'll turn against you.
 * If they capture sectors on their own, you can also demand these sectors from them. This action will have a negative effect on your reputation.
 
-### Civilian reputation
-* A new value will be implemented: Civilian Reputation.
+### Civil reputation
+* A new value will be implemented: Civil Reputation.
 * This value will indicate if the locals are appreciating your efforts or if they don't want you in the area.
 * It's positively affected by taking and holding sectors, doing side missions which belong to civilian help, general progression during the campaign, etc.
 * It's negatively affected by killing civilians, destroying civil buildings, destroying or stealing civil vehicles, losing sectors to the enemy, etc.
