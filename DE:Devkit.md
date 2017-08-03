@@ -78,3 +78,5 @@ Hier sollten immer alle Objekte zusammen ausgewählt und verschoben werden. Nur 
 Nach Erstellen der mission.sqm hast Du es fast geschafft. Als nächstes musst Du alle Ordner aus dem missionframework kopieren und in den Ordner, wo sich Deine mission.sqm befindet, einfügen. Dann benutze ein Programm, wie [PBO Manager](http://www.armaholic.com/page.php?id=16369) oder [PBO View](http://www.armaholic.com/page.php?id=1434), um den Ordner zu einer pbo zu komprimieren. Diese dann in den mpmissions Ordner Deines ArmA 3 Client oder Server verschieben und ab dafür.
 
 Viel Spass und hab keine Hemmungen, um Hilfe in unserem [Liberation Discord](https://discord.gg/bpPUU48) zu bitten.
+
+Artikel ins Deutsche übersetzt durch [madpat3](https://github.com/madpat3)
