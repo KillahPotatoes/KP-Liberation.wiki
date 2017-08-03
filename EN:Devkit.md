@@ -60,7 +60,7 @@ With these markers you define where the Radio Towers will spawn. At each marker 
 Markers for the military bases which also lock certain vehicles. Place them on military camps which are preplaced on the map first. You should have at least 20 military sectors on the map to have enough for the locked vehicles. If there aren't enough military sites on the map you could place some basic custom structures via the editor and place the military marker there. These markers have to be named after placing individually.
 
 #### capture
-You define the position of "capture" sectors, commonly named "Cities/Villages" with these markers. Most maps typically have enough cities/towns already named on the map, so just place these markers in the center of these towns. You should have at least 30 capture markers scattered around your map. Keep **in mind that you should have at least 600m distance between capture and factory markers on your map.**
+You define the position of "capture" sectors, commonly named "Cities/Villages" with these markers. Most maps typically have enough cities/towns already named on the map, so just place these markers in the center of these towns. You should have at least 30 capture markers scattered around your map. **Keep in mind that you should have at least 600m distance between capture and factory markers on your map.**
 
 #### factory
 Placed on "industrial" areas on the map. They will provide sectors with all production capabilities, so you should have at least 20 of them on the map. These sectors shouldn't be too clustered together, otherwise they make too easy of a target. **Keep in mind that you should have at least 600m distance between capture and factory markers on your map.**
