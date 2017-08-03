@@ -30,7 +30,7 @@ Now you've the data in the line under `mySavegame`, like you would have it if yo
 
 ### Second Step (Area 2) -> Copy the save data from the console.
 
-When you hit enter you'll then see the return value of your previous code input. It'll be a very long, multidimensional array (depending on how long you have been playing that save for).
+You'll then see the return value of your previous code input. It'll be a very long, multidimensional array (depending on how long you have been playing that save for).
 
 Click within the line (marked by the red “2” and hit Ctrl+A to highlight everything, then hit Ctrl+C to copy it to your clipboard. Maybe you should paste it, with Ctrl+V, inside a text document or something safe, so that you won't lose it during the next steps.
 
@@ -40,7 +40,7 @@ That's your save data and it should look like this example:
 
 ### Third Step (Area 3) -> Getting the save ready to move.
 
-Now you can disconnect from your game and you need to start a local or dedicated hosted game wherever it is you want to move or copy your save data to. So to move it to your local host, you want to open a mission on your client server (local LAN). To move it to your dedicated server, you want to open a mission there on your dedicated server. This can be an empty mission or any other, as long as you have access to the debug console (some missions have it disabled even for admin - you could create a blank mission with access by putting down a playable unit on any map in editor and clicking “Attributes” > “States” > “Debug Console:” > “Available for everyone” or “Available for the host or logged in-admin”). Warning: It is very important that you don't start Liberation.
+Now you can disconnect from your game and you need to start a local or dedicated hosted game wherever it is you want to move or copy your save data to. So to move it to your local host, you want to open a mission on your client server (local LAN). To move it to your dedicated server, you want to open a mission there on your dedicated server. This can be an empty mission or any other, as long as you have access to the debug console (some missions have it disabled even for admin - you could create a blank mission with access by putting down a playable unit on any map in editor and clicking “Attributes” > “States” > “Debug Console:” > “Available for everyone” or “Available for the host or logged in-admin”). **Warning: It is very important that you don't start Liberation.**
 
 After you are in-game you need to login as admin again (you are automatically an admin on your own local host) and paste the following into the area (marked by the red “3”) of the debug console:
 
