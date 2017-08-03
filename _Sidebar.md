@@ -33,4 +33,5 @@
         * [Config Dateien](https://github.com/Wyqer/kp_liberation/wiki/DE:ConfigDateien)
     * Für Entwickler
         * [Changelog](https://github.com/Wyqer/kp_liberation/wiki/DE:Changelog)
+        * [Devkit mission.sqm](https://github.com/Wyqer/kp_liberation/wiki/DE:Devkit)
         * [Versionierung](https://github.com/Wyqer/kp_liberation/wiki/DE:Versionierung)
