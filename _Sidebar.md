@@ -36,3 +36,5 @@
         * [Changelog](https://github.com/Wyqer/kp_liberation/wiki/DE:Changelog)
         * [Devkit mission.sqm](https://github.com/Wyqer/kp_liberation/wiki/DE:Devkit)
         * [Versionierung](https://github.com/Wyqer/kp_liberation/wiki/DE:Versionierung)
+    * Planned Features
+        * [0.96](https://github.com/Wyqer/kp_liberation/wiki/DE:0.96)
