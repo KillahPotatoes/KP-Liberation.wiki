@@ -160,4 +160,7 @@ So etwa:
 Dass keine Feind spawnen passiert, wenn Du nicht die erforderlichen Mods für das Preset oder für die voreingestellte Mission, die Du ausgewählt hast, geladen hast.
 
 Also vergewissere Dich, dass der Server und alle Clients die erforderlichen Mods geladen haben. Die erforderlichen Mods für die voreingestellten Missionen können überall dort, wo Du die Missionsdateien herkriegst, eingesehen werden. Und in den Presets befindet sich immer ein Kommentar bezüglich der benötigten Mods für das jeweilige Preset.
-Nach oben
+
+[Nach oben](https://github.com/Wyqer/kp_liberation/wiki/DE:FAQ#%C3%9Cberblick)
+
+Artikel ins Deutsche übersetzt durch [madpat3](https://github.com/madpat3)
