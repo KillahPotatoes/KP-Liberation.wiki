@@ -29,7 +29,7 @@ These are the buildings/objects/vehicles within the Logistical Tab (second from 
 * Large Storage Area
 > This is a free storage area that holds 40 resource crates, if crates aren’t stored within a storage area at an FOB, they won’t be counted to any resource piles. 
 
->Crates not stored in any storage areas will delete on server restart. 
+> Crates not stored in any storage areas will delete on server restart. 
 * Salvage Depot
 > This structure is needed at an FOB to recycle anything that was not free, at that FOB only. For example, you don’t need the Salvage Depot to recycle a set of sandbags, as these are free in the buildings list, you do need it to recycle a Hunter (or even an enemy Ifrit) however.
 * Flight Control
@@ -44,6 +44,8 @@ These are the buildings/objects/vehicles within the Logistical Tab (second from 
 > These are mobile repair/fuel/ammo sources capable of repairing/refuelling/rearming any vehicle locally, on and off of the battlefield.
 * Functional Containers
 > These are static repair/fuel/ammo sources capable of repairing/refuelling/rearming any vehicle locally, on and off of the battlefield.
+
+[Top](https://github.com/Wyqer/kp_liberation/wiki/EN:FAQ#overview)
 
 ### How can I build my FOBs closer to sectors?
 **Warning: There is no promise that this won't cause bugs, because it's not the intended gameplay mechanic.**
