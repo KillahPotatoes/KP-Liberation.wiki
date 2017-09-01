@@ -19,7 +19,7 @@
     * Planned Features
         * [0.96](https://github.com/Wyqer/kp_liberation/wiki/EN:0.96)
 * Deutsch
-    * FAQ
+    * [FAQ](https://github.com/Wyqer/kp_liberation/wiki/DE:FAQ)
     * Für Spieler
         * [Übersicht](https://github.com/Wyqer/kp_liberation/wiki/DE:%C3%9Cbersicht)
         * [Einführung](https://github.com/Wyqer/kp_liberation/wiki/DE:Einf%C3%BChrung)
