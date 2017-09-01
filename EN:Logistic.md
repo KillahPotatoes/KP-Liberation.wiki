@@ -75,7 +75,7 @@ To use the logistic system as a replacement for the passive income, you should d
 Let's assume you've a FOB and a factory sector where you produce ammo:
 * Create a logistic group with one truck.
 * Select the factory sector as destination A.
-* In the field of destination A for ammo enter something like 100000.
+* In the field of destination A for ammo enter something like 100,000.
 * As destination B you select the FOB.
 * Confirm the mission.
 
@@ -84,7 +84,7 @@ This will result in the following behaviour:
 * If the 300 ammo is available at the sector storage it will be loaded on the truck.
 * The group drives to your FOB and unload the 300 ammo there.
 * Afterwards it will drive back to the factory sector and waits again until 300 ammo is available.
-* So the truck will drive back and forth the whole time (as it will take some time to gather 100000 resources).
-* With this setting you'll produce a automatic passive income of 300 ammo every 1,5 hours per sector (with resource multiplier 1)
+* So the truck will drive back and forth the whole time (as it will take some time to gather 100,000 resources).
+* With this setting you'll produce an automatic passive income of 300 ammo every 1,5 hours per sector (with resource multiplier 1)
 
 If you change the production in a sector, you can also set for this example the resources for destination A to 100000 supplies, 100000 ammo and 100000 fuel. This will result in the truck carrying whatever you produce at the sector and bringing it to the FOB you choose.
