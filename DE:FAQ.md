@@ -6,7 +6,7 @@ Dieser FAQ-Bereich wird erweitert, abhängig von weiteren häufig gestellten Fra
 * [Wie kann ich alle Funktionen für Zeus freigeben?](https://github.com/Wyqer/kp_liberation/wiki/DE:FAQ#wie-kann-ich-uneingeschr%C3%A4nkten-zeus-erlauben)
 * [Parameter sind korrekt eingestellt, aber die Sanitäter können mit Verbandkasten nicht wieder beleben?](https://github.com/Wyqer/kp_liberation/wiki/DE:FAQ#parameter-sind-korrekt-eingestellt-aber-nicht-sanit%C3%A4ter-k%C3%B6nnen-nicht-mit-einem-verbandkasten-wiederbeleben)
 * [Warum kann ich die Parameter in der Lobby nicht verändern?](https://github.com/Wyqer/kp_liberation/wiki/DE:FAQ#warum-kann-ich-die-parametereinstellungen-in-der-lobby-nicht-ver%C3%A4ndern)
-* [Warum spawne ich auf der Insel ohne Funktionen?]()
+* [Warum spawne ich auf der Insel ohne Funktionen?](https://github.com/Wyqer/kp_liberation/wiki/DE:FAQ#warum-spawne-ich-auf-der-insel-ohne-funktionen)
 * [Warum spawnen keine Feinde in den Sektoren?](https://github.com/Wyqer/kp_liberation/wiki/DE:FAQ#warum-spawnen-keine-feinde-in-den-sektoren)
 
 ### Bauobjekte und ihre Funktionen.
