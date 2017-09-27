@@ -37,7 +37,7 @@ These are the buildings/objects/vehicles within the Logistical Tab (second from 
 * Helipad
 > This raises the rotary wing cap by 1 and without a free helicopter slot you won’t be able to build any more helicopters. The Helipad can only be built at an FOB with an already built Flight Control and is only active whilst that Flight Control still exists. IE, if enemy destroy the Flight Control, you lose your cap increase per Helipad at that FOB.
 * Tent Hangar
-> This raises the fixed wing cap by 1 and without a free plane slot you won’t be able to build any more helicopters. The Tent Hangar can only be built at an FOB with an already built Flight Control and is only active whilst that Flight Control still exists. IE, if enemy destroy the Tent Hangar, you lose your cap increase per Tent Hangar at that FOB.
+> This raises the fixed wing cap by 1 and without a free plane slot you won’t be able to build any more planes or jets. The Tent Hangar can only be built at an FOB with an already built Flight Control and is only active whilst that Flight Control still exists. IE, if enemy destroy the Tent Hangar, you lose your cap increase per Tent Hangar at that FOB.
 * CRV-6e Bobcat
 > This is a multi-functional combat recovery vehicle. As well as being a light-combat ready APC, it can also repair, refuel and rearm other vehicles on and off of the battlefield. As such, it is quite an expensive asset to have and should be kept safe. 
 * Functional Trucks
