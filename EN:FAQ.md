@@ -118,7 +118,37 @@ to:
 ### How can I grant production/logistic dialog access to other players?
 There are some possibilities to grant this access to other players beside the commander. Personally I won't recommend this edit (that's why it's not in the official version) as it could lead to strange side effect when rare situations happen, like players change values at the same time.
 
-*Continuing later this day*
+**Allow all players access**
+
+\scripts\client\actions\action_manager.sqf -> Lines 237 and 249
+
+remove:
+
+    && (player == ([] call F_getCommander) || [] call F_isAdmin)
+
+**Allow only specific players access**
+
+\scripts\client\actions\action_manager.sqf -> Lines 237 and 249
+
+from:
+
+    && (player == ([] call F_getCommander) || [] call F_isAdmin)
+
+to:
+
+    && ((getPlayerUID player) in KP_liberation_logistic_whitelist)
+
+whitelist.sqf
+
+add to the end:
+
+    KP_liberation_logistic_whitelist = [
+        "SteamID64",
+        "SteamID64",
+        "SteamID64"
+    ];
+
+replace the `SteamID64` with the IDs of the players you want to grant access. Remember, that the IDs have to be inside quotation marks.
 
 [Top](https://github.com/Wyqer/kp_liberation/wiki/EN:FAQ#overview)
 
