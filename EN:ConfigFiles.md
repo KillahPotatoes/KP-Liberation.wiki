@@ -12,7 +12,7 @@ If you don't want to use a blacklisted arsenal or the items you would want to bl
 
 Keep in mind that you don't need to create a preset if you play with mods or something. If you stick to the blacklist method the mission will automaticly crawl through all mods and add all items from the mods to the virtual arsenal, if they're not entered in the blacklist array. So it adapts fully automaticly to the used mods.
 
-### presets\[blufor/opfor/resistance/civilians]\custom.sqf
+### presets\\[blufor/opfor/resistance/civilians]\custom.sqf
 You can edit these files as you like. You can edit what's in the build menu, what kind of soldiers are on your side, what soldiers and vehicles are on the enemy side, which vehicles should be locked by bases and even the appearance of the civilians.
 
 You can surely also edit the other files in the presets folder if you've chosen the rhs preset for example, then you can also edit the rhs.sqf.
