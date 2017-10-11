@@ -38,3 +38,23 @@
         * [Versionierung](https://github.com/Wyqer/kp_liberation/wiki/DE:Versionierung)
     * Geplante Features
         * [0.96](https://github.com/Wyqer/kp_liberation/wiki/DE:0.96)
+* Français
+    * FAQ
+    * Pour les joueurs
+        * Aperçu
+        * Introduction
+        * Démarrage de la campagne
+        * Types de secteurs
+        * Resources
+        * Production
+        * Logistique
+    * Pour les admins
+        * Conseils Importants
+        * Fichiers de configuration
+        * Import/Export de sauvegarde
+    * Pour les développeurs
+        * Changelog
+        * Devkit mission.sqm
+        * Versioning
+    * Fonctionnalités prévues
+        * 0.96
