@@ -16,8 +16,6 @@
         * [Changelog](https://github.com/Wyqer/kp_liberation/wiki/EN:Changelog)
         * [Devkit mission.sqm](https://github.com/Wyqer/kp_liberation/wiki/EN:Devkit)
         * [Versioning](https://github.com/Wyqer/kp_liberation/wiki/EN:Versioning)
-    * Planned Features
-        * [0.96](https://github.com/Wyqer/kp_liberation/wiki/EN:0.96)
 * Deutsch
     * [FAQ](https://github.com/Wyqer/kp_liberation/wiki/DE:FAQ)
     * Für Spieler
@@ -36,8 +34,6 @@
         * [Changelog](https://github.com/Wyqer/kp_liberation/wiki/DE:Changelog)
         * [Devkit mission.sqm](https://github.com/Wyqer/kp_liberation/wiki/DE:Devkit)
         * [Versionierung](https://github.com/Wyqer/kp_liberation/wiki/DE:Versionierung)
-    * Geplante Features
-        * [0.96](https://github.com/Wyqer/kp_liberation/wiki/DE:0.96)
 * Français
     * FAQ
     * Pour les joueurs
@@ -56,5 +52,3 @@
         * Changelog
         * Devkit mission.sqm
         * Versioning
-    * Fonctionnalités prévues
-        * 0.96
