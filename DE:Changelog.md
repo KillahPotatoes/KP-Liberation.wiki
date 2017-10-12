@@ -1,4 +1,4 @@
-### 0.96 (12 Oktober 2017)
+### 0.96 (12. Oktober 2017)
 * Hinzugefügt: BI Support System Funktionalität (Icons links und Anforderung per Funk etc.) (momentan deaktiviert, wegen MP Problemen)
     * Hinzugefügt: Parameter für den Zugang zum Support System -> Deaktiviert, Kommandant, Whitelist, Jeder
     * Hinzugefügt: BI Artillerie Support für Artilleriefahrzeuge und Mörser (wenn mit Besatzung gebaut oder nachträglich AI befohlen wird dort als Besatzung einzusteigen)
@@ -70,7 +70,7 @@
 * Fixed: Man konnte nicht unter Stromleitungen bauen.
 * Fixed: Items im Rucksack wurden nicht vom "Arsenal Blacklist Crawler" durchsucht.
 
-### 0.955 (24 Juni 2017)
+### 0.955 (24. Juni 2017)
 * Hinzugefügt: Kleinere dekorative Dinge für die Bauliste.
 * Hinzugefügt: Ausnahme für TFAR Items aus der 1.0 Beta. (dort ist es `TFAR_` und nicht `tf_` in den classnames)
 * Hinzugefügt: Malden missionsdatei. Danke an [Applejakerie](https://github.com/Applejakerie).
@@ -81,7 +81,7 @@
 * Fixed: Produktions- und Logistikübersicht war nicht nutzbar in normaler UI Skalierung.
 * Fixed: Das RHS "Mk.V SOC" Boot hatte keine Recycle Aktion aufgrund der angebrachten statischen Waffen.
 
-### 0.954 (19 Juni 2017)
+### 0.954 (19. Juni 2017)
 * Hinzugefügt: Kleinere dekorative Dinge für die Bauliste.
 * Hinzugefügt: Transportkonfigurationen für die unbewaffneten Blackfish Varianten. Danke an [Applejakerie](https://github.com/Applejakerie).
 * Optimiert: Produktionsübersicht beinhaltet nun einen Farbcode abhängig von der aktuellen Produktion.
@@ -92,7 +92,7 @@
 * Fixed: SDV fehlte im Boote Array, um es über Wasser platzieren zu können.
 * Fixed: H-Barrieren Classname vom geschützten zum öffentlichen geändert.
 
-### 0.953 (12 Juni 2017)
+### 0.953 (12. Juni 2017)
 * Hinzugefügt: Mausradaktion, um die Ressourcen im Lager zu sortieren.
 * Update: Italienische Übersetzung. Danke an [k4s0](https://github.com/k4s0)
 * Update: Deutsche Übersetzung. (ein paar Umlaute)
@@ -104,7 +104,7 @@
 * Fixed: Fehler im Produktionsdialog aufgrund einer falsch eingetragenen globalen Variable.
 * Fixed: Die letzten 2 Einträge im "Support Tab" des Baumenüs waren nicht sichtbar.
 
-### 0.952 (4 Juni 2017)
+### 0.952 (4. Juni 2017)
 * Hinzugefügt: Mausradaktion zum schieben von Ressourcenkisten.
 * Hinzugefügt: Weitere Transportkonfigurationen für einige Fahrzeuge. Danke an [ChiefOwens](https://github.com/ChiefOwens)
 * Hinzugefügt: Einige RHS Fahrzeuge zu allen Presets.
@@ -119,7 +119,7 @@
 * Fixed: Startfahrzeuge spawnten mit Gegenständen im Inventar.
 * Fixed: Seltener Fehler, dass man Kisten, welche man aus einem Ressourcenlager entnommen hatte, nicht slingloaden konnte.
 
-### 0.951 (28 Mai 2017)
+### 0.951 (28. Mai 2017)
 * Hinzugefügt: Boote am Heck der USS Freedom als Startfahrzeuge für amphibische Annäherung.
 * Hinzugefügt: Transportkonfigurationen für die Guerilla Offroads und Vans.
 * Hinzugefügt: Missionsparameter, um das Arsenal entweder völlig ohne Einschränkungen oder gem. dem eingestellten Preset zu nutzen.
@@ -150,7 +150,7 @@
 * Fixed: Bei Anzeige der Gesamtressourcen zählte auch im Baumenü die Gesamtressourcenmenge.
 * Fixed: Ständige Aktualisierung des Baumenüs.
 
-### 0.95 (22 Mai 2017)
+### 0.95 (22. Mai 2017)
 * Hinzugefügt: Neues Ressourcensystem mit Lagerflächen und Ressourcen gebunden an die FOB, wo sie gelagert sind.
 * Hinzugefügt: Italienische Übersetzung. Danke an [k4s0](https://github.com/k4s0).
 * Hinzugefügt: Option, um die Ausrichtung (direkt nach oben oder am Terrain ausgerichtet) während des bauens zu ändern.
@@ -209,7 +209,7 @@
 * Fixed: Slingloading während Kisten im Helikopter eingeladen sind, führte dazu, dass der Helikopter die eingeladenen Kisten anhängen wollte.
 * Fixed: Einige der baubaren Fallschirmjägergruppen erschienen ohne Fallschirm auf dem Rücken.
 
-### 0.94 (20 März 2017)
+### 0.94 (20. März 2017)
 * Hinzugefügt: Tanoa missionfile und Apex Preset.
 * Hinzugefügt: Individuelle Chimera Basis für Tanoa. Danke an [jus61](https://github.com/jus61).
 * Hinzugefügt: X-Cam-Taunus missionfile.
@@ -233,7 +233,7 @@
 * Fixed: KP Flaggentextur wurde nach dem Laden des Spielstandes nicht übernommen.
 * Fixed: Kartenmarkierungsdeaktivierung funktionierte nicht.
 
-### 0.931 (10 März 2017)
+### 0.931 (10. März 2017)
 * Hinzugefügt: Takistan missionfile.
 * Hinzugefügt: Chernarus missionfile.
 * Hinzugefügt: RHS Takistan Preset (Wüstentarn)
@@ -242,7 +242,7 @@
 * Fixed: BI Revive Fehler.
 * Fixed: Spielstart mit bereits gebauter FOB führte auf Takistan zu Fehlern.
 
-### 0.93 (7 März 2017)
+### 0.93 (7. März 2017)
 * Hinzugefügt: [tt]kp_liberation_config.sqf[/tt] mit einigen weiteren Einstellmöglichkeiten.
 * Hinzugefügt: ACE Unterstützung.
 * Hinzugefügt: Kraftstoffverbrauchsscript.
