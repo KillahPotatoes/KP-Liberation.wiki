@@ -1,3 +1,75 @@
+### 0.96 (12 Oktober 2017)
+* Hinzugefügt: BI Support System Funktionalität (Icons links und Anforderung per Funk etc.) (momentan deaktiviert, wegen MP Problemen)
+    * Hinzugefügt: Parameter für den Zugang zum Support System -> Deaktiviert, Kommandant, Whitelist, Jeder
+    * Hinzugefügt: BI Artillerie Support für Artilleriefahrzeuge und Mörser (wenn mit Besatzung gebaut oder nachträglich AI befohlen wird dort als Besatzung einzusteigen)
+    * Hinzugefügt: Spieler können Artilleryunterstützung von anderen Spielern anfordern (generiert einen wählbaren Auftrag)
+* Hinzugefügt: Zivile Reputation.
+    * Hinzugefügt: Konfigurationsvariablen für die zivile Reputation.
+    * Hinzugefügt: Strafe für das Töten von Zivilisten.
+    * Hinzugefügt: Strafe für das Töten von verbündeten Widerstandskämpfern.
+    * Hinzugefügt: Strafe für das Stehlen von zivilen Fahrzeugen.
+    * Hinzugefügt: Strafe für zerstörte/beschädigte zivile Gebäude. (Berechnung nach Eroberung eines Sektors)
+    * Hinzugefügt: Missionsparameter zur Auswahl, ob die Gebäudestrafe für beschädigte oder nur komplett zerstörte Gebäude angewandt wird.
+    * Hinzugefügt: Reputationsgewinn für eroberte Sektoren.
+    * Hinzugefügt: Nach der Eroberung eines Sektors besteht die Chance verwundete Zivilisten zu finden. Reputationsgewinn, wenn man sie versorgt.
+* Hinzugefügt: Ziviler Informant
+    * Hinzugefügt: Zivile Infomanten spawnen in eroberten Sektoren, wenn das Ansehen bei der Bevölkerung hoch genug ist. (Selteneres Event)
+    * Hinzugefügt: Wird der Informant zur FOB eskortiert, wird etwas Intel gewonnen
+    * Hinzugefügt: Es besteht die Chance, dass der zivile Informant eine zeitlich begrenzte Möglichkeit aktiviert, einen feindlichen Offizier zu töten.
+* Hinzugefügt: Asymmetrische Bedrohungen.
+    * Hinzugefügt: Möglichkeit, dass IEDs in bereits eroberten Sektoren gelegt werden, wenn die Spieler eine schlechte Reputation bei den Zivilisten haben.
+    * Hinzugefügt: Logistikkonvois können von Guerillakräften überfallen werden.
+    * Hinzugefügt: Wert für die Stärke der Guerillakräfte. Dieser wird durch Events, welche mit Guerillaaktivitäten verbunden sind, beeinflusst.
+    * Hinzugefügt: Arrays für die Guerillakräfte in den Presetdateien.
+    * Hinzugefügt: Dynamisches Loadout für die Guerilla Einheiten. Skalierend mit ihrem Stärkewert.
+    * Hinzugefügt: Chance, dass Guerillakräfte sich einem Kampf um einen Sektor als Freund oder Feind anschließen. (Reputationsabhängig)
+    * Hinzugefügt: Chance, dass Guerillakräfte einen Hinterhalt in bereits eroberten Sektoren legen. (Zusätzlich zu IEDs)
+* Hinzugefügt: Chinesische Lokalisation. Danke an [nercon](https://github.com/nercon)
+* Hinzugefügt: Automatisches Server Restart Script für dedizierte Server. Danke an [k4s0](https://github.com/k4s0)
+* Hinzugefügt: Debug Nachrichten Einstellungen für spezifische Missionsfunktionen in den Missionsparametern.
+* Hinzugefügt: Fabrik Kartenmarkierungen zeigen nun, welche Produktionseinrichtungen an der Fabrik verfügbar sind.
+* Hinzugefügt: Laws of War Zivilisten.
+* Hinzugefügt: Laws of War UAV Rucksäcke zur Blacklist.
+* Hinzugefügt: Laws of War AL-6 Pelican Frachtdrohne.
+* Hinzugefügt: Einige der neuen RHS Fahrzeuge.
+* Hinzugefügt: Türkische Lokalisation. Danke an [Carbneth](https://github.com/Carbneth)
+* Hinzugefügt: Parameter für einen Cooldown für die Benutzung von mobilen Respawns.
+* Entfernt: Skill Änderungen der KI durch ein Liberation Skript, da die BI Skripte dafür mittlerweile ausreichend sind bezüglich Wunden, Unterdrückung, etc.
+* Entfernt: Skript welches Fahrzeuge der "Konvoi Überfall" Sekundärmission explodieren lassen konnte.
+* Entfernt: Alte Debug Nachrichten.
+* Aktualisiert: Englische inGame Tutorial Texte im Stringtable. Danke an [FatRefrigerator](https://github.com/FatRefrigerator)
+* Optimiert: Terrainausrichtung von Gebäuden bleibt gleich beim wiederholten bauen von Geäbuden (z.B. bei Mauern nützlich). Danke an [veteran29](https://github.com/veteran29)
+* Optimiert: Einige kleinere interne Umsortierungen der UI Definitionen.
+* Optimiert: Extended Options Menü kann nun lokalisiert werden. Danke an [nercon](https://github.com/nercon)
+* Optimiert: Hervorhebungsfarbe in dem Produktionsdialog von grün auf blau geändert, um Missverständnisse zu vermeiden.
+* Optimiert: Ressourcenmengen jeder FOB oder Produktionsstätte wird nun auch im Dropdown Menü des Logistikdialogs angezeigt. (Nachschub/Munition/Kraftstoff)
+* Optimiert: Anzahl der Logistikgruppen kann nun 26 übersteigen. War vorher durch das Alphabet begrenzt.
+* Optimiert: Übernommene feindliche Fahrzeuge werden nun dem Zeus Interface des Commanders hinzugefügt.
+* Optimiert: Städte produzieren keine Ressourcen mehr.
+* Optimiert: Die Anzahl der IEDs in Sektoren ist nun abhängig von der zivilen Reputation.
+* Optimiert: Korrekturen in einigen Strings des Stringtables.
+* Optimiert: Fabriken besitzen nun nicht mehr sofort alle Produktionseinrichtungen. Beim Kampagnenstart wird für jede Fabrik die initiale Einrichtung festgelegt.
+* Optimiert: Alle veralteten [tt]BIS_fnc_selectRandom[/tt] Funktionen mit dem Enginebefehl [tt]selectRandom[/tt] ersetzt.
+* Optimiert: Das Serverlog enthält nun auch die Performancestatistiken der verbundenen Clients. (Spieler und HCs)
+* Optimiert: Preset System aufgeteilt in voneinander unabhängige Blufor, Opfor, Resistance und Civilian presets. Danke an [Applejakerie](https://github.com/Applejakerie)
+* Optimiert: Städte, Hauptstädte und Fabriken werden nun grundsätzlich von militärischen Schutztruppen bewacht. Bei höherer feindlicher Aggressivität, werden die Schutztruppen durch reguläre Soldaten ersetzt.
+* Optimiert: Im Baumenü fehlten ein paar statische Waffensysteme.
+* Optimiert: Beschlagnahmte zivile Fahrzeuge werden nun an einer FOB gespeichert.
+* Optimiert: Einige Codeoptimierungen und Formatanpassungen.
+* Fixed: Dem Spieler wurden individuelle Rückstoß- und Zielkoeffizienten zugewiesen durch ein Liberation Script.
+* Fixed: Sehr seltener Scriptfehler, wenn man nach dem joinen der Mission direkt per Esc das Spawnmenü geschlossen hat.
+* Fixed: Spieler konnten mehrere FOBs bereitstellen, wenn sie schnell genug die Aktion am gleichen FOB Container auswählten.
+* Fixed: Es war möglich Mörser in der Bauvorschau zu demontieren.
+* Fixed: Fahrzeuge als Bauvorschau konnten als Fahrzeuge gespeichert werden, wenn man direkt nach Bauabbruch die Mission beendete.
+* Fixed: Kleinere Probleme durch das vorherige Standardverhalten "Feuer halten" bei freundlichen KI Einheiten.
+* Fixed: Einige eigene Infanterieeinheiten wurden nicht gespeichert.
+* Fixed: Fallschirmspringer wurden manchmal mit einem Angriffs- anstatt eines Transporthelikopters gespawnt.
+* Fixed: Rettungshelikopterlandeplatz blockierte das Bauen in seiner Umgebung.
+* Fixed: MPKill Eventhandler Problem, wenn ACE genutzt wird.
+* Fixed: Die Zuteilung eines LKWs zu einer Logistikgruppe im Logistikmenü führte zu einem kleinen, nicht spielrelevanten, Fehler, wenn auf einem dedizierten Server gespielt wurde.
+* Fixed: Man konnte nicht unter Stromleitungen bauen.
+* Fixed: Items im Rucksack wurden nicht vom "Arsenal Blacklist Crawler" durchsucht.
+
 ### 0.955 (24 Juni 2017)
 * Hinzugefügt: Kleinere dekorative Dinge für die Bauliste.
 * Hinzugefügt: Ausnahme für TFAR Items aus der 1.0 Beta. (dort ist es `TFAR_` und nicht `tf_` in den classnames)
