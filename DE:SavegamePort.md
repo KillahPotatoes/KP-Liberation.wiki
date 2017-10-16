@@ -20,8 +20,8 @@ In die mit der roten „1“ markierten Zeile, schreibst Du:
 
 In den Bereich markiert mit der roten „3“, schreibst Du:
 
-    profileNamespace getVariable GRLIB_save_key;
-    publicVariable „mySavegame“;
+    mySavegame = profileNamespace getVariable GRLIB_save_key;
+    publicVariable "mySavegame";
 
 Dann klicke SERVER AUSF. (markiert mit der roten „4“).
 
