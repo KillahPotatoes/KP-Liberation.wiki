@@ -8,6 +8,7 @@
         * [Resources](https://github.com/Wyqer/kp_liberation/wiki/EN:Resources)
         * [Production](https://github.com/Wyqer/kp_liberation/wiki/EN:Production)
         * [Logistic](https://github.com/Wyqer/kp_liberation/wiki/EN:Logistic)
+        * [Civlians / Resistance](https://github.com/Wyqer/kp_liberation/wiki/EN:CIVREP)
     * For Admins
         * [Important Hints](https://github.com/Wyqer/kp_liberation/wiki/EN:ImportantHints)
         * [Config Files](https://github.com/Wyqer/kp_liberation/wiki/EN:ConfigFiles)
