@@ -34,11 +34,11 @@ The threshold for being considered "unfriendly" is -25%. Once you are at or belo
 * Resistance forces may assist the OPFOR in defending town sectors
 
 ### Reputation actions in-depth
-#### Liberating sectors - 5%
+#### Liberating sectors - +5%
 This one is simple. Capturing a sector will earn you 5% reputation after the sector capture is complete.
 Capturing a Capital will earn you double the amount of reputation.
 
-#### Medical support - 2%
+#### Medical support - +2%
 After a sector has been captured there is a chance that civilians will be in need of medical aid. 
 To check for injured civilians look at your map for purple circles in the sector. 
 Each circle represents a civilian casualty in need of aid and each civlian you help gives you 2% reputation.
