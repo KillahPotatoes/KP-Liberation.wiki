@@ -36,7 +36,7 @@ The threshold for being considered "unfriendly" is -25%. Once you are at or belo
 ### Reputation actions in-depth
 #### Liberating sectors - +5%
 This one is simple. Capturing a sector will earn you 5% reputation after the sector capture is complete.
-Capturing a Capital will earn you double the amount of reputation.
+Capturing a Capital will earn you the doubled amount.
 
 #### Medical support - +2%
 After a sector has been captured there is a chance that civilians will be in need of medical aid. 
