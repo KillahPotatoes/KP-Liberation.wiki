@@ -27,6 +27,7 @@
         * [Ressourcen](https://github.com/Wyqer/kp_liberation/wiki/DE:Ressourcen)
         * [Produktion](https://github.com/Wyqer/kp_liberation/wiki/DE:Produktion)
         * [Logistik](https://github.com/Wyqer/kp_liberation/wiki/DE:Logistik)
+        * [Zivilisten / Widerstand](https://github.com/Wyqer/kp_liberation/wiki/DE:CIVREP)
     * Für Admins
         * [Wichtige Hinweise](https://github.com/Wyqer/kp_liberation/wiki/DE:WichtigeHinweise)
         * [Config Dateien](https://github.com/Wyqer/kp_liberation/wiki/DE:ConfigDateien)
