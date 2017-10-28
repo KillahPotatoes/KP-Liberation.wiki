@@ -15,13 +15,13 @@ Der Wert für jede dieser Handlungen wird weiter unten erklärt
 #### Gutes Ansehen
 Das Vertrauen der Einheimischen zu gewinnen, bringt viel Gutes. Die Schwelle, um als „freundlich“ zu gelten, liegt bei 25%. Es gibt dann eine kleine Chance, dass folgendes passieren kann:
 * Ein ziviler Informant, kann spawnen, welcher im Gegenzug für seine Rettung Intel bereitstellt und eventuell tritt auch eine Nebenmission auf. 
-* Widerstandskämpfer könnten Dir bei einem Angriff auf einen Sektor Unterstützung leisten
+* Widerstandskämpfer könnten Dir bei einem Angriff auf einen Sektor Unterstützung leisten.
 
 #### Schlechtes Ansehen
 Mit dem Zorn der Zivilisten und des Widerstandes, ist nicht zu spaßen. Die Schwelle, um als „feindlich“ zu gelten liegt bei -25%. Es gibt dann eine kleine Chance, dass folgendes passieren kann:
 * USBV (Unkonventionelle Spreng- und Brandvorrichtung) könnten an Hauptstraßen und in Städten an Häufigkeit zunehmen, je schlechter Dein Ansehen wird.
-* Widerstandskämpfer könnten Deine Logistikkonvois überfallen und die Ressourcen für ihre Zwecke 
-* Widerstandskämpfer könnten OPFOR beim Verteidigen der Städtesektoren unterstützen
+* Widerstandskämpfer könnten Deine Logistikkonvois überfallen und die Ressourcen für ihre Zwecke nutzen.
+* Widerstandskämpfer könnten OPFOR beim Verteidigen der Städtesektoren unterstützen.
 
 ### Aktionen die Dein Ansehen beeinflussen im Detail
 #### Befreien von Sektoren - +5%
