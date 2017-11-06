@@ -1,3 +1,14 @@
+### 0.961 (6th November 2017)
+* Added: ACE auto detection. (BI Revive still has to be disabled manually)
+* Added: Parameter to decide if vehicles should have cleared cargo or not. Thanks to [veteran29](https://github.com/veteran29)
+* Removed: ACE compatibility parameter.
+* Updated: ACE settings from our community due to the new pylons system in ACE.
+* Updated: Italian localization. Thanks to [k4s0](https://github.com/k4s0)
+* Updated: Chinese Simplified localization. Thanks to [nercon](https://github.com/nercon)
+* Updated: List of ignored buildings for the civil reputation.
+* Tweaked: Logistic convoy ambush chance balancing.
+* Fixed: SMAW optic placed in wrong array in RHS presets.
+
 ### 0.96 (12th October 2017)
 * Added: BI Support System functionality. (Currently deactivated, as there are still issues in MP)
 	* Added: Parameter for access to the Support System -> Disabled, Commander, Whitelist, Everyone.
