@@ -1,3 +1,14 @@
+### 0.961 (6. November 2017)
+* Hinzugefügt: ACE Autodetektion. (BI Revive muss weiterhin manuell deaktiviert werden)
+* Hinzugefügt: Parameter, ob Fahrzeuge leer oder mit Standardfracht spawnen. Danke an [veteran29](https://github.com/veteran29)
+* Entfernt: ACE Kompatibilitätsparameter.
+* Aktualisiert: ACE Serverconfig von unserer Community aufgrund des neuen Pylonensystems.
+* Aktualisiert: Italienische Lokalisation. Danke an [k4s0](https://github.com/k4s0)
+* Aktualisiert: Chinesische Lokalisation. Danke an [nercon](https://github.com/nercon)
+* Aktualisiert: Liste der Gebäude, welche für die zivile Reputation ignoriert werden.
+* Optimiert: Balancing der Überfälle auf Logistikkonvois.
+* Fixed: SMAW Zieleinrichtung war im RHS preset im falschen Array gelistet.
+
 ### 0.96 (12. Oktober 2017)
 * Hinzugefügt: BI Support System Funktionalität (Icons links und Anforderung per Funk etc.) (momentan deaktiviert, wegen MP Problemen)
     * Hinzugefügt: Parameter für den Zugang zum Support System -> Deaktiviert, Kommandant, Whitelist, Jeder
