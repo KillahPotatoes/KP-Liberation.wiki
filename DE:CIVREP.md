@@ -10,12 +10,13 @@ Handlungen, die sich negativ auf Dein Ansehen auswirken:
 * Töten von Widerstandskämpfern
 * Beschädigen oder zerstören von Gebäuden
 * Entwenden von Zivilfahrzeugen
+
 Der Wert für jede dieser Handlungen wird weiter unten erklärt
 
 ### Vorteile/Konsequenzen Deines Ansehens
 #### Gutes Ansehen
 Das Vertrauen der Einheimischen zu gewinnen, bringt viel Gutes. Die Schwelle, um als „freundlich“ zu gelten, liegt bei 25%. Es gibt dann eine kleine Chance, dass folgendes passieren kann:
-* Ein ziviler Informant, kann spawnen, welcher im Gegenzug für seine Rettung Intel bereitstellt und eventuell tritt auch eine Nebenmission auf. 
+* Ein ziviler Informant kann spawnen, welcher im Gegenzug für seine Rettung Intel bereitstellt und eventuell tritt auch eine Nebenmission auf. 
 * Widerstandskämpfer könnten Dir bei einem Angriff auf einen Sektor Unterstützung leisten.
 
 #### Schlechtes Ansehen
