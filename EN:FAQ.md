@@ -5,6 +5,7 @@ This FAQ section will be expanded depending on upcoming frequently asked questio
 * [How can I build my FOBs closer to sectors?](https://github.com/Wyqer/kp_liberation/wiki/EN:FAQ#how-can-i-build-my-fobs-closer-to-sectors)
 * [How can I enable full zeus?](https://github.com/Wyqer/kp_liberation/wiki/EN:FAQ#how-can-i-enable-full-zeus)
 * [How can I grant production/logistic dialog access to other players?](https://github.com/Wyqer/kp_liberation/wiki/EN:FAQ#how-can-i-grant-productionlogistic-dialog-access-to-other-players)
+* How can I increase the sector despawn time?
 * [Parameters set correctly but non-medics can't revive with medikit?](https://github.com/Wyqer/kp_liberation/wiki/EN:FAQ#parameters-set-correctly-but-non-medics-cant-revive-with-medikit)
 * [Why can I don't make changes to the parameters in the lobby?](https://github.com/Wyqer/kp_liberation/wiki/EN:FAQ#why-can-i-dont-make-changes-to-the-parameters-in-the-lobby)
 * [Why do I spawn on the spawn island with no functions?](https://github.com/Wyqer/kp_liberation/wiki/EN:FAQ#why-do-i-spawn-on-the-spawn-island-with-no-functions)
@@ -149,6 +150,19 @@ add to the end:
     ];
 
 replace the `SteamID64` with the IDs of the players you want to grant access. Remember, that the IDs have to be inside quotation marks.
+
+[Top](https://github.com/Wyqer/kp_liberation/wiki/EN:FAQ#overview)
+
+### How can I increase the sector despawn time?
+\scripts\server\sector\manage_one_sector.sqf -> Line 22
+
+    private _sector_despawn_tickets = 12;
+
+\scripts\server\sector\manage_one_sector.sqf -> Line 267
+
+    _sector_despawn_tickets = 12;
+
+Raise both values equally. A value of 180 would be around 15 minutes, while the current value of 12 is around one minute. So you can calculate with 5 seconds per ticket. (depends a little bit on the server load)
 
 [Top](https://github.com/Wyqer/kp_liberation/wiki/EN:FAQ#overview)
 
