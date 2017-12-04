@@ -4,6 +4,7 @@ Ziviles Ansehen und Widerstandskämpfer wurden in Liberation v.0.96. eingeführt
 Handlungen, die sich positiv auf Dein Ansehen unter der Zivilbevölkerung auswirken:
 * Befreie Sektoren
 * Stelle medizinische Versorgung für Zivilisten bereit, nachdem Du einen Sektor befreit hast
+
 Handlungen, die sich negativ auf Dein Ansehen auswirken:
 * Töten von Zivilisten
 * Töten von Widerstandskämpfern
