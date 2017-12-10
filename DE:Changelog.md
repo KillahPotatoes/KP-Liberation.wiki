@@ -1,3 +1,31 @@
+### 0.962 (10. Dezember 2017)
+* Hinzugefügt: ACE Trage-Interaktion für Ressourcenkisten. Danke an [veteran29](https://github.com/veteran29)
+* Hinzugefügt: Einige weitere Debug Ausgaben im Serverlog.
+* Hinzugefügt: RHS AFRF Preset für die Spielerseite. Danke an [veteran29](https://github.com/veteran29)
+* Hinzugefügt: Lythium basefile. Danke an [Enigma](http://steamcommunity.com/profiles/76561198052767508)
+* Hinzugefügt: Portugisische Lokalisierung. Danke an [NomadRomeo](https://github.com/NomadRomeo)
+* Hinzugefügt: BW Mod Tropentarn Preset.
+* Hinzugefügt: Project OPFOR IS Gegner-Preset und Project OPFOR Widerstands-Preset. Danke an [Applejakerie](https://github.com/Applejakerie)
+* Hinzugefügt: Weitere RHS Transportkonfigurationen.
+* Hinzugefügt: Weitere RHS Fahrzeuge in Presets.
+* Hinzugefügt: Devkit mission.sqm.
+* Optimiert: Event mit verwundeten Zivilisten. Danke an [veteran29](https://github.com/veteran29)
+* Optimiert: `Extended allowed items extension` Liste mit ein paar Classnames aus der BWMod. Danke an [madpat3](https://github.com/madpat3)
+* Optimiert: Erkennung von UAVs. Danke an [veteran29](https://github.com/veteran29)
+* Optimiert: Fahrzeugbesatzungsspawn. Sicherstellung, dass sie zur richtigen Seite gehören (wichtig für "Red vs. Blue"). Danke an [veteran29](https://github.com/veteran29)
+* Optimiert: Öffnet man das Arsenal mit einem UAV Rucksack auf dem Rücken, wird dieser beim verlassen nicht mehr durch die Blacklist beanstandet.
+* Optimiert: FOB Container Masse skaliert nun mit der Tragkraft des gewählten Spartan 01 Helikopters. Danke an [veteran29](https://github.com/veteran29)
+* Optimiert: Dekoration und KI Soldaten von der USS Freedom auf allen Karten entfernt.
+* Optimiert: Alle selbsterstellten Gebiete auf allen Karten noch weiter aufgeräumt bezüglich unnötiger Dekorationsobjekte. Der Respawn Marker wurde umbenannt von `respawn_west` zu `respawn`.
+* Optimiert: Abstand zwischen den Little Bird Spawnpunkten auf der Freedom erhöht und die Helikopter sind nun zum Bug ausgerichtet.
+* Optimiert: Kleine Rechtschreibfehler im deutschen Stringtable. Danke an [gqgunhed](https://github.com/gqgunhed)
+* Optimiert: Die US Army Truppen erhielten nun endlich alle das neue OCP und konnten damit ihr altes UCP wegwerfen.
+* Fixed: Animation verwundeter Zivilisten wurde beim spielen auf einem dedizierten Server nicht richtig angezeigt. Danke an [veteran29](https://github.com/veteran29)
+* Fixed: Mit ACE konnte man bewusstlose KI als Gefangene nehmen.
+* Fixed: Man konnte KI nicht mit ACE Kabelbindern fesseln.
+* Fixed: Widerstandskämpfer konnten als komplett neutrale Kombattanten spawnen. (wirkte auf Spieler als ein fehlerhaftes KI Verhalten)
+* Fixed: Beim abladen von Kisten aus Fahrzeugen, konnten die Kisten seit dem letzten ArmA Update in den Boden versinken.
+
 ### 0.961 (6. November 2017)
 * Hinzugefügt: ACE Autodetektion. (BI Revive muss weiterhin manuell deaktiviert werden)
 * Hinzugefügt: Parameter, ob Fahrzeuge leer oder mit Standardfracht spawnen. Danke an [veteran29](https://github.com/veteran29)
