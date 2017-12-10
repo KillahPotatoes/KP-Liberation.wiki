@@ -6,9 +6,9 @@
 * Hinzugefügt: Portugisische Lokalisierung. Danke an [NomadRomeo](https://github.com/NomadRomeo)
 * Hinzugefügt: BW Mod Tropentarn Preset.
 * Hinzugefügt: Project OPFOR IS Gegner-Preset und Project OPFOR Widerstands-Preset. Danke an [Applejakerie](https://github.com/Applejakerie)
-* Hinzugefügt: Weitere RHS Transportkonfigurationen.
-* Hinzugefügt: Weitere RHS Fahrzeuge in Presets.
-* Hinzugefügt: Devkit mission.sqm.
+* Aktualisiert: RHS Transportkonfigurationen.
+* Aktualisiert: RHS Fahrzeuge in Presets.
+* Aktualisiert: Devkit mission.sqm.
 * Optimiert: Event mit verwundeten Zivilisten. Danke an [veteran29](https://github.com/veteran29)
 * Optimiert: `Extended allowed items extension` Liste mit ein paar Classnames aus der BWMod. Danke an [madpat3](https://github.com/madpat3)
 * Optimiert: Erkennung von UAVs. Danke an [veteran29](https://github.com/veteran29)
