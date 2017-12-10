@@ -15,7 +15,7 @@ YY -> feature release version
 
 Z -> patch version
 
-*from nothing to endless, fixes and small changes applied to the base of a main release, saves always compatible inside a main release and its patches*
+*from nothing to endless, fixes and small changes applied to the base of a main release, saves are always compatible inside a main release and its patches*
 
 ### Example:
 0.951 -> Beta version with feature release version 95 and patch version 1
