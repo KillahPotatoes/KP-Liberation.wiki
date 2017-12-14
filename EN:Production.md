@@ -1,6 +1,6 @@
 The Production System in Liberation is there to take control of which resources are produced at which captured production sectors. These factory sectors can produce any of the seperate resources. Between this and the Logistic System, you're also able to setup a "passive income" option for smaller groups of players.
 
-To access the dialog, you need to have at least one captured city or a factory. Only the commander can access the dialog and he has to be at a FOB or at a sector which is able to produce. 
+To access the dialog, you need to have at least one captured factory. Only the commander can access the dialog and he has to be at a FOB or at a sector which is able to produce. 
 
 ## The Production Overview Dialog
 ![Liberation Production Overview](https://www.killahpotatoes.de/images/arma/libproduction.png)
