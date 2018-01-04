@@ -1,6 +1,6 @@
 Das Logistiksystem in der Liberationmission bietet die Möglichkeit, Ressourcen aus Produktionssektoren zu sammeln, ohne sie selbst transportieren zu müssen. Dieses System ist ein passender Ersatz für die alte „Passives Einkommen“ Option für kleinere Gruppen.
 
-Um das Logistik Interface zu öffen, brauchst Du mindestens zwei Zielorte (FOBs, Städte und/oder Fabriken). Nur der Commander hat Zugang zum Interface und er muß an einer FOB sein.
+Um das Logistik Interface zu öffen, brauchst Du mindestens zwei Zielorte (FOBs und/oder Fabriken). Nur der Commander hat Zugang zum Interface und er muß an einer FOB sein.
 
 ## Das Logistik Interface
 ![Liberation Logistic Overview](https://www.killahpotatoes.de/images/arma/liblogieng.png)
