@@ -1,3 +1,13 @@
+### 0.963 (05th January 2018)
+* Added: Some missing RHS vehicles for the ACE medical system.
+* Removed: Provided ACE settings, as they are not used anymore since the last ACE update.
+* Tweaked: Arsenal blacklist for more compatibility with 3cbBAF. Thanks to [Applejakerie](https://github.com/Applejakerie)
+* Tweaked: Some small tweaks for the Lythium basefile.
+* Tweaked: BWMod Classnames due to the last mod update. Thanks to [madpat3](https://github.com/madpat3)
+* Fixed: There was a string key twice in the stringtable.
+* Fixed: Lythium basefile was missing mission name and description in the lobby.
+* Fixed: Issue with building premade squads.
+
 ### 0.962 (10th December 2017)
 * Added: ACE carry interaction for resource crates. Thanks to [veteran29](https://github.com/veteran29)
 * Added: Some additional debug outputs.
