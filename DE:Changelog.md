@@ -1,3 +1,13 @@
+### 0.963 (05. Januar 2018)
+* Hinzugefügt: Einige fehlende RHS Fahrzeuge für das ACE medical System.
+* Entfernt: Bereitgestellte ACE Einstellungen, da sie seit dem letzten ACE Update nicht mehr benötigt werden.
+* Tweaked: Arsenal blacklist for more compatibility with 3cbBAF. Thanks to [Applejakerie](https://github.com/Applejakerie)
+* Optimiert: Einige Kleinigkeiten an der Lythium Missionsdatei.
+* Optimiert: BWMod Classnames durch das letzte Modupdate. Danke an [madpat3](https://github.com/madpat3)
+* Fixed: Ein String aus dem Stringtable war doppelt eingetragen.
+* Fixed: Lythium Missionsdatei hatte keinen Missionsnamen und keine Missionsbeschreibung in der MP Lobby.
+* Fixed: Problem mit dem bauen von fertigen Squads für den Commander.
+
 ### 0.962 (10. Dezember 2017)
 * Hinzugefügt: ACE Trage-Interaktion für Ressourcenkisten. Danke an [veteran29](https://github.com/veteran29)
 * Hinzugefügt: Einige weitere Debug Ausgaben im Serverlog.
