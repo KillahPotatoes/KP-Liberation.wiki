@@ -7,7 +7,7 @@ This FAQ section will be expanded depending on upcoming frequently asked questio
 * [How can I grant production/logistic dialog access to other players?](https://github.com/Wyqer/kp_liberation/wiki/EN:FAQ#how-can-i-grant-productionlogistic-dialog-access-to-other-players)
 * [How can I increase the sector despawn time?](https://github.com/Wyqer/kp_liberation/wiki/EN:FAQ#how-can-i-increase-the-sector-despawn-time)
 * [Parameters set correctly but non-medics can't revive with medikit?](https://github.com/Wyqer/kp_liberation/wiki/EN:FAQ#parameters-set-correctly-but-non-medics-cant-revive-with-medikit)
-* [Why can I don't make changes to the parameters in the lobby?](https://github.com/Wyqer/kp_liberation/wiki/EN:FAQ#why-can-i-dont-make-changes-to-the-parameters-in-the-lobby)
+* [Why can't I make changes to the parameters in the lobby?](https://github.com/Wyqer/kp_liberation/wiki/EN:FAQ#why-can-i-dont-make-changes-to-the-parameters-in-the-lobby)
 * [Why do I spawn on the spawn island with no functions?](https://github.com/Wyqer/kp_liberation/wiki/EN:FAQ#why-do-i-spawn-on-the-spawn-island-with-no-functions)
 * [Why there are no enemies spawning at the sectors?](https://github.com/Wyqer/kp_liberation/wiki/EN:FAQ#why-there-are-no-enemies-spawning-at-the-sectors)
 
@@ -184,7 +184,7 @@ Would be that everyone can revive. Non-medic roles take 8 seconds to revive and 
 
 [Top](https://github.com/Wyqer/kp_liberation/wiki/EN:FAQ#overview)
 
-### Why can I don't make changes to the parameters in the lobby?
+### Why can't I make changes to the parameters in the lobby?
 The parameters will be locked if the mission is already started. This is a normal and logic behaviour as the parameters are read as soon as the game starts and can't be edited afterwards, as the game already depend on the settings. You can only edit the parameters inside the MP lobby if nobody passed the lobby already. Also starting a server with the `-autoInit` parameter will cause that the mission directly starts and don't wait for players to pass the lobby.
 
 Also only a logged in admin can change the parameters inside the lobby.
