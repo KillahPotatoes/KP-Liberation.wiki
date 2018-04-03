@@ -8,7 +8,7 @@
 * Hinzugefügt: Gruppendiagnose Informationen im Serverlog.
 * Hinzugefügt: Debugausgabe für Anzahl an Gruppen und aktive Scripts.
 * Entfernt: Einige alte Scripts, die nicht mehr benötigt wurden.
-* Optimiert: Alle `spawn compilefinal preprocessfilelinenumber` ersetzt mit `execVM`.
+* Optimiert: Alle `spawn compileFinal preprocessFileLineNumbers` ersetzt mit `execVM`.
 * Optimiert: Alle `createGroup` nun mit aktiviertem `deleteWhenEmpty`.
 * Fixed: Gebäude verschieben sich nach dem Laden eines Spielstands. Danke an [Cre8or](https://github.com/Cre8or)
 
