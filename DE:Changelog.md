@@ -6,7 +6,7 @@
 * Hinzugefügt: Automatisches Tool zur Erstellung einer Liberation PBO (verfügbar auf GitHub). Danke an [Dahlgren](https://github.com/Dahlgren) und [veteran29](https://github.com/veteran29)
 * Hinzugefügt: Tanks DLC Classnames für Presets.
 * Hinzugefügt: Gruppendiagnose Informationen im Serverlog.
-* Hinzugefügt: Debugausgabe für Anzahl an Gruppen und aktive Scripts. Liberation hat etwa [13,70,0,1] - [20,80,0,1].
+* Hinzugefügt: Debugausgabe für Anzahl an Gruppen und aktive Scripts. Liberation beginnt mit [13,70,0,1].
 * Entfernt: Einige alte Scripts, die nicht mehr benötigt wurden.
 * Optimiert: Alle `spawn compileFinal preprocessFileLineNumbers` ersetzt mit `execVM`.
 * Optimiert: Alle `createGroup` nun mit aktiviertem `deleteWhenEmpty`.
