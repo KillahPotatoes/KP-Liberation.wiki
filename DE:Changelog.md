@@ -6,7 +6,8 @@
 * Hinzugefügt: Automatisches Tool zur Erstellung einer Liberation PBO (verfügbar auf GitHub). Danke an [Dahlgren](https://github.com/Dahlgren) und [veteran29](https://github.com/veteran29)
 * Hinzugefügt: Tanks DLC Classnames für Presets.
 * Hinzugefügt: Gruppendiagnose Informationen im Serverlog.
-* Hinzugefügt: Debugausgabe für Anzahl an Gruppen und aktive Skripte.
+* Hinzugefügt: Debugausgabe für Anzahl an Gruppen und aktive Scripts.
+* Entfernt: Einige alte Scripts, die nicht mehr benötigt wurden.
 * Optimiert: Alle `spawn compilefinal preprocessfilelinenumber` ersetzt mit `execVM`.
 * Optimiert: Alle `createGroup` nun mit aktiviertem `deleteWhenEmpty`.
 * Fixed: Gebäude verschieben sich nach dem Laden eines Spielstands. Danke an [Cre8or](https://github.com/Cre8or)
