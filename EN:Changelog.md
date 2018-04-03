@@ -7,6 +7,7 @@
 * Added: Tanks DLC classnames for presets.
 * Added: Group diag output for serverlog.
 * Added: Debug output for group count and amount of active scripts.
+* Removed: Some old scripts which aren't needed anymore.
 * Tweaked: All `spawn compilefinal preprocessfilelinenumber` replaced with `execVM`.
 * Tweaked: All `createGroup` now with activated `deleteWhenEmpty`.
 * Fixed: Placement of buildings after save/load. Thanks to [Cre8or](https://github.com/Cre8or)
