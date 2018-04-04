@@ -14,6 +14,7 @@
 * Optimiert: Alle `spawn compileFinal preprocessFileLineNumbers` ersetzt mit `execVM`.
 * Optimiert: Alle `createGroup` nun mit aktiviertem `deleteWhenEmpty`.
 * Optimiert: Alle `BIS_fnc_relPos` ersetzt mit `getPos`.
+* Optimiert: Widerstandskämpfer Event Chancen, Werte der Stärkezunahme und Einheitenanzahl.
 * Fixed: Gebäude verschieben sich nach dem Laden eines Spielstands. Danke an [Cre8or](https://github.com/Cre8or)
 
 ### 0.963 (05. Januar 2018)
