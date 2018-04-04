@@ -7,8 +7,8 @@
 * Hinzugefügt: Tanks DLC Classnames für Presets.
 * Hinzugefügt: Gruppendiagnose Informationen im Serverlog.
 * Hinzugefügt: Debugausgabe für Anzahl an Gruppen und aktive Scripts. Liberation beginnt mit [13,70,0,1].
-* Hinzugefügt: Benachrichtigung über eventuell eintreffende Widerstandskräfte, wenn ein Sektor angegriffen wird.
-* Hinzugefügt: Chance, dass Widerstandskräfte mit einem Fahrzeug spawnen, wenn sie sich einem Sektor nähern.
+* Hinzugefügt: Benachrichtigung über eventuell eintreffende Widerstandskämpfer, wenn ein Sektor angegriffen wird.
+* Hinzugefügt: Chance, dass Widerstandskämpfer mit einem Fahrzeug spawnen, wenn sie sich einem Sektor nähern.
 * Entfernt: Einige alte Scripts, die nicht mehr benötigt wurden.
 * Optimiert: Alle `spawn compileFinal preprocessFileLineNumbers` ersetzt mit `execVM`.
 * Optimiert: Alle `createGroup` nun mit aktiviertem `deleteWhenEmpty`.
