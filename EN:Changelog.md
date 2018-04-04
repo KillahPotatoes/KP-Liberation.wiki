@@ -7,9 +7,12 @@
 * Added: Tanks DLC classnames for presets.
 * Added: Group diag output for serverlog.
 * Added: Debug output for group count and amount of active scripts. Liberation starts with [13,70,0,1].
+* Added: Notification for incoming guerilla forces when attacking a sector.
+* Added: Vehicle chance for guerilla forces who approach a sector.
 * Removed: Some old scripts which aren't needed anymore.
 * Tweaked: All `spawn compileFinal preprocessFileLineNumbers` replaced with `execVM`.
 * Tweaked: All `createGroup` now with activated `deleteWhenEmpty`.
+* Tweaked: All `BIS_fnc_relPos` replaced with `getRelPos`.
 * Fixed: Placement of buildings after save/load. Thanks to [Cre8or](https://github.com/Cre8or)
 
 ### 0.963 (05th January 2018)
