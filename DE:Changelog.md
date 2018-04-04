@@ -6,14 +6,14 @@
 * Hinzugefügt: Automatisches Tool zur Erstellung einer Liberation PBO (verfügbar auf GitHub). Danke an [Dahlgren](https://github.com/Dahlgren) und [veteran29](https://github.com/veteran29)
 * Hinzugefügt: Tanks DLC Classnames für Presets.
 * Hinzugefügt: Gruppendiagnose Informationen im Serverlog.
-* Hinzugefügt: Debugausgabe für Anzahl an Gruppen und aktive Scripts. Liberation beginnt mit [13,70,0,1].
+* Hinzugefügt: Debugausgabe für Anzahl an Gruppen und aktive Scripts. Liberation beginnt mit [13,70,0,1] und kann steigen bis [70,70,0,1].
 * Hinzugefügt: Benachrichtigung über eventuell eintreffende Widerstandskämpfer, wenn ein Sektor angegriffen wird.
 * Hinzugefügt: Chance, dass Widerstandskämpfer mit einem Fahrzeug spawnen, wenn sie sich einem Sektor nähern.
 * Hinzugefügt: Chinesische (Traditionell) Lokalisierung. Danke an [KOEI5113](https://github.com/KOEI5113)
 * Entfernt: Einige alte Scripts, die nicht mehr benötigt wurden.
 * Optimiert: Alle `spawn compileFinal preprocessFileLineNumbers` ersetzt mit `execVM`.
 * Optimiert: Alle `createGroup` nun mit aktiviertem `deleteWhenEmpty`.
-* Optimiert: Alle `BIS_fnc_relPos` ersetzt mit `getRelPos`.
+* Optimiert: Alle `BIS_fnc_relPos` ersetzt mit `getPos`.
 * Fixed: Gebäude verschieben sich nach dem Laden eines Spielstands. Danke an [Cre8or](https://github.com/Cre8or)
 
 ### 0.963 (05. Januar 2018)
