@@ -17,6 +17,7 @@
 * Optimiert: Widerstandskämpfer Event Chancen, Werte der Stärkezunahme und Einheitenanzahl.
 * Fixed: Gebäude verschieben sich nach dem Laden eines Spielstands. Danke an [Cre8or](https://github.com/Cre8or)
 * Fixed: Es konnte passieren, dass die gespawnten Helikopter auf dem Deck der Freedom beim spawnen explodierten.
+* Fixed: Spieler konnten den zivilen Informanten nicht fesseln, wenn mit ACE gespielt wird.
 
 ### 0.963 (05. Januar 2018)
 * Hinzugefügt: Einige fehlende RHS Fahrzeuge für das ACE medical System.
