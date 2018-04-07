@@ -1,6 +1,6 @@
 ### 0.963a (geplant für den 11. April als "Legacy Support" Release)
 * Hinzugefügt: Aktion um Objekte beim Bau höher/niedriger zu platzieren. Danke an [darrell-aevum](https://github.com/darrell-aevum)
-* Hinzugefügt: 2 RHS Magazin Classnames zur "allowed extension" Liste. Danke an [madpat3](https://github.com/madpat3)
+* Hinzugefügt: Einige Classnames zur "allowed extension" Liste. Danke an [madpat3](https://github.com/madpat3)
 * Hinzugefügt: Funktionalität zum Laden/Speichern von Missionsparametern. Danke an [veteran29](https://github.com/veteran29)
 * Hinzugefügt: Presets für: RDS Civilians, Project OPFOR SLA und Project OPFOR RACS. Danke an [PSYKO-nz](https://github.com/PSYKO-nz)
 * Hinzugefügt: Automatisches Tool zur Erstellung einer Liberation PBO (verfügbar auf GitHub). Danke an [Dahlgren](https://github.com/Dahlgren) und [veteran29](https://github.com/veteran29)
