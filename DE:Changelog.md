@@ -17,6 +17,7 @@
 * Optimiert: Widerstandskämpfer Event Chancen, Werte der Stärkezunahme und Einheitenanzahl.
 * Optimiert: Der Commander / Admin kann nun die Rechte von Spielern ändern, selbst wenn diese offline sind.
 * Optimiert: BI Revive ist nun automatisch deaktiviert, wenn ACE Medical geladen ist.
+* Optimiert: FPS Kartenmarker ist nun unter der Karte und zeigt auch die Anzahl lokaler Gruppen.
 * Fixed: Gebäude verschieben sich nach dem Laden eines Spielstands. Danke an [Cre8or](https://github.com/Cre8or)
 * Fixed: Es konnte passieren, dass die gespawnten Helikopter auf dem Deck der Freedom beim spawnen explodierten.
 * Fixed: Spieler konnten den zivilen Informanten nicht fesseln, wenn mit ACE gespielt wird.
