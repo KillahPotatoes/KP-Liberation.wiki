@@ -18,7 +18,7 @@
         * [Devkit mission.sqm](https://github.com/Wyqer/kp_liberation/wiki/EN_Devkit)
         * [Versioning](https://github.com/Wyqer/kp_liberation/wiki/EN_Versioning)
 * Deutsch
-    * [FAQ](https://github.com/Wyqer/kp_liberation/wiki/DE:FAQ)
+    * [FAQ](https://github.com/Wyqer/kp_liberation/wiki/DE_FAQ)
     * Für Spieler
         * [Übersicht](https://github.com/Wyqer/kp_liberation/wiki/DE_%C3%9Cbersicht)
         * [Einführung](https://github.com/Wyqer/kp_liberation/wiki/DE_Einf%C3%BChrung)
