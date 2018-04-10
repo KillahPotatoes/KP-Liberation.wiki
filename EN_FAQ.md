@@ -1,15 +1,15 @@
 This FAQ section will be expanded depending on upcoming frequently asked questions.
 
 ## Overview
-* [Buildings and their purposes](https://github.com/Wyqer/kp_liberation/wiki/EN:FAQ#buildings-and-their-purposes)
-* [How can I build my FOBs closer to sectors?](https://github.com/Wyqer/kp_liberation/wiki/EN:FAQ#how-can-i-build-my-fobs-closer-to-sectors)
-* [How can I enable full zeus?](https://github.com/Wyqer/kp_liberation/wiki/EN:FAQ#how-can-i-enable-full-zeus)
-* [How can I grant production/logistic dialog access to other players?](https://github.com/Wyqer/kp_liberation/wiki/EN:FAQ#how-can-i-grant-productionlogistic-dialog-access-to-other-players)
-* [How can I increase the sector despawn time?](https://github.com/Wyqer/kp_liberation/wiki/EN:FAQ#how-can-i-increase-the-sector-despawn-time)
-* [Parameters set correctly but non-medics can't revive with medikit?](https://github.com/Wyqer/kp_liberation/wiki/EN:FAQ#parameters-set-correctly-but-non-medics-cant-revive-with-medikit)
-* [Why can't I make changes to the parameters in the lobby?](https://github.com/Wyqer/kp_liberation/wiki/EN:FAQ#why-can-i-dont-make-changes-to-the-parameters-in-the-lobby)
-* [Why do I spawn on the spawn island with no functions?](https://github.com/Wyqer/kp_liberation/wiki/EN:FAQ#why-do-i-spawn-on-the-spawn-island-with-no-functions)
-* [Why there are no enemies spawning at the sectors?](https://github.com/Wyqer/kp_liberation/wiki/EN:FAQ#why-there-are-no-enemies-spawning-at-the-sectors)
+* [Buildings and their purposes](https://github.com/Wyqer/kp_liberation/wiki/EN_FAQ#buildings-and-their-purposes)
+* [How can I build my FOBs closer to sectors?](https://github.com/Wyqer/kp_liberation/wiki/EN_FAQ#how-can-i-build-my-fobs-closer-to-sectors)
+* [How can I enable full zeus?](https://github.com/Wyqer/kp_liberation/wiki/EN_FAQ#how-can-i-enable-full-zeus)
+* [How can I grant production/logistic dialog access to other players?](https://github.com/Wyqer/kp_liberation/wiki/EN_FAQ#how-can-i-grant-productionlogistic-dialog-access-to-other-players)
+* [How can I increase the sector despawn time?](https://github.com/Wyqer/kp_liberation/wiki/EN_FAQ#how-can-i-increase-the-sector-despawn-time)
+* [Parameters set correctly but non-medics can't revive with medikit?](https://github.com/Wyqer/kp_liberation/wiki/EN_FAQ#parameters-set-correctly-but-non-medics-cant-revive-with-medikit)
+* [Why can't I make changes to the parameters in the lobby?](https://github.com/Wyqer/kp_liberation/wiki/EN_FAQ#why-can-i-dont-make-changes-to-the-parameters-in-the-lobby)
+* [Why do I spawn on the spawn island with no functions?](https://github.com/Wyqer/kp_liberation/wiki/EN_FAQ#why-do-i-spawn-on-the-spawn-island-with-no-functions)
+* [Why there are no enemies spawning at the sectors?](https://github.com/Wyqer/kp_liberation/wiki/EN_FAQ#why-there-are-no-enemies-spawning-at-the-sectors)
 
 ### Buildings and their purposes.
 
@@ -47,7 +47,7 @@ These are the buildings/objects/vehicles within the Logistical Tab (second from 
 * Functional Containers
 > These are static repair/fuel/ammo sources capable of repairing/refuelling/rearming any vehicle locally, on and off of the battlefield.
 
-[Top](https://github.com/Wyqer/kp_liberation/wiki/EN:FAQ#overview)
+[Top](https://github.com/Wyqer/kp_liberation/wiki/EN_FAQ#overview)
 
 ### How can I build my FOBs closer to sectors?
 **Warning: There is no promise that this won't cause bugs, because it's not the intended gameplay mechanic.**
@@ -66,7 +66,7 @@ to:
 
 where "X" is the minimum distance from the sector marker.
 
-[Top](https://github.com/Wyqer/kp_liberation/wiki/EN:FAQ#overview)
+[Top](https://github.com/Wyqer/kp_liberation/wiki/EN_FAQ#overview)
 
 ### How can I enable full zeus?
 open the mission.sqm
@@ -114,7 +114,7 @@ to:
     _zgm  setCuratorCoef ["delete", 0];
     _zgm  setCuratorCoef ["destroy", 0];
 
-[Top](https://github.com/Wyqer/kp_liberation/wiki/EN:FAQ#overview)
+[Top](https://github.com/Wyqer/kp_liberation/wiki/EN_FAQ#overview)
 
 ### How can I grant production/logistic dialog access to other players?
 There are some possibilities to grant this access to other players beside the commander. Personally I won't recommend this edit (that's why it's not in the official version) as it could lead to strange side effect when rare situations happen, like players change values at the same time.
@@ -151,7 +151,7 @@ add to the end:
 
 replace the `SteamID64` with the IDs of the players you want to grant access. Remember, that the IDs have to be inside quotation marks.
 
-[Top](https://github.com/Wyqer/kp_liberation/wiki/EN:FAQ#overview)
+[Top](https://github.com/Wyqer/kp_liberation/wiki/EN_FAQ#overview)
 
 ### How can I increase the sector despawn time?
 \scripts\server\sector\manage_one_sector.sqf -> Line 22
@@ -164,7 +164,7 @@ replace the `SteamID64` with the IDs of the players you want to grant access. Re
 
 Raise both values equally. A value of 180 would be around 15 minutes, while the current value of 12 is around one minute. So you can calculate with 5 seconds per ticket. (depends a little bit on the server load)
 
-[Top](https://github.com/Wyqer/kp_liberation/wiki/EN:FAQ#overview)
+[Top](https://github.com/Wyqer/kp_liberation/wiki/EN_FAQ#overview)
 
 ### Parameters set correctly but non-medics can't revive with Medikit?
 This is a BI fault, not Liberation - A minor conflict in parameter settings really. If you set the required trait to 0 (none) and the required items to 1 (medikit) you're probably confused as to why non-medic roles still only see the "medikit is required" dialogue when aiming at your downed ally, even with a medikit in your backpack. Annoying huh! The only way around this is to set the required item to 2 (first aid kit / medikit) and then your non-medic roles will be able to revive but only if they have a first aid kit available (and it will be used up also). Note: Medics will still be able to revive with medikits!
@@ -182,7 +182,7 @@ As an example to the smaller communities:
 
 Would be that everyone can revive. Non-medic roles take 8 seconds to revive and need a First Aid Kit (will be removed on use) where medics take only 4 seconds and can use a Medikit (not removed on use). You will bleed out in 180 seconds if incapacitated and left to die and it will take 8 seconds of holding the space key to force a respawn.
 
-[Top](https://github.com/Wyqer/kp_liberation/wiki/EN:FAQ#overview)
+[Top](https://github.com/Wyqer/kp_liberation/wiki/EN_FAQ#overview)
 
 ### Why can't I make changes to the parameters in the lobby?
 The parameters will be locked if the mission is already started. This is a normal and logic behaviour as the parameters are read as soon as the game starts and can't be edited afterwards, as the game already depend on the settings. You can only edit the parameters inside the MP lobby if nobody passed the lobby already. Also starting a server with the `-autoInit` parameter will cause that the mission directly starts and don't wait for players to pass the lobby.
@@ -191,7 +191,7 @@ Also only a logged in admin can change the parameters inside the lobby.
 
 So to edit the parameters make sure you don't start with `-autoInit`, nobody proceed further than the lobby and you're logged in as server admin.
 
-[Top](https://github.com/Wyqer/kp_liberation/wiki/EN:FAQ#overview)
+[Top](https://github.com/Wyqer/kp_liberation/wiki/EN_FAQ#overview)
 
 ### Why do I spawn on the spawn island with no functions?
 This happens if you've edited a preset or something for example and missed a `,` or placed one too much in one of the arrays.
@@ -206,11 +206,11 @@ Something like:
         "classname3"
     ];
 
-[Top](https://github.com/Wyqer/kp_liberation/wiki/EN:FAQ#overview)
+[Top](https://github.com/Wyqer/kp_liberation/wiki/EN_FAQ#overview)
 
 ### Why there are no enemies spawning at the sectors?
 No enemy spawn will occur, when you've not loaded the needed mods for the preset or preconfigured mission you've chosen.
 
 So make sure the server and all clients have the needed mods loaded. The needed mods for the preconfigured missions can be seen everywhere, where you can get the missionfiles. And in the presets there is always a comment at the beginning which mods are needed for that preset.
 
-[Top](https://github.com/Wyqer/kp_liberation/wiki/EN:FAQ#overview)
+[Top](https://github.com/Wyqer/kp_liberation/wiki/EN_FAQ#overview)

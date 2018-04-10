@@ -1,13 +1,13 @@
 Dieser FAQ-Bereich wird erweitert, abhängig von weiteren häufig gestellten Fragen, die da kommen.
 
 ## Überblick
-* [Bauobjekte und ihre Funktionen](https://github.com/Wyqer/kp_liberation/wiki/DE:FAQ#bauobjekte-und-ihre-funktionen)
-* [Wie kann ich meine FOB näher an den Sektoren gelegen bauen?](https://github.com/Wyqer/kp_liberation/wiki/DE:FAQ#wie-kann-ich-meine-fob-n%C3%A4her-an-den-sektoren-gelegen-bauen)
-* [Wie kann ich alle Funktionen für Zeus freigeben?](https://github.com/Wyqer/kp_liberation/wiki/DE:FAQ#wie-kann-ich-uneingeschr%C3%A4nkten-zeus-erlauben)
-* [Parameter sind korrekt eingestellt, aber die Sanitäter können mit Verbandkasten nicht wieder beleben?](https://github.com/Wyqer/kp_liberation/wiki/DE:FAQ#parameter-sind-korrekt-eingestellt-aber-nicht-sanit%C3%A4ter-k%C3%B6nnen-nicht-mit-einem-verbandkasten-wiederbeleben)
-* [Warum kann ich die Parameter in der Lobby nicht verändern?](https://github.com/Wyqer/kp_liberation/wiki/DE:FAQ#warum-kann-ich-die-parametereinstellungen-in-der-lobby-nicht-ver%C3%A4ndern)
-* [Warum spawne ich auf der Insel ohne Funktionen?](https://github.com/Wyqer/kp_liberation/wiki/DE:FAQ#warum-spawne-ich-auf-der-insel-ohne-funktionen)
-* [Warum spawnen keine Feinde in den Sektoren?](https://github.com/Wyqer/kp_liberation/wiki/DE:FAQ#warum-spawnen-keine-feinde-in-den-sektoren)
+* [Bauobjekte und ihre Funktionen](https://github.com/Wyqer/kp_liberation/wiki/DE_FAQ#bauobjekte-und-ihre-funktionen)
+* [Wie kann ich meine FOB näher an den Sektoren gelegen bauen?](https://github.com/Wyqer/kp_liberation/wiki/DE_FAQ#wie-kann-ich-meine-fob-n%C3%A4her-an-den-sektoren-gelegen-bauen)
+* [Wie kann ich alle Funktionen für Zeus freigeben?](https://github.com/Wyqer/kp_liberation/wiki/DE_FAQ#wie-kann-ich-uneingeschr%C3%A4nkten-zeus-erlauben)
+* [Parameter sind korrekt eingestellt, aber die Sanitäter können mit Verbandkasten nicht wieder beleben?](https://github.com/Wyqer/kp_liberation/wiki/DE_FAQ#parameter-sind-korrekt-eingestellt-aber-nicht-sanit%C3%A4ter-k%C3%B6nnen-nicht-mit-einem-verbandkasten-wiederbeleben)
+* [Warum kann ich die Parameter in der Lobby nicht verändern?](https://github.com/Wyqer/kp_liberation/wiki/DE_FAQ#warum-kann-ich-die-parametereinstellungen-in-der-lobby-nicht-ver%C3%A4ndern)
+* [Warum spawne ich auf der Insel ohne Funktionen?](https://github.com/Wyqer/kp_liberation/wiki/DE_FAQ#warum-spawne-ich-auf-der-insel-ohne-funktionen)
+* [Warum spawnen keine Feinde in den Sektoren?](https://github.com/Wyqer/kp_liberation/wiki/DE_FAQ#warum-spawnen-keine-feinde-in-den-sektoren)
 
 ### Bauobjekte und ihre Funktionen.
 
@@ -45,7 +45,7 @@ Dies sind die Gebäude/Objekte/Fahrzeuge innerhalb des Logistik-Reiters (zweitle
 * Container mit besonderen Funktionen
 > Dies sind stationäre Reparatur/Kraftstoff/Munitions Quellen, fähig dazu jedes Fahrzeug an Ort und Stelle, auf oder abseits von dem Schlachtfeld aufzumunitionieren zu reparieren/betanken.
 
-[Nach oben](https://github.com/Wyqer/kp_liberation/wiki/DE:FAQ#%C3%9Cberblick)
+[Nach oben](https://github.com/Wyqer/kp_liberation/wiki/DE_FAQ#%C3%9Cberblick)
 
 ### Wie kann ich meine FOB näher an den Sektoren gelegen bauen?
 **Warnung: Kein Versprechen, dass dies keine Bugs verursacht, weil dies nicht den beabsichtigten Gameplay-Mechaniken entspricht.**
@@ -64,7 +64,7 @@ in:
 
 Wobei „X“ die minimale Distanz zum Sektormarker ist.
 
-[Nach oben](https://github.com/Wyqer/kp_liberation/wiki/DE:FAQ#%C3%9Cberblick)
+[Nach oben](https://github.com/Wyqer/kp_liberation/wiki/DE_FAQ#%C3%9Cberblick)
 
 ### Wie kann ich uneingeschränkten Zeus erlauben?
 Öffne die mission.sqm
@@ -112,7 +112,7 @@ in:
     _zgm  setCuratorCoef ["delete", 0];
     _zgm  setCuratorCoef ["destroy", 0];
 
-[Nach oben](https://github.com/Wyqer/kp_liberation/wiki/DE:FAQ#%C3%9Cberblick)
+[Nach oben](https://github.com/Wyqer/kp_liberation/wiki/DE_FAQ#%C3%9Cberblick)
 
 ### Parameter sind korrekt eingestellt, aber Nicht-Sanitäter können nicht mit einem Verbandkasten wiederbeleben?
 Dies ist die Schuld von BI, nicht Liberation – genauer gesagt, ein kleiner Konflikt in den Parametereinstellungen. Wenn Du das Erforderliche Merkmal auf 0 (keines) und Erforderliche Gegenstände auf 1 (Verbandskasten) setzt, bist Du wahrscheinlich verwirrt darüber, warum die Nicht-Sanitäter Rolle immer noch den „Verbandskasten erforderlich“ Dialog sieht, wenn sie einen am Boden liegenden Verbündeten anschaut, selbst wenn Du einen Verbandkasten im Rucksack hast. Nervig, oder? Der einzige Weg herum ist, den Wert für Erforderliche Gegenstände auf 2 (Erstehilfe-/Verbandskasten) zu setzen. Dann wird Deine Nicht-Sanitäter Klasse in der Lage sein, wiederzubeleben, aber nur wenn sie einen Erste-Hilfe-Kasten hat (und er wird auch verbraucht). Info: Sanitäter bleiben in der Lage mit Verbandkästen wiederzubeleben!
@@ -130,7 +130,7 @@ Als Beispiel für die kleineren Communities:
 
 Würde bedeuten, dass jeder wiederbeleben kann. Nicht-Sanitäter Rollen brauchen 8 Sekunden zum Wiederbeleben und einen Erste-Hilfe-Kasten (wird nach Benutzung aus dem Inventar entfernt), Sanitäter hingegen brauchen nur 4 Sekunden und können einen Verbandkasten benutzen (wird nach Benutzung nicht entfernt). Du wirst nach 180 Sekunden ausbluten, falls ohnmächtig und sterben und Du musst 8 Sekunden lang die Leertaste gedrückt halten, um zu respawnen.
  
-[Nach oben](https://github.com/Wyqer/kp_liberation/wiki/DE:FAQ#%C3%9Cberblick)
+[Nach oben](https://github.com/Wyqer/kp_liberation/wiki/DE_FAQ#%C3%9Cberblick)
 
 ### Warum kann ich die Parametereinstellungen in der Lobby nicht verändern?
 Die sind nicht mehr veränderbar, sobald die Mission gestartet wurde. Dies ist normal und nur logisch, da die Parameter gelesen werden, sobald das Spiel gestartet wird und können nicht im Nachhinein verändert werden, da das Spiel mit diesen Einstellungen bereits läuft. Du kannst die Parametereinstellungen nur in der Lobby verändern, wenn noch keiner die Lobby verlassen hat und im Spiel ist. Es ist auch so, dass wenn ein Server mit dem -autoInit Parameter gestartet wird, die Mission direkt startet und nicht auf Spieler wartet, die sich noch in der Lobby befinden.
@@ -139,7 +139,7 @@ Auch kann nur ein eingeloggter Admin die Parameter in der Lobby verändern.
 
 Also um die Parameter zu verändern, vergewissere Dich, dass Du nicht mit `-autoInit` startest, alle noch in der Lobby sind und Du als Admin eingeloggt bist.
 
-[Nach oben](https://github.com/Wyqer/kp_liberation/wiki/DE:FAQ#%C3%9Cberblick)
+[Nach oben](https://github.com/Wyqer/kp_liberation/wiki/DE_FAQ#%C3%9Cberblick)
 
 ### Warum spawne ich auf der Insel ohne Funktionen?
 Dies passiert, wenn Du etwas verändert hast und z.B. ein `,` in einem Array vergessen oder zu viel gesetzt hast.
@@ -154,13 +154,13 @@ So etwa:
         "classname3"
     ];
 
-[Nach oben](https://github.com/Wyqer/kp_liberation/wiki/DE:FAQ#%C3%9Cberblick)
+[Nach oben](https://github.com/Wyqer/kp_liberation/wiki/DE_FAQ#%C3%9Cberblick)
 
 ### Warum spawnen keine Feinde in den Sektoren?
 Dass keine Feind spawnen passiert, wenn Du nicht die erforderlichen Mods für das Preset oder für die voreingestellte Mission, die Du ausgewählt hast, geladen hast.
 
 Also vergewissere Dich, dass der Server und alle Clients die erforderlichen Mods geladen haben. Die erforderlichen Mods für die voreingestellten Missionen können überall dort, wo Du die Missionsdateien herkriegst, eingesehen werden. Und in den Presets befindet sich immer ein Kommentar bezüglich der benötigten Mods für das jeweilige Preset.
 
-[Nach oben](https://github.com/Wyqer/kp_liberation/wiki/DE:FAQ#%C3%9Cberblick)
+[Nach oben](https://github.com/Wyqer/kp_liberation/wiki/DE_FAQ#%C3%9Cberblick)
 
 Artikel ins Deutsche übersetzt durch [madpat3](https://github.com/madpat3)
