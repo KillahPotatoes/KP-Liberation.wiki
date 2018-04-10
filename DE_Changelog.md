@@ -1,4 +1,4 @@
-### 0.963a (geplant für den 11. April als "Legacy Support" Release)
+### 0.963a (10. April als "Legacy Support" Release)
 * Hinzugefügt: Aktion um Objekte beim Bau höher/niedriger zu platzieren. Danke an [darrell-aevum](https://github.com/darrell-aevum)
 * Hinzugefügt: Einige Classnames zur "allowed extension" Liste. Danke an [madpat3](https://github.com/madpat3)
 * Hinzugefügt: Funktionalität zum Laden/Speichern von Missionsparametern. Danke an [veteran29](https://github.com/veteran29)
