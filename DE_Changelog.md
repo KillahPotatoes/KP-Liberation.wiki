@@ -11,6 +11,7 @@
 * Hinzugefügt: Chance, dass Widerstandskämpfer mit einem Fahrzeug spawnen, wenn sie sich einem Sektor nähern.
 * Hinzugefügt: Chinesische (Traditionell) Lokalisierung. Danke an [KOEI5113](https://github.com/KOEI5113)
 * Entfernt: Einige alte Scripts, die nicht mehr benötigt wurden.
+* Entfernt: Script, welches immer jeglichen Nebel entfernt hat.
 * Optimiert: Alle `spawn compileFinal preprocessFileLineNumbers` ersetzt mit `execVM`.
 * Optimiert: Alle `createGroup` nun mit aktiviertem `deleteWhenEmpty`.
 * Optimiert: Alle `BIS_fnc_relPos` ersetzt mit `getPos`.
