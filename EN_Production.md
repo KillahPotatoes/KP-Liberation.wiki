@@ -24,7 +24,7 @@ This indicates how many resource crates are sitting within the sector storage.
 Time in minutes until a new resource crate is produced.
 
 ### Area 3 - Facilities Available
-This indicates which resources can be produced at the current chosen sector. Green indicated available and red unavailable.
+This indicates which resources can be produced at the current chosen sector. Green indicates available and red unavailable.
 
 ### Area 4 - Stock Overview
 This is a count for how many resources are currently sat within the sector storage, each resource crate is up to 100 resources and therefore 50 (1 Crate) -as shown above- would be a resource craft filled half way, whereas say 600 (7 Crates) would equate to 5 full resource crates as well as 2 other crates that combined, equal the last 100 resources.
