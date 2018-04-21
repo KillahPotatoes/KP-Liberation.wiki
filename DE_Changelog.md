@@ -10,6 +10,8 @@
 * Hinzugefügt: Benachrichtigung über eventuell eintreffende Widerstandskämpfer, wenn ein Sektor angegriffen wird.
 * Hinzugefügt: Chance, dass Widerstandskämpfer mit einem Fahrzeug spawnen, wenn sie sich einem Sektor nähern.
 * Hinzugefügt: Chinesische (Traditionell) Lokalisierung. Danke an [KOEI5113](https://github.com/KOEI5113)
+* Hinzugefügt: IDE editorconfig datei.
+* Hinzugefügt: Übersicht der aktuell geltenden Missionsparameter im Kartenbildschirm.
 * Entfernt: Einige alte Scripts, die nicht mehr benötigt wurden.
 * Entfernt: Script, welches immer jeglichen Nebel entfernt hat.
 * Optimiert: Alle `spawn compileFinal preprocessFileLineNumbers` ersetzt mit `execVM`.
@@ -20,11 +22,14 @@
 * Optimiert: BI Revive ist nun automatisch deaktiviert, wenn ACE Medical geladen ist.
 * Optimiert: FPS Kartenmarker ist nun unter der Karte und zeigt auch die Anzahl lokaler Gruppen.
 * Optimiert: Missionsbild für den Lade- und Missionsauswahlbildschirm.
+* Optimiert: Name der Log output Quelle in jedem Durchlauf aktualisiert.
 * Fixed: Gebäude verschieben sich nach dem Laden eines Spielstands. Danke an [Cre8or](https://github.com/Cre8or)
 * Fixed: Es konnte passieren, dass die gespawnten Helikopter auf dem Deck der Freedom beim spawnen explodierten.
 * Fixed: Spieler konnten den zivilen Informanten nicht fesseln, wenn mit ACE gespielt wird.
 * Fixed: Dateiname anstatt Missionsname im Missionsauswahlbildschirm.
 * Fixed: "Taking Command" Spam von AI, wenn der Spieler getötet wurde.
+* Fixed: Reichweite für Recyclen und Bauen bei einer FOB war ein fester Wert.
+* Fixed: Einige Fahrzeuge mit dynamischen Loadout verloren ihre Aufhängungen, wenn mit Liberation aufmunitioniert wurde.
 
 ### 0.963 (05. Januar 2018)
 * Hinzugefügt: Einige fehlende RHS Fahrzeuge für das ACE medical System.
