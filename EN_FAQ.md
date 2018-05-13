@@ -1,15 +1,15 @@
 This FAQ section will be expanded depending on upcoming frequently asked questions.
 
 ## Overview
-* [Buildings and their purposes](https://github.com/Wyqer/kp_liberation/wiki/EN_FAQ#buildings-and-their-purposes)
-* [How can I build my FOBs closer to sectors?](https://github.com/Wyqer/kp_liberation/wiki/EN_FAQ#how-can-i-build-my-fobs-closer-to-sectors)
-* [How can I enable full zeus?](https://github.com/Wyqer/kp_liberation/wiki/EN_FAQ#how-can-i-enable-full-zeus)
-* [How can I grant production/logistic dialog access to other players?](https://github.com/Wyqer/kp_liberation/wiki/EN_FAQ#how-can-i-grant-productionlogistic-dialog-access-to-other-players)
-* [How can I increase the sector despawn time?](https://github.com/Wyqer/kp_liberation/wiki/EN_FAQ#how-can-i-increase-the-sector-despawn-time)
-* [Parameters set correctly but non-medics can't revive with medikit?](https://github.com/Wyqer/kp_liberation/wiki/EN_FAQ#parameters-set-correctly-but-non-medics-cant-revive-with-medikit)
-* [Why can't I make changes to the parameters in the lobby?](https://github.com/Wyqer/kp_liberation/wiki/EN_FAQ#why-can-i-dont-make-changes-to-the-parameters-in-the-lobby)
-* [Why do I spawn on the spawn island with no functions?](https://github.com/Wyqer/kp_liberation/wiki/EN_FAQ#why-do-i-spawn-on-the-spawn-island-with-no-functions)
-* [Why there are no enemies spawning at the sectors?](https://github.com/Wyqer/kp_liberation/wiki/EN_FAQ#why-there-are-no-enemies-spawning-at-the-sectors)
+* [Buildings and their purposes](https://github.com/KillahPotatoes/KP-Liberation/wiki/EN_FAQ#buildings-and-their-purposes)
+* [How can I build my FOBs closer to sectors?](https://github.com/KillahPotatoes/KP-Liberation/wiki/EN_FAQ#how-can-i-build-my-fobs-closer-to-sectors)
+* [How can I enable full zeus?](https://github.com/KillahPotatoes/KP-Liberation/wiki/EN_FAQ#how-can-i-enable-full-zeus)
+* [How can I grant production/logistic dialog access to other players?](https://github.com/KillahPotatoes/KP-Liberation/wiki/EN_FAQ#how-can-i-grant-productionlogistic-dialog-access-to-other-players)
+* [How can I increase the sector despawn time?](https://github.com/KillahPotatoes/KP-Liberation/wiki/EN_FAQ#how-can-i-increase-the-sector-despawn-time)
+* [Parameters set correctly but non-medics can't revive with medikit?](https://github.com/KillahPotatoes/KP-Liberation/wiki/EN_FAQ#parameters-set-correctly-but-non-medics-cant-revive-with-medikit)
+* [Why can't I make changes to the parameters in the lobby?](https://github.com/KillahPotatoes/KP-Liberation/wiki/EN_FAQ#why-cant-i-make-changes-to-the-parameters-in-the-lobby)
+* [Why do I spawn on the spawn island with no functions?](https://github.com/KillahPotatoes/KP-Liberation/wiki/EN_FAQ#why-do-i-spawn-on-the-spawn-island-with-no-functions)
+* [Why there are no enemies spawning at the sectors?](https://github.com/KillahPotatoes/KP-Liberation/wiki/EN_FAQ#why-there-are-no-enemies-spawning-at-the-sectors)
 
 ### Buildings and their purposes.
 
