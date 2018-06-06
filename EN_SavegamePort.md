@@ -46,7 +46,7 @@ After you are in-game you need to login as admin again (you are automatically an
 
     profileNamespace setVariable ["KP_LIBERATION_ALTIS_SAVEGAME", SAVEGAMEDATA]; saveProfileNamespace;
 
-Replace “ATLIS” with the map your save data is originally from. So for example “CHERNARUS” or “TANOA” or “PJA310”. Basically you have to enter in capital letters the map name of the Liberation mission folder that comes after the full stop. If you play `kp_liberation.Takistan.pbo` for example, you need to write “TAKISTAN” (without the “”).
+Replace “ALTIS” with the map your save data is originally from. So for example “CHERNARUS” or “TANOA” or “PJA310”. Basically you have to enter in capital letters the map name of the Liberation mission folder that comes after the full stop. If you play `kp_liberation.Takistan.pbo` for example, you need to write “TAKISTAN” (without the “”).
 
 Next you need to replace “SAVEGAMEDATA” with your previously copied save data from the previous step, either paste over or remove the placeholder and then paste your save data between the `",` and the `];`.
 
