@@ -9,7 +9,7 @@ This FAQ section will be expanded depending on upcoming frequently asked questio
 * [Parameters set correctly but non-medics can't revive with medikit?](https://github.com/KillahPotatoes/KP-Liberation/wiki/EN_FAQ#parameters-set-correctly-but-non-medics-cant-revive-with-medikit)
 * [Why can't I make changes to the parameters in the lobby?](https://github.com/KillahPotatoes/KP-Liberation/wiki/EN_FAQ#why-cant-i-make-changes-to-the-parameters-in-the-lobby)
 * [Why do I spawn on the spawn island with no functions?](https://github.com/KillahPotatoes/KP-Liberation/wiki/EN_FAQ#why-do-i-spawn-on-the-spawn-island-with-no-functions)
-* [Why doesn't the mission save on my linux server?]
+* [Why doesn't the mission save on my linux server?](https://github.com/KillahPotatoes/KP-Liberation/wiki/EN_FAQ#why-doesnt-the-mission-save-on-my-linux-server)
 * [Why there are no enemies spawning at the sectors?](https://github.com/KillahPotatoes/KP-Liberation/wiki/EN_FAQ#why-there-are-no-enemies-spawning-at-the-sectors)
 
 ### Buildings and their purposes.
