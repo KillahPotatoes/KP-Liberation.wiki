@@ -9,6 +9,7 @@ This FAQ section will be expanded depending on upcoming frequently asked questio
 * [Parameters set correctly but non-medics can't revive with medikit?](https://github.com/KillahPotatoes/KP-Liberation/wiki/EN_FAQ#parameters-set-correctly-but-non-medics-cant-revive-with-medikit)
 * [Why can't I make changes to the parameters in the lobby?](https://github.com/KillahPotatoes/KP-Liberation/wiki/EN_FAQ#why-cant-i-make-changes-to-the-parameters-in-the-lobby)
 * [Why do I spawn on the spawn island with no functions?](https://github.com/KillahPotatoes/KP-Liberation/wiki/EN_FAQ#why-do-i-spawn-on-the-spawn-island-with-no-functions)
+* [Why doesn't the mission save on my linux server?]
 * [Why there are no enemies spawning at the sectors?](https://github.com/KillahPotatoes/KP-Liberation/wiki/EN_FAQ#why-there-are-no-enemies-spawning-at-the-sectors)
 
 ### Buildings and their purposes.
@@ -205,6 +206,25 @@ Something like:
         "classname2",
         "classname3"
     ];
+
+[Top](https://github.com/Wyqer/kp_liberation/wiki/EN_FAQ#overview)
+
+### Why doesn't the mission save on my linux server?
+In order to have Arma 3 actually write the GRLIB_save_key to disc you need to:
+* use the `-name` parameter of the executable.
+* create the `xxx.vars.Arma3Profile` and path.
+
+Whatever value you pass with the `-name` parameter you must create the directory in
+
+    ~/.local/share/Arma\ 3\ -\ Other\ Profiles/"name of value"
+
+So if you use `-name="liberation"`, you've to create the path
+
+    $HOME/.local/share/"Arma 3 - Other Profiles"/liberation/
+
+Inside that path you've to create `liberation.Arma3Profile` and `liberation.vars.Arma3Profile`.
+
+Once that happened then the binary information is written to that file and liberation is maintaining progress between server restarts.
 
 [Top](https://github.com/Wyqer/kp_liberation/wiki/EN_FAQ#overview)
 
