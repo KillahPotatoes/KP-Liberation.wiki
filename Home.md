@@ -18,6 +18,7 @@
     * adm
     * plm
 * Developer/Contributor
+    * Conventions
     * Adding a new module
     * Events library
     * Functions library
