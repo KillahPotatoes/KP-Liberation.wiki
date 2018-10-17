@@ -1,1 +1,0 @@
-Many thanks to [Applejakerie](https://github.com/Applejakerie/), who always provides proofreading of my English Wiki texts.
