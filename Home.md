@@ -12,11 +12,13 @@
 
 * Module overviews and flowcharts
     * init
+    * common
     * core
-    * build
     * respawn
+    * build
     * adm
     * plm
+* Mission parameters overview
 * Developer/Contributor
     * Conventions
     * Adding a new module
