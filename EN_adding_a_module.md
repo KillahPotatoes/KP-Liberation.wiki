@@ -1,3 +1,5 @@
+# WIP
+
 This article will provide you with all needed information and instructions to create an own module for the KP Liberation framework in accordance with our style and coding conventions.
 
 ## General Structure Overview
