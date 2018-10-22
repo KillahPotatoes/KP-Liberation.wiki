@@ -7,6 +7,7 @@ This FAQ section will be expanded depending on upcoming frequently asked questio
 * [How can I grant production/logistic dialog access to other players?](https://github.com/KillahPotatoes/KP-Liberation/wiki/EN_FAQ#how-can-i-grant-productionlogistic-dialog-access-to-other-players)
 * [How can I increase the sector despawn time?](https://github.com/KillahPotatoes/KP-Liberation/wiki/EN_FAQ#how-can-i-increase-the-sector-despawn-time)
 * [Parameters set correctly but non-medics can't revive with medikit?](https://github.com/KillahPotatoes/KP-Liberation/wiki/EN_FAQ#parameters-set-correctly-but-non-medics-cant-revive-with-medikit)
+* [Why aren't my chosen parameters applied in the mission?]()
 * [Why can't I make changes to the parameters in the lobby?](https://github.com/KillahPotatoes/KP-Liberation/wiki/EN_FAQ#why-cant-i-make-changes-to-the-parameters-in-the-lobby)
 * [Why do I spawn on the spawn island with no functions?](https://github.com/KillahPotatoes/KP-Liberation/wiki/EN_FAQ#why-do-i-spawn-on-the-spawn-island-with-no-functions)
 * [Why doesn't the mission save on my linux server?](https://github.com/KillahPotatoes/KP-Liberation/wiki/EN_FAQ#why-doesnt-the-mission-save-on-my-linux-server)
@@ -182,6 +183,12 @@ As an example to the smaller communities:
     Force Respawn Duration = 8
 
 Would be that everyone can revive. Non-medic roles take 8 seconds to revive and need a First Aid Kit (will be removed on use) where medics take only 4 seconds and can use a Medikit (not removed on use). You will bleed out in 180 seconds if incapacitated and left to die and it will take 8 seconds of holding the space key to force a respawn.
+
+[Top](https://github.com/Wyqer/kp_liberation/wiki/EN_FAQ#overview)
+
+### Why aren't my chosen parameters applied in the mission?
+Mostly it's because you missed the parameter save/load functionality.
+Have a look at this picture: [Instructions with screenshots on imgur](https://imgur.com/a/WBiPWwz)
 
 [Top](https://github.com/Wyqer/kp_liberation/wiki/EN_FAQ#overview)
 
