@@ -21,6 +21,6 @@
 * Mission parameters overview
 * Developer/Contributor
     * Conventions
-    * [Adding a new module](https://github.com/KillahPotatoes/KP-Liberation/wiki/EN_adding_a_module)
+    * Adding a new module
     * Events library
     * Functions library
