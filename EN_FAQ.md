@@ -8,7 +8,6 @@ This FAQ section will be expanded depending on upcoming frequently asked questio
 * [How can I increase the sector despawn time?](https://github.com/KillahPotatoes/KP-Liberation/wiki/EN_FAQ#how-can-i-increase-the-sector-despawn-time)
 * [How does the mission parameter saving/loading work?](https://github.com/KillahPotatoes/KP-Liberation/wiki/EN_FAQ#how-does-the-mission-parameter-savingloading-work)
 * [Parameters set correctly but non-medics can't revive with medikit?](https://github.com/KillahPotatoes/KP-Liberation/wiki/EN_FAQ#parameters-set-correctly-but-non-medics-cant-revive-with-medikit)
-* [Why aren't my chosen parameters applied in the mission?](https://github.com/KillahPotatoes/KP-Liberation/wiki/EN_FAQ#why-arent-my-chosen-parameters-applied-in-the-mission)
 * [Why can't I make changes to the parameters in the lobby?](https://github.com/KillahPotatoes/KP-Liberation/wiki/EN_FAQ#why-cant-i-make-changes-to-the-parameters-in-the-lobby)
 * [Why do I spawn on the spawn island with no functions?](https://github.com/KillahPotatoes/KP-Liberation/wiki/EN_FAQ#why-do-i-spawn-on-the-spawn-island-with-no-functions)
 * [Why doesn't the mission save on my linux server?](https://github.com/KillahPotatoes/KP-Liberation/wiki/EN_FAQ#why-doesnt-the-mission-save-on-my-linux-server)
