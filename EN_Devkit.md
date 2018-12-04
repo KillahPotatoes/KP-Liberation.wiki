@@ -1,4 +1,4 @@
-The Liberation Devkit mission.sqm contains all needed markers etc. to create a new Liberation map. In this article I'll explain what each marker does and what you need to do with them. If you've never ported a map before, I'd highly recommend taking a look at one of the dev-made Liberation missions in the editor to see what a finished map port should look like.
+The Liberation [Devkit mission.sqm](https://github.com/KillahPotatoes/KP-Liberation/tree/master/Missionbasefiles/kp_liberation_devkit.VR) contains all needed markers etc. to create a new Liberation map. In this article I'll explain what each marker does and what you need to do with them. If you've never ported a map before, I'd highly recommend taking a look at one of the dev-made Liberation missions in the editor to see what a finished map port should look like.
 
 To start you should just open the devkit in the editor. Mark everything and copy it. Then you open the map you want to finish for Liberation and paste it in there, then you just have to adjust the things which are descibed below.
 
