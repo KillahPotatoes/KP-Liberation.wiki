@@ -71,6 +71,9 @@ where "X" is the minimum distance from the sector marker.
 [Top](https://github.com/Wyqer/kp_liberation/wiki/EN_FAQ#overview)
 
 ### How can I enable full zeus?
+Either download full zeus enabled version from [here](https://github.com/KillahPotatoes/KP-Liberation/releases/latest) (kp_liberation_full_zeus.zip)
+or enable it manually by following these steps:
+
 open the mission.sqm
 
 search for:
