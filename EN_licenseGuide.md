@@ -81,12 +81,11 @@ As soon as you run your edited mission on a server **with public access** or you
 * Make sure you've a GitHub account
 * Create a public fork ([How to fork](https://guides.github.com/activities/forking/)) of the official [KP Liberation Repository](https://github.com/KillahPotatoes/KP-Liberation)
 * Commit every changes or edits to your fork, so it'll be displayed as a readable [commit history](https://github.com/KillahPotatoes/KP-Liberation/commits/master) in your fork
-* Make sure your commits are of sensible size and with sensible commit messages (so avoid making changes in 100 files put it all in one commit with the message `myEdit`). Keep in mind that others should be able to follow and understand what you've done. As KP Liberation has a complete documentation and many comments in the source files provided for others, so that they can easily understand the code to edit it to their likings, you should do the same to return that favor
-* Always make sure to include the `README.md` and `LICENSE` file in all your releases at least inside the pbo
-* With the above ensured and you want to publish your derivative somewhere (which is highly appreciated by the way), you have to make sure that a link to your fork is displayed directly where the user can download/subscribe your derivative of KP Liberation. As example this would mean to write it directly in the description of your Steam Workshop upload. If this isn't provided one can just assume that you haven't followed this easy steps, as nobody will start searching for it to see if you maybe have.
+* Make sure your commits are of sensible size and with sensible commit messages (so avoid making changes in 100 files put it all in one commit with the message `myEdit`). Keep in mind that others should be able to follow and understand what you've done. As KP Liberation has a complete documentation and many comments in the source files provided for others, so that they can easily understand the code to edit it to their likings, you should do the same to return that favor *(State changes)*
+* Always make sure to include the `README.md` and `LICENSE` file in all your releases at least inside the pbo *(License and copyright notice / Same license)*
+* With the above ensured and you want to publish your derivative somewhere (which is highly appreciated by the way), you have to make sure that a link to your fork is displayed directly where the user can download/subscribe your derivative of KP Liberation. As example this would mean to write it directly in the description of your Steam Workshop upload. If this isn't provided one can just assume that you haven't followed this easy steps, as nobody will start searching for it to see if you maybe have. *(Disclose source)*
 
 That's all. Just these small 6 steps.
 
 ## End notes
 Anything which is changed via the provided settings or in the config files (which are meant to be edited to a users liking) doesn't count as `edit` nor as `derivative`. With this in mind there is no sense in publishing any versions of KP Liberation that just contains changed settings/config values. And so we don't permit this.
-
