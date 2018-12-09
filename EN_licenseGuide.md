@@ -68,7 +68,7 @@ First let's give you a brief overview about the permissions, conditions and limi
 
 As you've now the general overview about the content of the license, let's start with something a more illustrative kind of guideline what you should do, if you're planning to edit the mission or publish a derivative of it somewhere. Following these will get you on the absolute safe side in your doings. And for a software, which took many many hours of unpaid work, that is provided freely for every ArmA 3 player, it should be natural to just follow and respect some easy steps which are set by the authors. This also ensures, that especially Steam Workshop uploads of derivatives won't be looked at from our side with the [Steam Workshop EULA section 6D](https://store.steampowered.com/subscriber_agreement/english/#6) in mind.
 
-First it's time to make a case difference for what you want to do:
+First it's time to make a distinction of cases for what you want to do:
 
 ### Fully private use
 If you use the mission within your community on a **non-public server** and with **no publishing in any kind**, you can freely edit the mission code for this purpose. The only condition is that you keep the same license and have the `README.md` and `LICENSE` file within your mission file (so inside the pbo).
