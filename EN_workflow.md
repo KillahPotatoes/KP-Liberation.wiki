@@ -5,7 +5,7 @@
 * Feature/Fix is tested in a dedicated server environment.
 * Feature/Fix is tested, if necessary, with common/affecting mods (e.g. ACE 3)
 * Feature/Fix passed CircleCI.
-* Feature/Fix was reviewed by at least one developer who didn't work on it.
+* Feature/Fix was reviewed by at least two developers who didn't work on it.
 * All possible merge conflicts are resolved.
 
 ### Basic Workflow
