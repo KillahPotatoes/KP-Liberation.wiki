@@ -8,20 +8,8 @@
 | **For Developers:**<br />[Changelog](https://github.com/Wyqer/kp_liberation/wiki/EN_Changelog)<br />[Devkit mission.sqm](https://github.com/Wyqer/kp_liberation/wiki/EN_Devkit)<br />[Versioning](https://github.com/Wyqer/kp_liberation/wiki/EN_Versioning) | **Für Entwickler:**<br />[Changelog](https://github.com/Wyqer/kp_liberation/wiki/DE_Changelog)<br />[Devkit mission.sqm](https://github.com/Wyqer/kp_liberation/wiki/DE_Devkit)<br />[Versionierung](https://github.com/Wyqer/kp_liberation/wiki/DE_Versionierung) |
 | [v0.97.0 License Guide](https://github.com/KillahPotatoes/KP-Liberation/wiki/EN_licenseGuide) |  |
 
-## v0.97 drafts
-**These articles are not applicable to anything prior 0.97**
+## v0.97.0 drafts
 
-* Module overviews and flowcharts
-    * init
-    * common
-    * core
-    * respawn
-    * build
-    * adm
-    * plm
-* Mission parameters overview
-* Developer/Contributor
-    * Conventions
-    * Adding a new module
-    * Events library
-    * Functions library
+### Insights
+* Toolbelt
+* Definition of done and basic workflow
