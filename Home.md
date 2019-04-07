@@ -11,5 +11,5 @@
 ## v0.97.0 drafts
 
 ### Insights
-* Toolbelt
+* [Toolbelt](https://github.com/KillahPotatoes/KP-Liberation/wiki/EN_toolbelt)
 * Definition of done and basic workflow
