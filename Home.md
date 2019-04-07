@@ -12,4 +12,4 @@
 
 ### Insights
 * [Toolbelt](https://github.com/KillahPotatoes/KP-Liberation/wiki/EN_toolbelt)
-* Definition of done and basic workflow
+* [Definition of done and basic workflow](https://github.com/KillahPotatoes/KP-Liberation/wiki/EN_workflow)
