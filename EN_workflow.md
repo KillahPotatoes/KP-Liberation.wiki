@@ -13,7 +13,7 @@ We orientate in general on the Scrum workflow for our project. Due to the fact t
 
 Our general sprint duration is 23 days, starting on a friday and ending on a sunday. Between the sprints we take a 5 day break for recreation and setting up user stories for the next sprint, so basically a 5 day sprint planning and retrospective phase. This begins on monday and ends on friday with the next sprint start.
 
-After each sprint we provide the usual so called "Potentially Shippable Product Increment", which we call "Sprint Review Pre-Release" in terms of Liberation, on [GitHub](https://github.com/KillahPotatoes/KP-Liberation/releases) and the [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=1578389037). We also provide a [Dev Blog](https://github.com/KillahPotatoes/KP-Liberation/issues?q=label%3Adev-blog) for the finished sprint on GitHub.
+After each sprint we provide the usual so called "Potentially Shippable Product Increment", which we call "Sprint Result Pre-Release" in terms of Liberation, on [GitHub](https://github.com/KillahPotatoes/KP-Liberation/releases) and the [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=1578389037). We also provide a [Dev Blog](https://github.com/KillahPotatoes/KP-Liberation/issues?q=label%3Adev-blog) for the finished sprint on GitHub.
 
 ### Lifetime of an Issue
 * **Creation of an Issue from users or from the team as User Story**
