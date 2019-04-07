@@ -11,7 +11,7 @@
 ### Basic Workflow
 We orientate in general on the Scrum workflow for our project. Due to the fact that it's a hobby project in our spare time, we bend the basic conditions a little bit depending on our "normal life schedule". This includes extending sprint durations and also remove planned user stories from an ongoing sprint which would be a no-go in "normal Scrum".
 
-Our general sprint duration is 23 days, starting on a friday and ending on a sunday. Between the sprints we take a 5 day break for recreation and setting up user stories for the next sprint, so basically a 5 day sprint planning and retrospective phase. This beginning on monday and ends on friday with the next sprint start.
+Our general sprint duration is 23 days, starting on a friday and ending on a sunday. Between the sprints we take a 5 day break for recreation and setting up user stories for the next sprint, so basically a 5 day sprint planning and retrospective phase. This begins on monday and ends on friday with the next sprint start.
 
 After each sprint we provide the usual so called "Potentially Shippable Product Increment", which we call "Sprint Review Pre-Release" in terms of Liberation, on [GitHub](https://github.com/KillahPotatoes/KP-Liberation/releases) and the [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=1578389037). We also provide a [Dev Blog](https://github.com/KillahPotatoes/KP-Liberation/issues?q=label%3Adev-blog) for the finished sprint on GitHub.
 
