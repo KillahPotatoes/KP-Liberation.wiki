@@ -9,6 +9,8 @@
 | [v0.97.0 License Guide](https://github.com/KillahPotatoes/KP-Liberation/wiki/EN_licenseGuide) |  |
 
 ## v0.97.0 drafts
+### HowTos
+* [Add a custom permission](https://github.com/KillahPotatoes/KP-Liberation/wiki/v0.97-HowTo:-Add-a-custom-permission)
 
 ### Insights
 * [Toolbelt](https://github.com/KillahPotatoes/KP-Liberation/wiki/EN_toolbelt)
