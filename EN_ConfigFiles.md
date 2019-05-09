@@ -40,5 +40,24 @@ This is set to `default = 1;`, so Fatique is enabled via the parameters. If you 
         default = 0;
     };
 
+If you're using this method instead of Liberation lobby load/save params functionality you should set default value of `LoadSaveParams` class to `2`
+
 ### whitelist.sqf
 There you can enter a clan tag, steamIDs or even names to whitelist people for the commander slot. It's all explained inside via comments. But you've to ensure to enable the whitelist mission parameter.
+
+### kp_objectInit.sqf (since 0.96.4)
+This file allows you to apply custom code to objects that are being build by players or loaded from save.
+
+It contains single array of arrays in following format:
+```sqf
+/* - Specific object init codes depending on classnames.
+Format = [Array of classnames as strings, Code to apply]
+_this is the reference to the object with the classname */
+KPLIB_objectInits = [
+    [ ["className1", "className2"], {diag_log format["This object was just built or loaded: %1!", _this]}],
+
+    // Hide Cover on big GM trucks
+    [["gm_ge_army_kat1_454_cargo", "gm_ge_army_kat1_454_cargo_win"], {_this animateSource ["cover_unhide", 0, true];}] //remember that last element should not be followed by comma!
+];
+
+```
