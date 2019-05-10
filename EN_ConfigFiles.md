@@ -47,6 +47,7 @@ There you can enter a clan tag, steamIDs or even names to whitelist people for t
 
 ### kp_objectInit.sqf (since 0.96.4)
 This file allows you to apply custom code to objects that are being build by players or loaded from save.
+It was added to make it easier for admins to add custom code without messing inside the save_manager.sqf or do_build.sqf files like it was needed before.
 
 It contains single array of arrays in following format:
 ```sqf
@@ -54,7 +55,7 @@ It contains single array of arrays in following format:
 Format = [Array of classnames as strings, Code to apply]
 _this is the reference to the object with the classname */
 KPLIB_objectInits = [
-    [ ["className1", "className2"], {diag_log format["This object was just built or loaded: %1!", _this]}],
+    [["className1", "className2"], {diag_log format["This object was just built or loaded: %1!", _this]}],
 
     // Hide Cover on big GM trucks
     [["gm_ge_army_kat1_454_cargo", "gm_ge_army_kat1_454_cargo_win"], {_this animateSource ["cover_unhide", 0, true];}] //remember that last element should not be followed by comma!
