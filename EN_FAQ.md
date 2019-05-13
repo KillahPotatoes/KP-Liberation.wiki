@@ -126,7 +126,7 @@ There are some possibilities to grant this access to other players beside the co
 
 **Allow all players access**
 
-\scripts\client\actions\action_manager.sqf -> Lines 230 and 242
+\scripts\client\actions\action_manager.sqf -> Lines 240 and 252
 
 remove:
 
