@@ -134,7 +134,7 @@ remove:
 
 **Allow only specific players access**
 
-\scripts\client\actions\action_manager.sqf -> Lines 230 and 242
+\scripts\client\actions\action_manager.sqf -> Lines 240 and 252
 
 from:
 
