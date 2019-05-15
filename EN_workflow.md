@@ -30,7 +30,7 @@ After each sprint we provide the usual so called "Potentially Shippable Product 
     * Pipeline: *Backlog with assigned sprint/milestone*
     * ToDo:
         * *As soon as the sprint is started, we don't change the content of that sprint anymore. Only under rare circumstances we could add an issue from the backlog to the sprint. Of course it can happen due to the fact that this is still a hobby project, that we'll remove an issue from the sprint during the running sprint. This shouldn't happen in general, but could be possible to lack of time or other more important private circumstances.*
-        * *A "Sprint Branch" will be created upon the start like v0.97S10.
+        * *A "Sprint Branch" will be created upon the start like v0.97S10.*
         * *You can turn on the filter of the ZenHub board to just show issues from the current milestone/sprint. If you want to start to work on an issue (each team member is free to select a task if it's not yet assigned/in progress) you move the issue to the "In Progress" pipeline, assign yourself to the issue, change the label from "backlog" to "In Progress".*
 * **Work on the issue has begun**
     * Pipeline: *In Progress with assigned team member*
@@ -38,7 +38,7 @@ After each sprint we provide the usual so called "Potentially Shippable Product 
         * *Create a new work branch from the current sprint branch named like "v0.97S10-[issue ID #]"*
         * *All work on the issue should happen in the new branch. You can already open a pull request as soon as you like as a "draft pull request".*
         * *During this phase it should be ensured that the first 4 steps for the DoD are passed successfully.*
-        * *Now the issue can be moved to the pipeline "Review/QA", if it passed the first 4 DoD steps and all possible merge conflicts are resolved. Change the label of the pull request and issue from "In Progress" to "Review/QA".
+        * *Now the issue can be moved to the pipeline "Review/QA", if it passed the first 4 DoD steps and all possible merge conflicts are resolved. Change the label of the pull request and issue from "In Progress" to "Review/QA".*
         * *Request the review of the other team members. At least 2 reviews are needed to unlock the merge button.*
 * **Issue is ready for review**
     * Pipeline: *Review/QA*
@@ -51,9 +51,9 @@ After each sprint we provide the usual so called "Potentially Shippable Product 
 * **Issue passed the review**
     * Pipeline: *Review/QA*
     * ToDo:
-        * *The pull request will be merged by the team member who worked on the issue.
-        * *The issue and PR will get the "Done" label while the "Review/QA" label will be removed.
-        * *The working branch will be deleted and the issue can be closed.
+        * *The pull request will be merged by the team member who worked on the issue.*
+        * *The issue and PR will get the "Done" label while the "Review/QA" label will be removed.*
+        * *The working branch will be deleted and the issue can be closed.*
 * **Issue is finished and closed**
     * Pipeline: *Closed*
     * End Note:
