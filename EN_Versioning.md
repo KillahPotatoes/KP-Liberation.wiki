@@ -18,6 +18,6 @@ Z -> patch version
 *from nothing to endless, fixes and small changes applied to the base of a main release, saves are always compatible inside a main release and its patches*
 
 ### Example:
-0.951 -> Beta version with feature release version 95 and patch version 1
+0.95.1 -> Beta version with feature release version 95 and patch version 1
 
-This would be compatible with any 0.95X version but not with a 0.94X or a 0.96X etc.
+This would be compatible with any 0.95.X version but not with a 0.94.X or a 0.96.X etc.
