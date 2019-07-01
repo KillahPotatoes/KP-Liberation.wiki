@@ -3,7 +3,7 @@
 ### General Convention
 We use the following convention for the versioning of Liberation releases:
 
-**X.YYZ**
+**X.YY.Z**
 
 X -> general mission version
 
