@@ -12,7 +12,7 @@ This FAQ section will be expanded depending on upcoming frequently asked questio
 * [Why do I spawn on the spawn island with no functions?](https://github.com/KillahPotatoes/KP-Liberation/wiki/EN_FAQ#why-do-i-spawn-on-the-spawn-island-with-no-functions)
 * [Why doesn't the mission save on my linux server?](https://github.com/KillahPotatoes/KP-Liberation/wiki/EN_FAQ#why-doesnt-the-mission-save-on-my-linux-server)
 * [Why there are no enemies spawning at the sectors?](https://github.com/KillahPotatoes/KP-Liberation/wiki/EN_FAQ#why-there-are-no-enemies-spawning-at-the-sectors)
-* [Why do my changes in the missionfile doesn't apply ingame / get reverted?](https://github.com/KillahPotatoes/KP-Liberation/wiki/EN_FAQ/_edit#why-do-my-changes-in-the-missionfile-doesnt-apply-ingame--get-reverted)
+* [Why do my changes in the missionfile doesn't apply ingame / get reverted?](https://github.com/KillahPotatoes/KP-Liberation/wiki/EN_FAQ#why-do-my-changes-in-the-missionfile-doesnt-apply-ingame--get-reverted)
 
 ### Buildings and their purposes.
 
