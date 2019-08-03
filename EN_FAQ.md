@@ -12,6 +12,7 @@ This FAQ section will be expanded depending on upcoming frequently asked questio
 * [Why do I spawn on the spawn island with no functions?](https://github.com/KillahPotatoes/KP-Liberation/wiki/EN_FAQ#why-do-i-spawn-on-the-spawn-island-with-no-functions)
 * [Why doesn't the mission save on my linux server?](https://github.com/KillahPotatoes/KP-Liberation/wiki/EN_FAQ#why-doesnt-the-mission-save-on-my-linux-server)
 * [Why there are no enemies spawning at the sectors?](https://github.com/KillahPotatoes/KP-Liberation/wiki/EN_FAQ#why-there-are-no-enemies-spawning-at-the-sectors)
+* [Why do my changes in the missionfile doesn't apply ingame / get reverted?](https://github.com/KillahPotatoes/KP-Liberation/wiki/EN_FAQ/_edit#why-do-my-changes-in-the-missionfile-doesnt-apply-ingame--get-reverted)
 
 ### Buildings and their purposes.
 
@@ -241,5 +242,12 @@ Once that happened then the binary information is written to that file and liber
 No enemy spawn will occur, when you've not loaded the needed mods for the preset or preconfigured mission you've chosen.
 
 So make sure the server and all clients have the needed mods loaded. The needed mods for the preconfigured missions can be seen everywhere, where you can get the missionfiles. And in the presets there is always a comment at the beginning which mods are needed for that preset.
+
+[Top](https://github.com/Wyqer/kp_liberation/wiki/EN_FAQ#overview)
+
+### Why do my changes in the missionfile doesn't apply ingame / get reverted?
+When you get the missionfile via steam workshop it'll revert every change because the steam workshop will keep the subscribed state.
+
+Download the missionfile via [GitHub releases](https://github.com/KillahPotatoes/KP-Liberation/releases) instead and apply your changes again.
 
 [Top](https://github.com/Wyqer/kp_liberation/wiki/EN_FAQ#overview)
