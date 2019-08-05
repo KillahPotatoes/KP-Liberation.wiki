@@ -13,6 +13,7 @@ This FAQ section will be expanded depending on upcoming frequently asked questio
 * [Why doesn't the mission save on my linux server?](https://github.com/KillahPotatoes/KP-Liberation/wiki/EN_FAQ#why-doesnt-the-mission-save-on-my-linux-server)
 * [Why there are no enemies spawning at the sectors?](https://github.com/KillahPotatoes/KP-Liberation/wiki/EN_FAQ#why-there-are-no-enemies-spawning-at-the-sectors)
 * [Why do my changes in the missionfile doesn't apply ingame / get reverted?](https://github.com/KillahPotatoes/KP-Liberation/wiki/EN_FAQ#why-do-my-changes-in-the-missionfile-doesnt-apply-ingame--get-reverted)
+* [What will be saved / not saved?](https://github.com/KillahPotatoes/KP-Liberation/wiki/EN_FAQ#what-will-be-saved--not-saved)
 
 ### Buildings and their purposes.
 
@@ -249,5 +250,32 @@ So make sure the server and all clients have the needed mods loaded. The needed 
 When you get the missionfile via steam workshop it'll revert every change because the steam workshop will keep the subscribed state.
 
 Download the missionfile via [GitHub releases](https://github.com/KillahPotatoes/KP-Liberation/releases) instead and apply your changes again.
+
+[Top](https://github.com/Wyqer/kp_liberation/wiki/EN_FAQ#overview)
+
+### What will be saved / not saved?
+Saved:
+* Statistics
+* FOB positions
+* Sectors
+* Permissions
+* Enemy combat readiness value
+* Civilian reputation
+* Amount of intel points
+* FOB storages and the containing resources
+* AI blufor groups insid a FOB zone
+* Factory production states and their settings
+* Factory storages and the containing resources
+* Vehicles which are built via Liberation and inside a FOB zone
+* Vehicles captured from the enemy and inside a FOB zone
+* Civilian vehicles which were seized and inside a FOB zone
+* AI logistics settings and running convois
+
+Not saved:
+* Vehicles and buildings outside of the FOB range
+* Vehicle cargo / ammo / fuel / damage states
+* Player positions / inventories
+* Preplaced objects or buildings from the editor
+* Moving objects
 
 [Top](https://github.com/Wyqer/kp_liberation/wiki/EN_FAQ#overview)
