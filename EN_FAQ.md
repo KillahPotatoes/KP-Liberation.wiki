@@ -8,12 +8,12 @@ This FAQ section will be expanded depending on upcoming frequently asked questio
 * [How can I increase the sector despawn time?](https://github.com/KillahPotatoes/KP-Liberation/wiki/EN_FAQ#how-can-i-increase-the-sector-despawn-time)
 * [How does the mission parameter saving/loading work?](https://github.com/KillahPotatoes/KP-Liberation/wiki/EN_FAQ#how-does-the-mission-parameter-savingloading-work)
 * [Parameters set correctly but non-medics can't revive with medikit?](https://github.com/KillahPotatoes/KP-Liberation/wiki/EN_FAQ#parameters-set-correctly-but-non-medics-cant-revive-with-medikit)
+* [What will be saved / not saved?](https://github.com/KillahPotatoes/KP-Liberation/wiki/EN_FAQ#what-will-be-saved--not-saved)
 * [Why can't I make changes to the parameters in the lobby?](https://github.com/KillahPotatoes/KP-Liberation/wiki/EN_FAQ#why-cant-i-make-changes-to-the-parameters-in-the-lobby)
 * [Why do I spawn on the spawn island with no functions?](https://github.com/KillahPotatoes/KP-Liberation/wiki/EN_FAQ#why-do-i-spawn-on-the-spawn-island-with-no-functions)
 * [Why doesn't the mission save on my linux server?](https://github.com/KillahPotatoes/KP-Liberation/wiki/EN_FAQ#why-doesnt-the-mission-save-on-my-linux-server)
 * [Why there are no enemies spawning at the sectors?](https://github.com/KillahPotatoes/KP-Liberation/wiki/EN_FAQ#why-there-are-no-enemies-spawning-at-the-sectors)
 * [Why do my changes in the missionfile doesn't apply ingame / get reverted?](https://github.com/KillahPotatoes/KP-Liberation/wiki/EN_FAQ#why-do-my-changes-in-the-missionfile-doesnt-apply-ingame--get-reverted)
-* [What will be saved / not saved?](https://github.com/KillahPotatoes/KP-Liberation/wiki/EN_FAQ#what-will-be-saved--not-saved)
 
 ### Buildings and their purposes.
 
@@ -196,6 +196,34 @@ Would be that everyone can revive. Non-medic roles take 8 seconds to revive and 
 
 [Top](https://github.com/Wyqer/kp_liberation/wiki/EN_FAQ#overview)
 
+### What will be saved / not saved?
+#### Saved:
+* FOB positions
+* Blufor AI groups inside a FOB zone
+* Built vehicles inside a FOB zone
+* Captured enemy vehicles inside a FOB zone
+* Seized civilian vehicles inside a FOB zone
+* FOB storages and the containing resources
+* Captured sectors
+* Factory production states and their settings
+* Factory storages and the containing resources
+* AI logistics settings and running convois
+* Permissions
+* Enemy combat readiness value
+* Civilian reputation value
+* Amount of intel points
+* Statistic values
+#### Not saved:
+* Vehicles and buildings outside of the FOB range
+* Vehicles which are not in the built list
+* Vehicle cargo / ammo / fuel / damage states
+* Resource crates outside of storage areas
+* Player positions / inventories
+* Preplaced objects or buildings from the editor
+* Moving objects
+
+[Top](https://github.com/Wyqer/kp_liberation/wiki/EN_FAQ#overview)
+
 ### Why can't I make changes to the parameters in the lobby?
 The parameters will be locked if the mission is already started. This is a normal and logic behaviour as the parameters are read as soon as the game starts and can't be edited afterwards, as the game already depend on the settings. You can only edit the parameters inside the MP lobby if nobody passed the lobby already. Also starting a server with the `-autoInit` parameter will cause that the mission directly starts and don't wait for players to pass the lobby.
 
@@ -250,32 +278,5 @@ So make sure the server and all clients have the needed mods loaded. The needed 
 When you get the missionfile via steam workshop it'll revert every change because the steam workshop will keep the subscribed state.
 
 Download the missionfile via [GitHub releases](https://github.com/KillahPotatoes/KP-Liberation/releases) instead and apply your changes again.
-
-[Top](https://github.com/Wyqer/kp_liberation/wiki/EN_FAQ#overview)
-
-### What will be saved / not saved?
-Saved:
-* Statistics
-* FOB positions
-* Sectors
-* Permissions
-* Enemy combat readiness value
-* Civilian reputation
-* Amount of intel points
-* FOB storages and the containing resources
-* AI blufor groups insid a FOB zone
-* Factory production states and their settings
-* Factory storages and the containing resources
-* Vehicles which are built via Liberation and inside a FOB zone
-* Vehicles captured from the enemy and inside a FOB zone
-* Civilian vehicles which were seized and inside a FOB zone
-* AI logistics settings and running convois
-
-Not saved:
-* Vehicles and buildings outside of the FOB range
-* Vehicle cargo / ammo / fuel / damage states
-* Player positions / inventories
-* Preplaced objects or buildings from the editor
-* Moving objects
 
 [Top](https://github.com/Wyqer/kp_liberation/wiki/EN_FAQ#overview)
