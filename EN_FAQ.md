@@ -197,6 +197,7 @@ Would be that everyone can revive. Non-medic roles take 8 seconds to revive and 
 [Top](https://github.com/Wyqer/kp_liberation/wiki/EN_FAQ#overview)
 
 ### What will be saved / not saved?
+KP Liberation saves automatically at least every minute. The data is written in the profile namespace, which is in the `profileName.vars.Arma3Profile` file of the host (dedicated server or hosting client machine).
 #### Saved:
 * FOB positions
 * Blufor AI groups inside a FOB zone
