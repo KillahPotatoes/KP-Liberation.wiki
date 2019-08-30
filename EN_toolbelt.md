@@ -11,6 +11,7 @@ These are the tools we use in our team.
 * [SQF Linter Extension](https://marketplace.visualstudio.com/items?itemName=skacekachna.sqflint)
 
 #### Not needed, but nice additional Extensions
+* [Discord Presence](https://marketplace.visualstudio.com/items?itemName=icrawl.discord-vscode)
 * [GitHub Pull Requests](https://marketplace.visualstudio.com/items?itemName=GitHub.vscode-pull-request-github)
 * [GitLens — Git supercharged](https://marketplace.visualstudio.com/items?itemName=eamodio.gitlens)
 * [Open in Application](https://marketplace.visualstudio.com/items?itemName=fabiospampinato.vscode-open-in-application)
