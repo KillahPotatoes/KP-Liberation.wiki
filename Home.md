@@ -1,6 +1,6 @@
 # KP Liberation Wiki
 
-| English | Deutsch |
+| English | Deutsch (nicht aktuell) |
 | --- | --- |
 | [**FAQ**](https://github.com/Wyqer/kp_liberation/wiki/EN_FAQ)| [**FAQ**](https://github.com/Wyqer/kp_liberation/wiki/DE_FAQ) | **FAQ** |
 | **For Players:**<br />[Overview](https://github.com/Wyqer/kp_liberation/wiki/EN_Overview)<br />[Introduction](https://github.com/Wyqer/kp_liberation/wiki/EN_Introduction)<br />[Start the Campaign](https://github.com/Wyqer/kp_liberation/wiki/EN_TheStart)<br />[Sector Types](https://github.com/Wyqer/kp_liberation/wiki/EN_Sectors)<br />[Resources](https://github.com/Wyqer/kp_liberation/wiki/EN_Resources)<br />[Production](https://github.com/Wyqer/kp_liberation/wiki/EN_Production)<br />[Logistic](https://github.com/Wyqer/kp_liberation/wiki/EN_Logistic)<br />[Civilians / Resistance](https://github.com/Wyqer/kp_liberation/wiki/EN_CIVREP) | **Für Spieler:**<br />[Übersicht](https://github.com/Wyqer/kp_liberation/wiki/DE_%C3%9Cbersicht)<br />[Einführung](https://github.com/Wyqer/kp_liberation/wiki/DE_Einf%C3%BChrung)<br />[Der Start](https://github.com/Wyqer/kp_liberation/wiki/DE_DerStart)<br />[Sektoren](https://github.com/Wyqer/kp_liberation/wiki/DE_Sektoren)<br />[Ressourcen](https://github.com/Wyqer/kp_liberation/wiki/DE_Ressourcen)<br />[Produktion](https://github.com/Wyqer/kp_liberation/wiki/DE_Produktion)<br />[Logistik](https://github.com/Wyqer/kp_liberation/wiki/DE_Logistik)<br />[Zivilisten / Widerstand](https://github.com/Wyqer/kp_liberation/wiki/DE_CIVREP) |
