@@ -191,7 +191,7 @@ Then make sure you enter in the [myPass.hpp](https://github.com/KillahPotatoes/K
 
 Furthermore you should make sure to add the [-filePatching](https://community.bistudio.com/wiki/Arma_3_Startup_Parameters#Developer_Options) startup parameter to your server.
 
-The script automatically detects if you're running a Windows or a Linux server. On a Windows server the full server process will be stopped and started again with the same startup parameters as before. On a Linux server it'll just restart the mission, so everyone will get back to the lobby.
+The script automatically detects if you're running a Windows or a Linux server. On a Windows server the full server process will be stopped and started again with the same startup parameters as before. On a Linux server it'll just restart the mission, so everyone will get back to the lobby. In both variants your save won't be lost.
 
 Last thing is to set the desired time until a server restart will happen in the mission parameters. Have a look at the question above concerning how to save/load parameters correctly.
 
