@@ -7,6 +7,7 @@ This FAQ section will be expanded depending on upcoming frequently asked questio
 * [How can I grant production/logistic dialog access to other players?](https://github.com/KillahPotatoes/KP-Liberation/wiki/EN_FAQ#how-can-i-grant-productionlogistic-dialog-access-to-other-players)
 * [How can I increase the sector despawn time?](https://github.com/KillahPotatoes/KP-Liberation/wiki/EN_FAQ#how-can-i-increase-the-sector-despawn-time)
 * [How does the mission parameter saving/loading work?](https://github.com/KillahPotatoes/KP-Liberation/wiki/EN_FAQ#how-does-the-mission-parameter-savingloading-work)
+* [How does the scripted server restart work?](https://github.com/KillahPotatoes/KP-Liberation/wiki/EN_FAQ#how-does-the-scripted-server-restart-work)
 * [Parameters set correctly but non-medics can't revive with medikit?](https://github.com/KillahPotatoes/KP-Liberation/wiki/EN_FAQ#parameters-set-correctly-but-non-medics-cant-revive-with-medikit)
 * [What will be saved / not saved?](https://github.com/KillahPotatoes/KP-Liberation/wiki/EN_FAQ#what-will-be-saved--not-saved)
 * [Why can't I make changes to the parameters in the lobby?](https://github.com/KillahPotatoes/KP-Liberation/wiki/EN_FAQ#why-cant-i-make-changes-to-the-parameters-in-the-lobby)
@@ -174,6 +175,25 @@ Raise both values equally. A value of 180 would be around 15 minutes, while the 
 
 ### How does the mission parameter saving/loading work?
 Have a look at this picture: [Instructions with screenshots on imgur](https://imgur.com/a/WBiPWwz)
+
+[Top](https://github.com/Wyqer/kp_liberation/wiki/EN_FAQ#overview)
+
+### How does the scripted server restart work?
+You need to upload the provided `myPass.hpp` to your server into:
+
+```
+<server root where your arma3server.exe is located>\userconfig\restart\myPass.hpp
+```
+
+Create the folders or just use the `userconfig` folder which is part of the packed releases at the [releases tab](https://github.com/KillahPotatoes/KP-Liberation/releases).
+
+Then make sure you enter in the [myPass.hpp](https://github.com/KillahPotatoes/KP-Liberation/blob/master/userconfig/restart/myPass.hpp) your [serverCommandPassword](https://community.bistudio.com/wiki/server.cfg#Server_Options) like `"mySecretPassword"`. Don't forget the quotes and add nothing else in that file.
+
+Furthermore you should make sure to add the [-filePatching](https://community.bistudio.com/wiki/Arma_3_Startup_Parameters#Developer_Options) startup parameter to your server.
+
+The script automatically detects if you're running a Windows or a Linux server. On a Windows server the full server process will be stopped and started again with the same startup parameters as before. On a Linux server it'll just restart the mission, so everyone will get back to the lobby.
+
+Last thing is to set the desired time until a server restart will happen in the mission parameters. Have a look at the question above concerning how to save/load parameters correctly.
 
 [Top](https://github.com/Wyqer/kp_liberation/wiki/EN_FAQ#overview)
 
