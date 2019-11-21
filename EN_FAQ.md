@@ -187,7 +187,7 @@ You need to upload the provided `myPass.hpp` to your server into:
 
 Create the folders or just use the `userconfig` folder which is part of the packed releases at the [releases tab](https://github.com/KillahPotatoes/KP-Liberation/releases).
 
-Then make sure that you add your [serverCommandPassword](https://community.bistudio.com/wiki/server.cfg#Server_Options) (like `"mySecretPassword"`) into the [myPass.hpp](https://github.com/KillahPotatoes/KP-Liberation/blob/master/userconfig/restart/myPass.hpp). Don't forget the quotes and add nothing else in that file.
+Then make sure that you add your [serverCommandPassword](https://community.bistudio.com/wiki/server.cfg#Server_Options) (like `"mySecretPassword"`) into the [myPass.hpp](https://github.com/KillahPotatoes/KP-Liberation/blob/master/userconfig/restart/myPass.hpp) file. Don't forget the quotes and add nothing else in that file.
 
 Furthermore you should make sure to add the [-filePatching](https://community.bistudio.com/wiki/Arma_3_Startup_Parameters#Developer_Options) startup parameter to your server.
 
