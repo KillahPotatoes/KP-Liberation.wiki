@@ -18,8 +18,3 @@ These are the tools we use in our team.
 * [Settings Sync](https://marketplace.visualstudio.com/items?itemName=Shan.code-settings-sync)
 * [Todo Tree](https://marketplace.visualstudio.com/items?itemName=Gruntfuggly.todo-tree)
 * [vscode-icons](https://marketplace.visualstudio.com/items?itemName=vscode-icons-team.vscode-icons)
-
-### ZenHub as Workflow App for GitHub
-https://github.com/marketplace/zenhub
-
-You can scroll down for the free option, don't let the pricing tag mislead you.
