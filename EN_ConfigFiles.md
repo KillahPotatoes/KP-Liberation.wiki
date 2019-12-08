@@ -45,7 +45,7 @@ If you're using this method instead of Liberation lobby load/save params functio
 ### whitelist.sqf
 There you can enter a clan tag, steamIDs or even names to whitelist people for the commander slot. It's all explained inside via comments. But you've to ensure to enable the whitelist mission parameter.
 
-### kp_objectInit.sqf (since 0.96.4)
+### kp_objectInits.sqf (since 0.96.4)
 This file allows you to apply custom code to objects that are being build by players or loaded from save.
 It was added to make it easier for admins to add custom code without messing inside the save_manager.sqf or do_build.sqf files like it was needed before.
 
