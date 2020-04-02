@@ -20,6 +20,10 @@ You can surely also edit the other files in the presets folder if you've chosen 
 As always you'll find comments on each area or line with information about what you can edit there.
 
 ### ui\mission_params.hpp
+**It's recommended to use the save/load of parameters without any scripting.**
+
+**[Illustrated explanation on imgur](https://imgur.com/a/WBiPWwz)**
+
 In this file you can set default values for the mission parameters. Very handy if you're running your server with autoInit and automatic restarts. As you then just set the default parameters to your needs and don't have to think about changing them to that values after each restart of the server. But you should maybe have the parameter list open in the client while editing it in the .hpp, as that would be much easier to know what each parameter really is, because inside the .hpp all texts are linked to the stringtable and may not really point you to what the setting will do exactly without read it in the stringtable or the opened parameter list in the client.
 
 Example:
