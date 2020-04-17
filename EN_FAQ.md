@@ -76,9 +76,9 @@ where "X" is the minimum distance from the sector marker.
 ### How can I enable full zeus?
 **DEPECRATED SINCE 0.96.6 - NOW IN THE MISSION PARAMETERS**
 
-open the mission.sqm
+~~open the mission.sqm~~
 
-search for:
+~~search for:~~
 
     property="ModuleCurator_F_Addons";
     expression="_this setVariable ['Addons',_value,true];";
@@ -97,15 +97,15 @@ search for:
         };
     };
 
-change
+~~change~~
 
     value=0;
 
-to
+~~to~~
 
     value=3;
 
-in \scripts\server\game\zeus_synchro.sqf change:
+~~in \scripts\server\game\zeus_synchro.sqf change:~~
 
     _zgm  setCuratorCoef ["edit", -1e8];
     _zgm  setCuratorCoef ["place", -1e8];
@@ -113,7 +113,7 @@ in \scripts\server\game\zeus_synchro.sqf change:
     _zgm  setCuratorCoef ["delete", 0];
     _zgm  setCuratorCoef ["destroy", -1e8];
 
-to:
+~~to:~~
 
     _zgm  setCuratorCoef ["edit", 0];
     _zgm  setCuratorCoef ["place", 0];
