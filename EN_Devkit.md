@@ -60,10 +60,10 @@ With these markers you define where the Radio Towers will spawn. At each marker 
 Markers for the military bases which also lock certain vehicles. Place them on military camps which are preplaced on the map first. You should have at least 20 military sectors on the map to have enough for the locked vehicles. If there aren't enough military sites on the map you could place some basic custom structures via the editor and place the military marker there. These markers have to be named after placing individually.
 
 #### capture
-You define the position of "capture" sectors, commonly named "Cities/Villages" with these markers. Most maps typically have enough cities/towns already named on the map, so just place these markers in the center of these towns. You should have at least 30 capture markers scattered around your map. **Keep in mind that you should have at least 600m distance between capture and factory markers on your map.**
+You define the position of "capture" sectors, commonly named "Cities/Villages" with these markers. Most maps typically have enough cities/towns already named on the map, so just place these markers in the center of these towns. You should have at least 30 capture markers scattered around your map.
 
 #### factory
-Placed on "industrial" areas on the map. They will provide sectors with all production capabilities, so you should have at least 20 of them on the map. These sectors shouldn't be too clustered together, otherwise they make too easy of a target. **Keep in mind that you should have at least 600m distance between capture and factory markers on your map.**
+Placed on "industrial" areas on the map. They will provide sectors with all production capabilities, so you should have at least 20 of them on the map. These sectors shouldn't be too clustered together, otherwise they make too easy of a target. **You should have at least 400m distance between factory markers to avoid issues with factory storages.**
 
 #### bigtown
 These are the main objectives for a Liberation campaign. The players have to liberate each capital sector to win the campaign. So you should have about 6-8 capital sectors on the map. If not already too crowded, these are best placed on the largest cities on a map. To keep the game interesting the capitals should be spread out across the map, even if it means making a larger city be a simple capture town and a smaller town be a capital. You don't want players winning the game by only taking a small portion of the map.
