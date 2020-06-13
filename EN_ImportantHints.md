@@ -1,5 +1,14 @@
 Here you will find very basic and also very important hints you should know as server admin, who wants to edit missions for their group or community. Please read this things very carefully, as they'll prevent yourself from doing errors which can cause major issues due to your edits.
 
+When you want to edit the KP Liberation mission file, it's recommended to download the released and prepacked pbo files from the [releases page](https://github.com/KillahPotatoes/KP-Liberation/releases) instead of messing with the downloaded Workshop files from Steam.
+
+## Path Cheat Sheet
+
+* PBO files go to: `<yourPathForSteamGames>\steamapps\common\Arma 3\MPMissions`
+* Unpacked PBO files go to: `<yourHardDrive>\Users\<yourWindowsProfileName>\Documents\Arma 3\missions`
+
+So for playing you would have e.g. `\steamapps\common\Arma 3\MPMissions\kp_liberation.Altis.pbo` and for Editing you would have the folder `\Documents\Arma 3\missions\kp_liberation.Altis\` which would contain a `mission.sqm` and the script files.
+
 ## Useful Programs
 This are some very useful programs for small edits and most common things admins would do.
 
