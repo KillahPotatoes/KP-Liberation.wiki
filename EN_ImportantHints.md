@@ -4,7 +4,8 @@ When you want to edit the KP Liberation mission file, it's recommended to downlo
 
 ## Path Cheat Sheet
 
-* PBO files go to: `<yourPathForSteamGames>\steamapps\common\Arma 3\MPMissions`
+* PBO files go to (local machine): `<yourPathForSteamGames>\steamapps\common\Arma 3\MPMissions`
+* PBO files go to (dedicated server): `<yourArmaServerRootDirectory>\mpmissions`
 * Unpacked PBO files go to: `<yourHardDrive>\Users\<yourWindowsProfileName>\Documents\Arma 3\missions`
 
 So for playing you would have e.g. `\steamapps\common\Arma 3\MPMissions\kp_liberation.Altis.pbo` and for Editing you would have the folder `\Documents\Arma 3\missions\kp_liberation.Altis\` which would contain a `mission.sqm` and the script files.
