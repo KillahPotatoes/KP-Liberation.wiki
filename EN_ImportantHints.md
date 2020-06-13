@@ -8,7 +8,7 @@ When you want to edit the KP Liberation mission file, it's recommended to downlo
 * PBO files go to (dedicated server): `<yourArmaServerRootDirectory>\mpmissions`
 * Unpacked PBO files go to: `<yourHardDrive>\Users\<yourWindowsProfileName>\Documents\Arma 3\missions`
 
-So for playing you would have e.g. `\steamapps\common\Arma 3\MPMissions\kp_liberation.Altis.pbo` and for Editing you would have the folder `\Documents\Arma 3\missions\kp_liberation.Altis\` which would contain a `mission.sqm` and the script files.
+So for playing you would have e.g. `\steamapps\common\Arma 3\MPMissions\kp_liberation.Altis.pbo` and for editing via Eden Editor you would have the folder `\Documents\Arma 3\missions\kp_liberation.Altis\` which would contain a `mission.sqm` and the script files.
 
 ## Useful Programs
 This are some very useful programs for small edits and most common things admins would do.
