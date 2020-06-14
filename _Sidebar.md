@@ -12,6 +12,7 @@
     * For Admins
         * [Important Hints](https://github.com/Wyqer/kp_liberation/wiki/EN_ImportantHints)
         * [Config Files](https://github.com/Wyqer/kp_liberation/wiki/EN_ConfigFiles)
+        * [Admin/Debug Commands](https://github.com/KillahPotatoes/KP-Liberation/wiki/EN_Commands)
         * [Save Import/Export](https://github.com/Wyqer/kp_liberation/wiki/EN_SavegamePort)
     * For Developers
         * [Changelog](https://github.com/Wyqer/kp_liberation/wiki/EN_Changelog)
