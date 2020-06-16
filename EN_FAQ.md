@@ -124,52 +124,12 @@ where "X" is the minimum distance from the sector marker.
 [Top](https://github.com/Wyqer/kp_liberation/wiki/EN_FAQ#overview)
 
 ### How can I grant production/logistic dialog access to other players?
-There are some possibilities to grant this access to other players beside the commander. Personally I won't recommend this edit (that's why it's not in the official version) as it could lead to strange side effect when rare situations happen, like players change values at the same time.
-
-**Allow all players access**
-
-\scripts\client\actions\action_manager.sqf -> Lines 240 and 252
-
-remove:
-
-    && (player == ([] call F_getCommander) || [] call F_isAdmin)
-
-**Allow only specific players access**
-
-\scripts\client\actions\action_manager.sqf -> Lines 240 and 252
-
-from:
-
-    && (player == ([] call F_getCommander) || [] call F_isAdmin)
-
-to:
-
-    && ((getPlayerUID player) in KP_liberation_logistic_whitelist)
-
-whitelist.sqf
-
-add to the end:
-
-    KP_liberation_logistic_whitelist = [
-        "SteamID64",
-        "SteamID64",
-        "SteamID64"
-    ];
-
-replace the `SteamID64` with the IDs of the players you want to grant access. Remember, that the IDs have to be inside quotation marks.
+That's implemented since 0.96.7 in the [kp_liberation_config.sqf](https://github.com/KillahPotatoes/KP-Liberation/blob/master/Missionframework/kp_liberation_config.sqf#L250)
 
 [Top](https://github.com/Wyqer/kp_liberation/wiki/EN_FAQ#overview)
 
 ### How can I increase the sector despawn time?
-\scripts\server\sector\manage_one_sector.sqf -> Line 22
-
-    private _sector_despawn_tickets = 12;
-
-\scripts\server\sector\manage_one_sector.sqf -> Line 267
-
-    _sector_despawn_tickets = 12;
-
-Raise both values equally. A value of 180 would be around 15 minutes, while the current value of 12 is around one minute. So you can calculate with 5 seconds per ticket. (depends a little bit on the server load)
+In the parameters (Maximum sector deactivation delay) since 0.96.6.
 
 [Top](https://github.com/Wyqer/kp_liberation/wiki/EN_FAQ#overview)
 
@@ -291,6 +251,8 @@ Once that happened then the binary information is written to that file and liber
 No enemy spawn will occur, when you've not loaded the needed mods for the preset or preconfigured mission you've chosen.
 
 So make sure the server and all clients have the needed mods loaded. The needed mods for the preconfigured missions can be seen everywhere, where you can get the missionfiles. And in the presets there is always a comment at the beginning which mods are needed for that preset.
+
+If this happens to you after you reached the "max activated sector cap" once, it's a known issue in 0.96.7. So restart the server if that happens until the next update is released. Or add the fix on your own from https://github.com/KillahPotatoes/KP-Liberation/issues/788
 
 [Top](https://github.com/Wyqer/kp_liberation/wiki/EN_FAQ#overview)
 
