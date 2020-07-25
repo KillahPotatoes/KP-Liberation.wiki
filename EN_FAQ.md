@@ -33,7 +33,7 @@ This is a free storage area that holds 40 resource crates, if crates aren’t st
 #### Salvage Depot
 This structure is needed at an FOB to recycle anything that was not free, at that FOB only. For example, you don’t need the Salvage Depot to recycle a set of sandbags, as these are free in the buildings list, you do need it to recycle a Hunter (or even an enemy Ifrit) however.
 #### Flight Control
-This structure is the first prerequisite to building any air vehicles globally. In order to build the Helipad or Tent Hangar structures explained below, you must have a Flight Control structure at the same FOB.
+This structure is the first prerequisite to building any air vehicles. In order to build the Helipad or Tent Hangar structures explained below, you must have a Flight Control structure at the same FOB.
 #### Helipad
 This raises the rotary wing cap by 1 and without a free helicopter slot you won’t be able to build any more helicopters. The Helipad can only be built at an FOB with an already built Flight Control and is only active whilst that Flight Control still exists. IE, if enemy destroy the Flight Control, you lose your cap increase per Helipad at that FOB.
 #### Tent Hangar
